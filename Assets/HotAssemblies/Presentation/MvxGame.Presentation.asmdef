@@ -1,0 +1,22 @@
+{
+    "name": "MvxGame.Presentation",
+    "rootNamespace": "",
+    "references": [
+        "GUID:c3b70a21e45da47f5824a3d63538db02",
+        "GUID:fd7254f886ead1544ab76e9fe4f156ba",
+        "GUID:c69b33a26db8b47be9a817b8dcf20344",
+        "GUID:34dcebbbcf31149be98e3799e812644a",
+        "GUID:152f3a453081a4281947f07d84b75d93",
+        "GUID:7672e06092f5f4bbdb145dab63447f1a",
+        "GUID:fb3cc7edbdb074a63b3c88522dc3110a"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

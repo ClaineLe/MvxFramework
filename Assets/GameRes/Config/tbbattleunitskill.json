@@ -1,0 +1,1241 @@
+[
+  {
+    "id": 3001,
+    "name": "b_u_c_n_3001",
+    "skillType": 0,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 45,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.4,
+    "delay2": 0.4,
+    "lockTime": 0.3,
+    "triggerType": 0,
+    "cd": 0.8,
+    "hpLow": 0.2,
+    "attackVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 0,
+    "projectileOffset": [
+      0,
+      0,
+      0
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 0,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3002,
+    "name": "b_u_c_n_3002",
+    "skillType": 2,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 45,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.5,
+    "delay2": 0.3,
+    "lockTime": 0.7,
+    "triggerType": 0,
+    "cd": 0.8,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "Com",
+      "addressName": "BulletMeshSmallFire",
+      "scale": 0.6
+    },
+    "useVfx1": {
+      "poolKey": "Muzzle",
+      "addressName": "Muzzle_Yellow",
+      "scale": 1
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Gun/Tommy_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 15,
+    "projectileOffset": [
+      0.1,
+      0.8,
+      0.8
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3003,
+    "name": "b_u_c_n_3003",
+    "skillType": 5,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 50,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.5,
+    "delay2": 0.35,
+    "lockTime": 1,
+    "triggerType": 0,
+    "cd": 1.6,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "Pitcher",
+      "addressName": "Pitcher_Attack",
+      "scale": 1
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "Com",
+      "addressName": "LaserExplosionFire",
+      "scale": 1.1
+    },
+    "useAc": "",
+    "endAc": "Explode/Explode_2",
+    "animation": "Attack01",
+    "projectileSpeed": 8,
+    "projectileOffset": [
+      0.12,
+      0.7,
+      0.3
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 27,
+    "moment": 1,
+    "targetAreaKind": 1,
+    "targetAreaParam": 2,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3004,
+    "name": "b_u_c_n_3004",
+    "skillType": 1,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 40,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.5,
+    "delay2": 0.3,
+    "lockTime": 1,
+    "triggerType": 0,
+    "cd": 1,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Hit/Fist_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 0,
+    "projectileOffset": [
+      0,
+      0,
+      0
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 0,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3005,
+    "name": "b_u_c_n_3005",
+    "skillType": 3,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 85,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.5,
+    "delay2": 0.3,
+    "lockTime": 0.7,
+    "triggerType": 0,
+    "cd": 2.5,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "Bazooka",
+      "addressName": "Misslile_Rocket_2",
+      "scale": 1.01
+    },
+    "useVfx1": {
+      "poolKey": "Muzzle",
+      "addressName": "Muzzle_Yellow",
+      "scale": 1
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "Com",
+      "addressName": "LaserExplosionFire",
+      "scale": 1.1
+    },
+    "useAc": "Gun/Missile_1",
+    "endAc": "Explode/Explode_2",
+    "animation": "Attack01",
+    "projectileSpeed": 12,
+    "projectileOffset": [
+      0.3,
+      0.8,
+      0.8
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 1,
+    "targetAreaParam": 1.5,
+    "selfDestruct": false,
+    "knockback": [
+      6,
+      18
+    ]
+  },
+  {
+    "id": 3006,
+    "name": "b_u_c_n_3006",
+    "skillType": 1,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 100,
+    "towardTarget": true,
+    "targetType": 1,
+    "delay": 0.2,
+    "delay2": 0.3,
+    "lockTime": 1,
+    "triggerType": 0,
+    "cd": 1.5,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Hit/Fist_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 0,
+    "projectileOffset": [
+      0,
+      0,
+      0
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 0,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3007,
+    "name": "b_u_c_n_3007",
+    "skillType": 8,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 15,
+    "towardTarget": true,
+    "targetType": 1,
+    "delay": 0.5,
+    "delay2": 0.5,
+    "lockTime": 1,
+    "triggerType": 0,
+    "cd": 4,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 0,
+    "projectileOffset": [
+      0,
+      0,
+      0
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 2,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3008,
+    "name": "b_u_c_n_3008",
+    "skillType": 2,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 90,
+    "towardTarget": false,
+    "targetType": 0,
+    "delay": 0.5,
+    "delay2": 0.2,
+    "lockTime": 1,
+    "triggerType": 0,
+    "cd": 0.8,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "Com",
+      "addressName": "FireballSoftMissileGreen",
+      "scale": 0.6
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Cast/Heal_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 8,
+    "projectileOffset": [
+      0.12,
+      0.7,
+      0.3
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3009,
+    "name": "b_u_c_n_3009",
+    "skillType": 4,
+    "castTiming": 0,
+    "multipleType": 1,
+    "multipleCount": 5,
+    "multipleParam1": 13,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 100,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.5,
+    "delay2": 0.3,
+    "lockTime": 0.7,
+    "triggerType": 0,
+    "cd": 1,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "Com",
+      "addressName": "BulletMeshSmallFire",
+      "scale": 0.6
+    },
+    "useVfx1": {
+      "poolKey": "Muzzle",
+      "addressName": "Muzzle_Shotgun",
+      "scale": 0.7
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Gun/Rifle_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 15,
+    "projectileOffset": [
+      0.1,
+      0.8,
+      0.8
+    ],
+    "projectileMaxRange": 5,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 1,
+    "targetAreaParam": 1,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3010,
+    "name": "b_u_c_n_3010",
+    "skillType": 2,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 600,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 2,
+    "delay2": 0.1,
+    "lockTime": 3.4,
+    "triggerType": 0,
+    "cd": 2,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "Missile",
+      "addressName": "RocketMeshMissileFire",
+      "scale": 0.9
+    },
+    "useVfx1": {
+      "poolKey": "Muzzle",
+      "addressName": "Muzzle_Yellow",
+      "scale": 1.2
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Gun/Cannon_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 25,
+    "projectileOffset": [
+      0,
+      0.8,
+      1
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3011,
+    "name": "b_u_c_n_3011",
+    "skillType": 2,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 500,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.4,
+    "delay2": 0.9,
+    "lockTime": 1.2,
+    "triggerType": 0,
+    "cd": 2.5,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "Com",
+      "addressName": "BulletMeshSmallFire",
+      "scale": 0.6
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Gun/Sniper_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 25,
+    "projectileOffset": [
+      0.1,
+      0.8,
+      1.2
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3012,
+    "name": "b_u_c_n_3012",
+    "skillType": 2,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 50,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.4,
+    "delay2": 0.3,
+    "lockTime": 0.7,
+    "triggerType": 0,
+    "cd": 1,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "Engineer",
+      "addressName": "Engineer_Attack",
+      "scale": 0.7
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "",
+    "endAc": "Hit/Electronic_1",
+    "animation": "Attack01",
+    "projectileSpeed": 8,
+    "projectileOffset": [
+      0.1,
+      1,
+      0.8
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3013,
+    "name": "b_u_c_n_3013",
+    "skillType": 7,
+    "castTiming": 1,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 1019,
+    "summonMax": 3,
+    "damage": 0,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.2,
+    "delay2": 0.59,
+    "lockTime": 1,
+    "triggerType": 0,
+    "cd": 3.5,
+    "hpLow": 0,
+    "attackVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "",
+    "endAc": "",
+    "animation": "Attack02",
+    "projectileSpeed": 0,
+    "projectileOffset": [
+      0,
+      0,
+      0
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 0,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3014,
+    "name": "b_u_c_n_3014",
+    "skillType": 6,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 80,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.5,
+    "delay2": 0.3,
+    "lockTime": 0.7,
+    "triggerType": 0,
+    "cd": 1.6,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "ElectronGun",
+      "addressName": "ElectronGun_Attack",
+      "scale": 1
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Gun/Electronic_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 15,
+    "projectileOffset": [
+      0.1,
+      0.8,
+      0.8
+    ],
+    "projectileMaxRange": 11,
+    "parabolaGravity": 0,
+    "moment": 3,
+    "targetAreaKind": 1,
+    "targetAreaParam": 1,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3015,
+    "name": "b_u_c_n_3015",
+    "skillType": 0,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 35,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0,
+    "delay2": 0,
+    "lockTime": 0.2,
+    "triggerType": 0,
+    "cd": 0.2,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx1": {
+      "poolKey": "Muzzle",
+      "addressName": "Muzzle_Yellow",
+      "scale": 1
+    },
+    "useVfx2": {
+      "poolKey": "Muzzle",
+      "addressName": "Muzzle_Yellow",
+      "scale": 1
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Gun/Scatter_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 0,
+    "projectileOffset": [
+      0,
+      1.14,
+      0.8
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3016,
+    "name": "b_u_c_n_3016",
+    "skillType": 0,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 20,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0,
+    "delay2": 0,
+    "lockTime": 0,
+    "triggerType": 0,
+    "cd": 0.3,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx1": {
+      "poolKey": "Muzzle",
+      "addressName": "Muzzle_Yellow",
+      "scale": 0.7
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Gun/Scatter_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 15,
+    "projectileOffset": [
+      0,
+      1,
+      1.2
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3017,
+    "name": "b_u_c_n_3017",
+    "skillType": 3,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 50,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.8,
+    "delay2": 0,
+    "lockTime": 0,
+    "triggerType": 0,
+    "cd": 2,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "Bazooka",
+      "addressName": "Misslile_Rocket_2",
+      "scale": 1.2
+    },
+    "useVfx1": {
+      "poolKey": "Muzzle",
+      "addressName": "Muzzle_Yellow",
+      "scale": 1.2
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "Com",
+      "addressName": "LaserExplosionFire",
+      "scale": 2.1
+    },
+    "useAc": "Gun/Missile_1",
+    "endAc": "Explode/Explode_2",
+    "animation": "Attack01",
+    "projectileSpeed": 12,
+    "projectileOffset": [
+      0,
+      1,
+      1.2
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 1,
+    "targetAreaParam": 2.5,
+    "selfDestruct": false,
+    "knockback": [
+      6,
+      18
+    ]
+  },
+  {
+    "id": 3018,
+    "name": "b_u_c_n_3018",
+    "skillType": 2,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 600,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 1.5,
+    "delay2": 0,
+    "lockTime": 0,
+    "triggerType": 0,
+    "cd": 1.8,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "Missile",
+      "addressName": "RocketMeshMissileFire",
+      "scale": 0.9
+    },
+    "useVfx1": {
+      "poolKey": "Muzzle",
+      "addressName": "Muzzle_Yellow",
+      "scale": 1.2
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Gun/Cannon_2",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 25,
+    "projectileOffset": [
+      0,
+      1.7,
+      1
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3019,
+    "name": "b_u_c_n_3019",
+    "skillType": 5,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 100,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.5,
+    "delay2": 0.01,
+    "lockTime": 0,
+    "triggerType": 0,
+    "cd": 3,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "Missile",
+      "addressName": "Pitcher_Missile",
+      "scale": 1
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "Com",
+      "addressName": "LaserExplosionFire",
+      "scale": 2.5
+    },
+    "useAc": "",
+    "endAc": "Explode/Explode_2",
+    "animation": "Attack01",
+    "projectileSpeed": 8,
+    "projectileOffset": [
+      0,
+      0.5,
+      0.5
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 18,
+    "moment": 1,
+    "targetAreaKind": 1,
+    "targetAreaParam": 3,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3020,
+    "name": "b_u_c_n_3020",
+    "skillType": 0,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 48,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0,
+    "delay2": 0,
+    "lockTime": 0,
+    "triggerType": 0,
+    "cd": 0.2,
+    "hpLow": 1,
+    "attackVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx1": {
+      "poolKey": "Muzzle",
+      "addressName": "Muzzle_Yellow",
+      "scale": 1
+    },
+    "useVfx2": {
+      "poolKey": "Muzzle",
+      "addressName": "Muzzle_Yellow",
+      "scale": 1
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Gun/Scatter_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 15,
+    "projectileOffset": [
+      0,
+      1,
+      1.2
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 1,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 3021,
+    "name": "b_u_c_n_3021",
+    "skillType": 1,
+    "castTiming": 0,
+    "multipleType": 0,
+    "multipleCount": 1,
+    "multipleParam1": 0,
+    "summonUnit": 0,
+    "summonMax": 0,
+    "damage": 18,
+    "towardTarget": true,
+    "targetType": 0,
+    "delay": 0.1,
+    "delay2": 0.8,
+    "lockTime": 1.2,
+    "triggerType": 0,
+    "cd": 1.2,
+    "hpLow": 0,
+    "attackVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx1": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useVfx2": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "endVfx": {
+      "poolKey": "",
+      "addressName": "",
+      "scale": 0
+    },
+    "useAc": "Hit/Fist_1",
+    "endAc": "",
+    "animation": "Attack01",
+    "projectileSpeed": 0,
+    "projectileOffset": [
+      0,
+      0,
+      0
+    ],
+    "projectileMaxRange": 0,
+    "parabolaGravity": 0,
+    "moment": 0,
+    "targetAreaKind": 0,
+    "targetAreaParam": 0,
+    "selfDestruct": false,
+    "knockback": [
+      0,
+      0
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1001,
+    "name": "b_l_n_1001",
+    "aiSmartness": 1,
+    "levelScene": 1001,
+    "bannerAddr": "img_banner_forest",
+    "cardRoundNum": 1,
+    "cardsPerOffer": 2
+  },
+  {
+    "id": 1002,
+    "name": "b_l_n_1002",
+    "aiSmartness": 2,
+    "levelScene": 1002,
+    "bannerAddr": "img_banner_port",
+    "cardRoundNum": 2,
+    "cardsPerOffer": 3
+  },
+  {
+    "id": 1003,
+    "name": "b_l_n_1003",
+    "aiSmartness": 3,
+    "levelScene": 1003,
+    "bannerAddr": "img_banner_chemplant",
+    "cardRoundNum": 3,
+    "cardsPerOffer": 3
+  },
+  {
+    "id": 1004,
+    "name": "b_l_n_1004",
+    "aiSmartness": 4,
+    "levelScene": 1004,
+    "bannerAddr": "img_banner_desert",
+    "cardRoundNum": 3,
+    "cardsPerOffer": 4
+  }
+]

@@ -1,0 +1,46 @@
+key,zh_CN,zh_TW,en_US
+boot.step.client_config,加载本地引导配置文件,載入本機引導設定檔,Loading local bootstrap config
+boot.step.backend_config,加载后台引导配置文件,載入後台引導設定檔,Loading backend bootstrap config
+boot.step.app_version,版本校验,版本檢查,Version check
+boot.step.yoo_assets,资源包初始化,資源包初始化,Initializing asset packages
+boot.step.update,资源热更,資源熱更新,Updating resources
+boot.step.assembly,加载程序集,載入組件,Loading assemblies
+boot.step.aot_metadata,补充 AOT 元数据,補充 AOT 中繼資料,Supplementing AOT metadata
+boot.step.start_host,启动宿主,啟動宿主,Starting host
+,,,
+boot.progress.done,[{0}/{1}]启动完成进入游戏中...,[{0}/{1}]啟動完成，進入遊戲中...,"[{0}/{1}]Bootstrap complete, entering game..."
+boot.progress.creating_host,正在创建宿主...,正在建立宿主...,Creating host...
+boot.progress.host_created,创建宿主完成...,建立宿主完成...,Host created...
+boot.progress.host_init,宿主初始化...,宿主初始化...,Initializing host...
+,,,
+boot.progress.fetch_backend,获取后台配置中...,取得後台設定中...,Fetching backend config...
+boot.content.loading_assembly,加载热更程序集：{0},載入熱更組件：{0},Loading hot-update assembly: {0}
+boot.content.loading_metadata,补充元数据：{0},補充中繼資料：{0},Supplementing metadata: {0}
+,,,
+boot.update.title,资源更新,資源更新,Resource Update
+boot.update.message,"将更新 {0} 个资源，总大小 {1:F2} MB
+
+更新版本：{2}","將更新 {0} 個資源，總大小 {1:F2} MB
+
+更新版本：{2}","{0} resource(s) will be updated, total size {1:F2} MB
+
+Target version: {2}"
+boot.common.confirm,确认,確認,Confirm
+boot.common.cancel,取消,取消,Cancel
+,,,
+boot.version.title,需要更新,需要更新,Update Required
+boot.version.msg_update,当前版本 {0} 已不受支持，请更新到 {1} 或更高版本后重新进入。,目前版本 {0} 已不再支援，請更新至 {1} 或更高版本後重新進入。,Version {0} is no longer supported. Please update to {1} or later and re-enter.
+boot.version.msg_store,当前版本 {0} 已不受支持，请前往应用商店下载最新版本后重新进入。,目前版本 {0} 已不再支援，請前往應用程式商店下載最新版本後重新進入。,Version {0} is no longer supported. Please download the latest version from the app store and re-enter.
+boot.version.btn_refresh,刷新页面,重新整理頁面,Refresh
+boot.version.btn_update,去更新,前往更新,Update
+boot.common.exit,退出,結束,Exit
+,,,
+boot.failed.title,启动失败,啟動失敗,Startup Failed
+boot.failed.detail,"「{0}」阶段失败
+{1}","「{0}」階段失敗
+{1}","Stage '{0}' failed
+{1}"
+boot.common.retry,重试,重試,Retry
+,,,
+boot.content.loading_config,加载配置:[{0}/{1}],載入設定:[{0}/{1}],Loading config:[{0}/{1}]
+boot.content.loading_l10n,加载语言:[{0}/{1}],載入語言:[{0}/{1}],Loading language:[{0}/{1}]

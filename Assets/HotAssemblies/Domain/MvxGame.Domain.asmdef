@@ -1,0 +1,17 @@
+{
+    "name": "MvxGame.Domain",
+    "rootNamespace": "",
+    "references": [
+        "GUID:47a824da6cd936745aa16d4c92996d2f",
+        "GUID:0022daf199f4544f8b50f0e437ff45e7"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

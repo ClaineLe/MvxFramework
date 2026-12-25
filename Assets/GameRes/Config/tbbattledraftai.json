@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "levelWeight": 1,
+    "tendencyWeight": 1,
+    "synergyWeight": 3,
+    "commonMultiplier": 1,
+    "rareMultiplier": 1.1,
+    "epicMultiplier": 1.2,
+    "legendaryMultiplier": 1.3
+  }
+]

@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="DOTween">
+    <type fullname="DG.Tweening.Core.DOGetter`1" preserve="all" />
+    <type fullname="DG.Tweening.Core.DOSetter`1" preserve="all" />
+    <type fullname="DG.Tweening.Core.TweenerCore`3" preserve="all" />
+    <type fullname="DG.Tweening.DOTween" preserve="all" />
+    <type fullname="DG.Tweening.Ease" preserve="all" />
+    <type fullname="DG.Tweening.LoopType" preserve="all" />
+    <type fullname="DG.Tweening.Plugins.Options.FloatOptions" preserve="all" />
+    <type fullname="DG.Tweening.Plugins.Options.VectorOptions" preserve="all" />
+    <type fullname="DG.Tweening.ShortcutExtensions" preserve="all" />
+    <type fullname="DG.Tweening.Tween" preserve="all" />
+    <type fullname="DG.Tweening.TweenCallback" preserve="all" />
+    <type fullname="DG.Tweening.TweenExtensions" preserve="all" />
+    <type fullname="DG.Tweening.TweenSettingsExtensions" preserve="all" />
+  </assembly>
+  <assembly fullname="Microsoft.Extensions.DependencyInjection.Abstractions">
+    <type fullname="Microsoft.Extensions.DependencyInjection.Extensions.ServiceCollectionDescriptorExtensions" preserve="all" />
+    <type fullname="Microsoft.Extensions.DependencyInjection.IServiceCollection" preserve="all" />
+    <type fullname="Microsoft.Extensions.DependencyInjection.ServiceCollectionServiceExtensions" preserve="all" />
+    <type fullname="Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions" preserve="all" />
+  </assembly>
+  <assembly fullname="Microsoft.Extensions.Logging.Abstractions">
+    <type fullname="Microsoft.Extensions.Logging.ILogger" preserve="all" />
+    <type fullname="Microsoft.Extensions.Logging.ILoggerFactory" preserve="all" />
+    <type fullname="Microsoft.Extensions.Logging.ILogger`1" preserve="all" />
+    <type fullname="Microsoft.Extensions.Logging.LoggerExtensions" preserve="all" />
+  </assembly>
+  <assembly fullname="MvxFramework.Runtime">
+    <type fullname="MvxFramework.Runtime.Asynchronous.MvxAwaitable" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Asynchronous.MvxAwaiter" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Bootstrap.IMvxUpdateSource" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Bootstrap.MvxBootstrapHost" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Bootstrap.MvxClientConfig" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Bootstrap.MvxFrameTime" preserve="all" />
+    <type fullname="MvxFramework.Runtime.EngineAssets.IMvxAudioService" preserve="all" />
+    <type fullname="MvxFramework.Runtime.EngineAssets.IMvxFontProvider" preserve="all" />
+    <type fullname="MvxFramework.Runtime.EngineAssets.IMvxUnityResourceLoader" preserve="all" />
+    <type fullname="MvxFramework.Runtime.EngineAssets.MvxFontOptions" preserve="all" />
+    <type fullname="MvxFramework.Runtime.EngineAssets.MvxSpriteAtlasRequestHandler" preserve="all" />
+    <type fullname="MvxFramework.Runtime.EngineAssets.YooAssets.IYooAssetLoader" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Platform.IMvxPlatformAdapter" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Platform.MvxPlatform" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Views.Components.GraphicExtensions" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Views.Components.IMvxTextLocalizer" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Views.Components.MvxButton" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Views.Components.MvxImage" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Views.Components.MvxSlider" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Views.Components.MvxSnapCarousel" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Views.Components.MvxText" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Views.Components.OutsideDetector" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Views.Components.ScrollRectExtensions" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Views.Components.ScrollTargetAlignment" preserve="all" />
+    <type fullname="MvxFramework.Runtime.Views.MvxUnityVisualNode" preserve="all" />
+  </assembly>
+  <assembly fullname="MvxGame.AOT">
+    <type fullname="MvxGame.HotAssemblies.Application.TeamMaterialArt" preserve="all" />
+    <type fullname="MvxGame.HotAssemblies.Application.UnitTeam" preserve="all" />
+  </assembly>
+  <assembly fullname="Newtonsoft.Json">
+    <type fullname="Newtonsoft.Json.JsonConvert" preserve="all" />
+    <type fullname="Newtonsoft.Json.Linq.JArray" preserve="all" />
+    <type fullname="Newtonsoft.Json.Linq.JContainer" preserve="all" />
+    <type fullname="Newtonsoft.Json.Linq.JObject" preserve="all" />
+    <type fullname="Newtonsoft.Json.Linq.JToken" preserve="all" />
+  </assembly>
+  <assembly fullname="System">
+    <type fullname="System.CodeDom.Compiler.GeneratedCodeAttribute" preserve="all" />
+    <type fullname="System.Collections.Generic.Queue`1" preserve="all" />
+    <type fullname="System.ComponentModel.EditorBrowsableAttribute" preserve="all" />
+    <type fullname="System.ComponentModel.EditorBrowsableState" preserve="all" />
+    <type fullname="System.ComponentModel.PropertyChangedEventArgs" preserve="all" />
+    <type fullname="System.ComponentModel.PropertyChangedEventHandler" preserve="all" />
+    <type fullname="System.Diagnostics.Stopwatch" preserve="all" />
+  </assembly>
+  <assembly fullname="System.Core">
+    <type fullname="System.Collections.Generic.HashSet`1" preserve="all" />
+    <type fullname="System.Linq.Expressions.Expression" preserve="all" />
+    <type fullname="System.Linq.Expressions.Expression`1" preserve="all" />
+    <type fullname="System.Linq.Expressions.MemberExpression" preserve="all" />
+    <type fullname="System.Linq.Expressions.ParameterExpression" preserve="all" />
+    <type fullname="System.Linq.Expressions.UnaryExpression" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro">
+    <type fullname="TMPro.TMP_Text" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule">
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule">
+    <type fullname="UnityEngine.Application" preserve="all" />
+    <type fullname="UnityEngine.Behaviour" preserve="all" />
+    <type fullname="UnityEngine.Color" preserve="all" />
+    <type fullname="UnityEngine.Component" preserve="all" />
+    <type fullname="UnityEngine.Coroutine" preserve="all" />
+    <type fullname="UnityEngine.Debug" preserve="all" />
+    <type fullname="UnityEngine.DisallowMultipleComponent" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Gradient" preserve="all" />
+    <type fullname="UnityEngine.GradientColorKey" preserve="all" />
+    <type fullname="UnityEngine.HeaderAttribute" preserve="all" />
+    <type fullname="UnityEngine.LineRenderer" preserve="all" />
+    <type fullname="UnityEngine.MaterialPropertyBlock" preserve="all" />
+    <type fullname="UnityEngine.Mathf" preserve="all" />
+    <type fullname="UnityEngine.MinAttribute" preserve="all" />
+    <type fullname="UnityEngine.MonoBehaviour" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.PrimitiveType" preserve="all" />
+    <type fullname="UnityEngine.Quaternion" preserve="all" />
+    <type fullname="UnityEngine.Random" preserve="all" />
+    <type fullname="UnityEngine.RangeAttribute" preserve="all" />
+    <type fullname="UnityEngine.Rect" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.Renderer" preserve="all" />
+    <type fullname="UnityEngine.SerializeField" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.TextAsset" preserve="all" />
+    <type fullname="UnityEngine.Time" preserve="all" />
+    <type fullname="UnityEngine.TooltipAttribute" preserve="all" />
+    <type fullname="UnityEngine.TrailRenderer" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.Vector2" preserve="all" />
+    <type fullname="UnityEngine.Vector3" preserve="all" />
+    <type fullname="UnityEngine.WaitForSeconds" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.ParticleSystemModule">
+    <type fullname="UnityEngine.ParticleSystem" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystem/ColorOverLifetimeModule" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystem/MainModule" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystem/MinMaxCurve" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystem/MinMaxGradient" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemCurveMode" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemGradientMode" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.Physics2DModule">
+    <type fullname="UnityEngine.BoxCollider2D" preserve="all" />
+    <type fullname="UnityEngine.Collider2D" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule">
+    <type fullname="UnityEngine.Collider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI">
+    <type fullname="UnityEngine.EventSystems.RaycastResult" preserve="all" />
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="all" />
+    <type fullname="UnityEngine.UI.Graphic" preserve="all" />
+    <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutRebuilder" preserve="all" />
+    <type fullname="UnityEngine.UI.RawImage" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+  </assembly>
+  <assembly fullname="mscorlib">
+    <type fullname="System.Action" preserve="all" />
+    <type fullname="System.Action`1" preserve="all" />
+    <type fullname="System.Action`2" preserve="all" />
+    <type fullname="System.Action`3" preserve="all" />
+    <type fullname="System.ArgumentException" preserve="all" />
+    <type fullname="System.ArgumentNullException" preserve="all" />
+    <type fullname="System.ArgumentOutOfRangeException" preserve="all" />
+    <type fullname="System.Array" preserve="all" />
+    <type fullname="System.Attribute" preserve="all" />
+    <type fullname="System.AttributeTargets" preserve="all" />
+    <type fullname="System.AttributeUsageAttribute" preserve="all" />
+    <type fullname="System.Boolean" preserve="all" />
+    <type fullname="System.Byte" preserve="all" />
+    <type fullname="System.Collections.Generic.Dictionary`2" preserve="all" />
+    <type fullname="System.Collections.Generic.Dictionary`2/Enumerator" preserve="all" />
+    <type fullname="System.Collections.Generic.Dictionary`2/ValueCollection" preserve="all" />
+    <type fullname="System.Collections.Generic.EqualityComparer`1" preserve="all" />
+    <type fullname="System.Collections.Generic.ICollection`1" preserve="all" />
+    <type fullname="System.Collections.Generic.IDictionary`2" preserve="all" />
+    <type fullname="System.Collections.Generic.IEnumerable`1" preserve="all" />
+    <type fullname="System.Collections.Generic.IEnumerator`1" preserve="all" />
+    <type fullname="System.Collections.Generic.IEqualityComparer`1" preserve="all" />
+    <type fullname="System.Collections.Generic.IList`1" preserve="all" />
+    <type fullname="System.Collections.Generic.IReadOnlyCollection`1" preserve="all" />
+    <type fullname="System.Collections.Generic.IReadOnlyDictionary`2" preserve="all" />
+    <type fullname="System.Collections.Generic.IReadOnlyList`1" preserve="all" />
+    <type fullname="System.Collections.Generic.KeyNotFoundException" preserve="all" />
+    <type fullname="System.Collections.Generic.KeyValuePair`2" preserve="all" />
+    <type fullname="System.Collections.Generic.List`1" preserve="all" />
+    <type fullname="System.Collections.Generic.List`1/Enumerator" preserve="all" />
+    <type fullname="System.Collections.IEnumerator" preserve="all" />
+    <type fullname="System.Comparison`1" preserve="all" />
+    <type fullname="System.DateTime" preserve="all" />
+    <type fullname="System.Decimal" preserve="all" />
+    <type fullname="System.Delegate" preserve="all" />
+    <type fullname="System.Diagnostics.ConditionalAttribute" preserve="all" />
+    <type fullname="System.Diagnostics.DebuggableAttribute" preserve="all" />
+    <type fullname="System.Diagnostics.DebuggableAttribute/DebuggingModes" preserve="all" />
+    <type fullname="System.Diagnostics.DebuggerHiddenAttribute" preserve="all" />
+    <type fullname="System.Double" preserve="all" />
+    <type fullname="System.Enum" preserve="all" />
+    <type fullname="System.Environment" preserve="all" />
+    <type fullname="System.EventHandler`1" preserve="all" />
+    <type fullname="System.Exception" preserve="all" />
+    <type fullname="System.FlagsAttribute" preserve="all" />
+    <type fullname="System.FormatException" preserve="all" />
+    <type fullname="System.Func`1" preserve="all" />
+    <type fullname="System.Func`2" preserve="all" />
+    <type fullname="System.Func`3" preserve="all" />
+    <type fullname="System.Func`4" preserve="all" />
+    <type fullname="System.Globalization.CultureInfo" preserve="all" />
+    <type fullname="System.IComparable`1" preserve="all" />
+    <type fullname="System.IDisposable" preserve="all" />
+    <type fullname="System.IEquatable`1" preserve="all" />
+    <type fullname="System.IFormatProvider" preserve="all" />
+    <type fullname="System.IO.Path" preserve="all" />
+    <type fullname="System.IProgress`1" preserve="all" />
+    <type fullname="System.IServiceProvider" preserve="all" />
+    <type fullname="System.Int32" preserve="all" />
+    <type fullname="System.Int64" preserve="all" />
+    <type fullname="System.InvalidCastException" preserve="all" />
+    <type fullname="System.InvalidOperationException" preserve="all" />
+    <type fullname="System.Math" preserve="all" />
+    <type fullname="System.MathF" preserve="all" />
+    <type fullname="System.MidpointRounding" preserve="all" />
+    <type fullname="System.NotImplementedException" preserve="all" />
+    <type fullname="System.NotSupportedException" preserve="all" />
+    <type fullname="System.NullReferenceException" preserve="all" />
+    <type fullname="System.Nullable`1" preserve="all" />
+    <type fullname="System.Object" preserve="all" />
+    <type fullname="System.ObjectDisposedException" preserve="all" />
+    <type fullname="System.OperationCanceledException" preserve="all" />
+    <type fullname="System.ParamArrayAttribute" preserve="all" />
+    <type fullname="System.Predicate`1" preserve="all" />
+    <type fullname="System.Random" preserve="all" />
+    <type fullname="System.Reflection.Assembly" preserve="all" />
+    <type fullname="System.Reflection.DefaultMemberAttribute" preserve="all" />
+    <type fullname="System.Reflection.MemberInfo" preserve="all" />
+    <type fullname="System.Reflection.MethodBase" preserve="all" />
+    <type fullname="System.Reflection.MethodInfo" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.AsyncStateMachineAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.AsyncTaskMethodBuilder" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.CompilationRelaxationsAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.CompilerGeneratedAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.ExtensionAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.IAsyncStateMachine" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.InternalsVisibleToAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.IsReadOnlyAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.IteratorStateMachineAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.RuntimeCompatibilityAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.RuntimeHelpers" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.TaskAwaiter" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.TaskAwaiter`1" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.TupleElementNamesAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.YieldAwaitable" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.YieldAwaitable/YieldAwaiter" preserve="all" />
+    <type fullname="System.Runtime.ExceptionServices.ExceptionDispatchInfo" preserve="all" />
+    <type fullname="System.RuntimeFieldHandle" preserve="all" />
+    <type fullname="System.RuntimeMethodHandle" preserve="all" />
+    <type fullname="System.RuntimeTypeHandle" preserve="all" />
+    <type fullname="System.Single" preserve="all" />
+    <type fullname="System.String" preserve="all" />
+    <type fullname="System.StringComparer" preserve="all" />
+    <type fullname="System.StringComparison" preserve="all" />
+    <type fullname="System.StringSplitOptions" preserve="all" />
+    <type fullname="System.Text.StringBuilder" preserve="all" />
+    <type fullname="System.Threading.CancellationToken" preserve="all" />
+    <type fullname="System.Threading.CancellationTokenRegistration" preserve="all" />
+    <type fullname="System.Threading.CancellationTokenSource" preserve="all" />
+    <type fullname="System.Threading.Interlocked" preserve="all" />
+    <type fullname="System.Threading.SynchronizationContext" preserve="all" />
+    <type fullname="System.Threading.Tasks.Task" preserve="all" />
+    <type fullname="System.Threading.Tasks.TaskCompletionSource`1" preserve="all" />
+    <type fullname="System.Threading.Tasks.TaskCreationOptions" preserve="all" />
+    <type fullname="System.Threading.Tasks.Task`1" preserve="all" />
+    <type fullname="System.TimeSpan" preserve="all" />
+    <type fullname="System.Type" preserve="all" />
+    <type fullname="System.ValueTuple`2" preserve="all" />
+    <type fullname="System.ValueType" preserve="all" />
+  </assembly>
+  <assembly fullname="mvx-cross-polyfill">
+    <type fullname="System.Runtime.CompilerServices.IsExternalInit" preserve="all" />
+  </assembly>
+  <assembly fullname="mvx-cross-source">
+    <type fullname="MvvmCross.Base.IMvxDataConsumer" preserve="all" />
+    <type fullname="MvvmCross.Base.IMvxDisposeSource" preserve="all" />
+    <type fullname="MvvmCross.Base.MvxValueEventArgs`1" preserve="all" />
+    <type fullname="MvvmCross.Binding.BindingContext.IMvxBindingContextOwner" preserve="all" />
+    <type fullname="MvvmCross.Binding.BindingContext.MvxFluentBindingDescription`2" preserve="all" />
+    <type fullname="MvvmCross.Commands.IMvxAsyncCommand" preserve="all" />
+    <type fullname="MvvmCross.Commands.IMvxAsyncCommand`1" preserve="all" />
+    <type fullname="MvvmCross.Commands.IMvxCommand" preserve="all" />
+    <type fullname="MvvmCross.Commands.MvxAsyncCommand" preserve="all" />
+    <type fullname="MvvmCross.Commands.MvxCommand" preserve="all" />
+    <type fullname="MvvmCross.DependencyInjection.MvxServiceCollectionExtensions" preserve="all" />
+    <type fullname="MvvmCross.Logging.MvxLogHost" preserve="all" />
+    <type fullname="MvvmCross.Navigation.IMvxNavigationService" preserve="all" />
+    <type fullname="MvvmCross.ViewModels.IMvxAppStart" preserve="all" />
+    <type fullname="MvvmCross.ViewModels.IMvxBundle" preserve="all" />
+    <type fullname="MvvmCross.ViewModels.IMvxViewModel" preserve="all" />
+    <type fullname="MvvmCross.ViewModels.IMvxViewModel`1" preserve="all" />
+    <type fullname="MvvmCross.ViewModels.MvxAppStart" preserve="all" />
+    <type fullname="MvvmCross.ViewModels.MvxBundle" preserve="all" />
+    <type fullname="MvvmCross.ViewModels.MvxInteraction`1" preserve="all" />
+    <type fullname="MvvmCross.ViewModels.MvxNotifyPropertyChanged" preserve="all" />
+    <type fullname="MvvmCross.ViewModels.MvxPresentationHint" preserve="all" />
+    <type fullname="MvvmCross.ViewModels.MvxViewModel" preserve="all" />
+    <type fullname="MvvmCross.ViewModels.MvxViewModel`1" preserve="all" />
+    <type fullname="MvvmCross.Views.IMvxView" preserve="all" />
+  </assembly>
+  <assembly fullname="mvx.cross.engine">
+    <type fullname="BuildInPlugins.DataTables.IMvxTableProvider" preserve="all" />
+    <type fullname="Luban.BeanBase" preserve="all" />
+    <type fullname="Luban.StringUtil" preserve="all" />
+    <type fullname="MvvmCross.Plugin.Interactions.IMvxInteractionFacade" preserve="all" />
+    <type fullname="MvvmCross.Plugin.Interactions.IMvxToastHandle" preserve="all" />
+    <type fullname="MvvmCross.Plugin.Interactions.ViewModels.MvxDialogViewModelBase" preserve="all" />
+    <type fullname="MvvmCross.Plugin.Interactions.ViewModels.MvxDialogViewModelBase`1" preserve="all" />
+    <type fullname="MvvmCross.Plugin.Interactions.ViewModels.MvxNoResult" preserve="all" />
+    <type fullname="MvvmCross.Plugin.Interactions.Views.MvxDialogView`1" preserve="all" />
+    <type fullname="MvvmCross.Plugin.Localization.IMvxLanguageService" preserve="all" />
+    <type fullname="MvvmCross.Plugin.Localization.MvxLocalizationOptions" preserve="all" />
+    <type fullname="MvvmCross.Plugin.Settings.IMvxSettingsStore" preserve="all" />
+    <type fullname="MvvmCross.Plugin.Settings.MvxSettingsServiceCollectionExtensions" preserve="all" />
+    <type fullname="MvvmCross.Plugin.Settings.MvxSettingsStoreExtensions" preserve="all" />
+    <type fullname="MvxCross.Bindings.MvxNestedViewBinding`2" preserve="all" />
+    <type fullname="MvxCross.Bindings.MvxViewBindingSet`1" preserve="all" />
+    <type fullname="MvxCross.Contracts.IMvxSceneService" preserve="all" />
+    <type fullname="MvxCross.Contracts.MvxEngineAppEntryAbstract`1" preserve="all" />
+    <type fullname="MvxCross.Hosting.Bootstrap.IMvxBootstrapView" preserve="all" />
+    <type fullname="MvxCross.Presenters.Attributes.MvxEngineChildPresentationAttribute" preserve="all" />
+    <type fullname="MvxCross.Presenters.Attributes.MvxEngineRootPresentationAttribute" preserve="all" />
+    <type fullname="MvxCross.Presenters.Hints.MvxEngineClearPresentationHint" preserve="all" />
+    <type fullname="MvxCross.ViewModels.IMvxEngineAppStart" preserve="all" />
+    <type fullname="MvxCross.ViewModels.IMvxListHost" preserve="all" />
+    <type fullname="MvxCross.ViewModels.IMvxNestedEngineViewModel" preserve="all" />
+    <type fullname="MvxCross.ViewModels.MvxListItemViewModel" preserve="all" />
+    <type fullname="MvxCross.ViewModels.MvxListItemViewModel`1" preserve="all" />
+    <type fullname="MvxCross.ViewModels.MvxModalMaskViewModel" preserve="all" />
+    <type fullname="MvxCross.ViewModels.MvxTabHostViewModel`2" preserve="all" />
+    <type fullname="MvxCross.ViewModels.MvxTabItemViewModel`1" preserve="all" />
+    <type fullname="MvxCross.ViewModels.MvxViewModelExtensions" preserve="all" />
+    <type fullname="MvxCross.ViewModels.MvxViewModelHelper" preserve="all" />
+    <type fullname="MvxCross.Views.IMvxEngineView" preserve="all" />
+    <type fullname="MvxCross.Views.IMvxEngineViewStack" preserve="all" />
+    <type fullname="MvxCross.Views.IMvxNestedEngineView" preserve="all" />
+    <type fullname="MvxCross.Views.IMvxVisualNode" preserve="all" />
+    <type fullname="MvxCross.Views.MvxEngineLayerDefinition" preserve="all" />
+    <type fullname="MvxCross.Views.MvxEngineView" preserve="all" />
+    <type fullname="MvxCross.Views.MvxEngineView`1" preserve="all" />
+    <type fullname="MvxCross.Views.MvxListItemView`1" preserve="all" />
+    <type fullname="MvxCross.Views.MvxModalMaskView`1" preserve="all" />
+    <type fullname="MvxLanguage" preserve="all" />
+  </assembly>
+</linker>

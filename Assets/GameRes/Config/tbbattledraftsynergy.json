@@ -1,0 +1,4706 @@
+[
+  {
+    "id": 1,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 2,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Cupid",
+    "value": 1
+  },
+  {
+    "id": 3,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 4,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "TNT",
+    "value": 1
+  },
+  {
+    "id": 5,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 6,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 7,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Splime",
+    "value": -1
+  },
+  {
+    "id": 8,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Kingclops",
+    "value": 1
+  },
+  {
+    "id": 9,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Waster",
+    "value": 1
+  },
+  {
+    "id": 10,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 11,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Mole",
+    "value": -1
+  },
+  {
+    "id": 12,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 13,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 14,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Turtle",
+    "value": -1
+  },
+  {
+    "id": 15,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Spartan",
+    "value": -1
+  },
+  {
+    "id": 16,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Parasite",
+    "value": 1
+  },
+  {
+    "id": 17,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Cowboy",
+    "value": 1
+  },
+  {
+    "id": 18,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 19,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 20,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Villain",
+    "value": -1
+  },
+  {
+    "id": 21,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Goblin",
+    "value": -1
+  },
+  {
+    "id": 22,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 23,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 24,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 25,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 26,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 27,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 28,
+    "candidateUnitId": "Knight",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 29,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Knight",
+    "value": 1
+  },
+  {
+    "id": 30,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 31,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 32,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "TNT",
+    "value": 1
+  },
+  {
+    "id": 33,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 34,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 35,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Splime",
+    "value": 1
+  },
+  {
+    "id": 36,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Kingclops",
+    "value": 0
+  },
+  {
+    "id": 37,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Waster",
+    "value": 1
+  },
+  {
+    "id": 38,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Beetank",
+    "value": -1
+  },
+  {
+    "id": 39,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 40,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 41,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Wizard",
+    "value": -1
+  },
+  {
+    "id": 42,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 43,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Spartan",
+    "value": 1
+  },
+  {
+    "id": 44,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 45,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 46,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 47,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Agent",
+    "value": -1
+  },
+  {
+    "id": 48,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 49,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 50,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Totem",
+    "value": -1
+  },
+  {
+    "id": 51,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Engineer",
+    "value": -1
+  },
+  {
+    "id": 52,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Spider",
+    "value": -1
+  },
+  {
+    "id": 53,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 54,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Captain",
+    "value": 1
+  },
+  {
+    "id": 55,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 56,
+    "candidateUnitId": "Cupid",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 57,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 58,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 59,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 60,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "TNT",
+    "value": -1
+  },
+  {
+    "id": 61,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 62,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 63,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Splime",
+    "value": -1
+  },
+  {
+    "id": 64,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Kingclops",
+    "value": 1
+  },
+  {
+    "id": 65,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Waster",
+    "value": -1
+  },
+  {
+    "id": 66,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 67,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 68,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 69,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 70,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 71,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 72,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 73,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 74,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 75,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 76,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 77,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 78,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 79,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 80,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 81,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 82,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Captain",
+    "value": -1
+  },
+  {
+    "id": 83,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 84,
+    "candidateUnitId": "Goose",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 85,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Knight",
+    "value": 1
+  },
+  {
+    "id": 86,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Cupid",
+    "value": 1
+  },
+  {
+    "id": 87,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Goose",
+    "value": -1
+  },
+  {
+    "id": 88,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "TNT",
+    "value": 0
+  },
+  {
+    "id": 89,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Snail",
+    "value": 1
+  },
+  {
+    "id": 90,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 91,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Splime",
+    "value": 1
+  },
+  {
+    "id": 92,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Kingclops",
+    "value": 1
+  },
+  {
+    "id": 93,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Waster",
+    "value": -1
+  },
+  {
+    "id": 94,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 95,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Mole",
+    "value": 1
+  },
+  {
+    "id": 96,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 97,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 98,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Turtle",
+    "value": -1
+  },
+  {
+    "id": 99,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Spartan",
+    "value": 1
+  },
+  {
+    "id": 100,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 101,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Cowboy",
+    "value": 1
+  },
+  {
+    "id": 102,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 103,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 104,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 105,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Goblin",
+    "value": -1
+  },
+  {
+    "id": 106,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 107,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 108,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 109,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Dragon",
+    "value": 1
+  },
+  {
+    "id": 110,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Captain",
+    "value": -1
+  },
+  {
+    "id": 111,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 112,
+    "candidateUnitId": "TNT",
+    "deckUnitId": "Cooktopus",
+    "value": -1
+  },
+  {
+    "id": 113,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 114,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 115,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 116,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "TNT",
+    "value": 1
+  },
+  {
+    "id": 117,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 118,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 119,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 120,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Kingclops",
+    "value": 0
+  },
+  {
+    "id": 121,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Waster",
+    "value": 1
+  },
+  {
+    "id": 122,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Beetank",
+    "value": -1
+  },
+  {
+    "id": 123,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 124,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 125,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Wizard",
+    "value": -1
+  },
+  {
+    "id": 126,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 127,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 128,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 129,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 130,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 131,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Agent",
+    "value": -1
+  },
+  {
+    "id": 132,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 133,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 134,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Totem",
+    "value": -1
+  },
+  {
+    "id": 135,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Engineer",
+    "value": -1
+  },
+  {
+    "id": 136,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Spider",
+    "value": -1
+  },
+  {
+    "id": 137,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 138,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 139,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Astra",
+    "value": -1
+  },
+  {
+    "id": 140,
+    "candidateUnitId": "Snail",
+    "deckUnitId": "Cooktopus",
+    "value": 1
+  },
+  {
+    "id": 141,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 142,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Cupid",
+    "value": 1
+  },
+  {
+    "id": 143,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 144,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "TNT",
+    "value": 0
+  },
+  {
+    "id": 145,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Snail",
+    "value": 1
+  },
+  {
+    "id": 146,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 147,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 148,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Kingclops",
+    "value": -1
+  },
+  {
+    "id": 149,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 150,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Beetank",
+    "value": 1
+  },
+  {
+    "id": 151,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Mole",
+    "value": -1
+  },
+  {
+    "id": 152,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Sniper",
+    "value": -1
+  },
+  {
+    "id": 153,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Wizard",
+    "value": -1
+  },
+  {
+    "id": 154,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 155,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 156,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Parasite",
+    "value": -1
+  },
+  {
+    "id": 157,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 158,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 159,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 160,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 161,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 162,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 163,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Engineer",
+    "value": 1
+  },
+  {
+    "id": 164,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Spider",
+    "value": 1
+  },
+  {
+    "id": 165,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 166,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Captain",
+    "value": -1
+  },
+  {
+    "id": 167,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 168,
+    "candidateUnitId": "Assassin",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 169,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Knight",
+    "value": -1
+  },
+  {
+    "id": 170,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Cupid",
+    "value": 1
+  },
+  {
+    "id": 171,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Goose",
+    "value": -1
+  },
+  {
+    "id": 172,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "TNT",
+    "value": 1
+  },
+  {
+    "id": 173,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 174,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 175,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 176,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Kingclops",
+    "value": 1
+  },
+  {
+    "id": 177,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 178,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Beetank",
+    "value": 1
+  },
+  {
+    "id": 179,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Mole",
+    "value": -1
+  },
+  {
+    "id": 180,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 181,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 182,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 183,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Spartan",
+    "value": -1
+  },
+  {
+    "id": 184,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Parasite",
+    "value": 1
+  },
+  {
+    "id": 185,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Cowboy",
+    "value": 1
+  },
+  {
+    "id": 186,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 187,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 188,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Villain",
+    "value": -1
+  },
+  {
+    "id": 189,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Goblin",
+    "value": -1
+  },
+  {
+    "id": 190,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 191,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 192,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 193,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Dragon",
+    "value": 1
+  },
+  {
+    "id": 194,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 195,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 196,
+    "candidateUnitId": "Splime",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 197,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Knight",
+    "value": 1
+  },
+  {
+    "id": 198,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 199,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Goose",
+    "value": 1
+  },
+  {
+    "id": 200,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "TNT",
+    "value": 1
+  },
+  {
+    "id": 201,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 202,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Assassin",
+    "value": -1
+  },
+  {
+    "id": 203,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Splime",
+    "value": 1
+  },
+  {
+    "id": 204,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Kingclops",
+    "value": 0
+  },
+  {
+    "id": 205,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 206,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 207,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Mole",
+    "value": -1
+  },
+  {
+    "id": 208,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 209,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 210,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 211,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Spartan",
+    "value": 1
+  },
+  {
+    "id": 212,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Parasite",
+    "value": -1
+  },
+  {
+    "id": 213,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 214,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 215,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Agent",
+    "value": 1
+  },
+  {
+    "id": 216,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 217,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 218,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Totem",
+    "value": -1
+  },
+  {
+    "id": 219,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Engineer",
+    "value": 1
+  },
+  {
+    "id": 220,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Spider",
+    "value": -1
+  },
+  {
+    "id": 221,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Dragon",
+    "value": -1
+  },
+  {
+    "id": 222,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Captain",
+    "value": -1
+  },
+  {
+    "id": 223,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 224,
+    "candidateUnitId": "Kingclops",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 225,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Knight",
+    "value": 1
+  },
+  {
+    "id": 226,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Cupid",
+    "value": 1
+  },
+  {
+    "id": 227,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Goose",
+    "value": -1
+  },
+  {
+    "id": 228,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "TNT",
+    "value": -1
+  },
+  {
+    "id": 229,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Snail",
+    "value": 1
+  },
+  {
+    "id": 230,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 231,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 232,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Kingclops",
+    "value": 0
+  },
+  {
+    "id": 233,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 234,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Beetank",
+    "value": 1
+  },
+  {
+    "id": 235,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 236,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 237,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Wizard",
+    "value": 0
+  },
+  {
+    "id": 238,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 239,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Spartan",
+    "value": 1
+  },
+  {
+    "id": 240,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Parasite",
+    "value": 1
+  },
+  {
+    "id": 241,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Cowboy",
+    "value": 1
+  },
+  {
+    "id": 242,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 243,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 244,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Villain",
+    "value": -1
+  },
+  {
+    "id": 245,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Goblin",
+    "value": -1
+  },
+  {
+    "id": 246,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 247,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Engineer",
+    "value": -1
+  },
+  {
+    "id": 248,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 249,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Dragon",
+    "value": 1
+  },
+  {
+    "id": 250,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 251,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 252,
+    "candidateUnitId": "Waster",
+    "deckUnitId": "Cooktopus",
+    "value": -1
+  },
+  {
+    "id": 253,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 254,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Cupid",
+    "value": -1
+  },
+  {
+    "id": 255,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 256,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "TNT",
+    "value": 0
+  },
+  {
+    "id": 257,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Snail",
+    "value": -1
+  },
+  {
+    "id": 258,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Assassin",
+    "value": 1
+  },
+  {
+    "id": 259,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Splime",
+    "value": 1
+  },
+  {
+    "id": 260,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Kingclops",
+    "value": 0
+  },
+  {
+    "id": 261,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Waster",
+    "value": 1
+  },
+  {
+    "id": 262,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 263,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 264,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 265,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Wizard",
+    "value": 0
+  },
+  {
+    "id": 266,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 267,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 268,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 269,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Cowboy",
+    "value": -1
+  },
+  {
+    "id": 270,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 271,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Agent",
+    "value": -1
+  },
+  {
+    "id": 272,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 273,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Goblin",
+    "value": 1
+  },
+  {
+    "id": 274,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Totem",
+    "value": -1
+  },
+  {
+    "id": 275,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Engineer",
+    "value": -1
+  },
+  {
+    "id": 276,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Spider",
+    "value": -1
+  },
+  {
+    "id": 277,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 278,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 279,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 280,
+    "candidateUnitId": "Beetank",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 281,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Knight",
+    "value": -1
+  },
+  {
+    "id": 282,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 283,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 284,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "TNT",
+    "value": 1
+  },
+  {
+    "id": 285,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 286,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Assassin",
+    "value": -1
+  },
+  {
+    "id": 287,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Splime",
+    "value": -1
+  },
+  {
+    "id": 288,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Kingclops",
+    "value": -1
+  },
+  {
+    "id": 289,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 290,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 291,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 292,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 293,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 294,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 295,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 296,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Parasite",
+    "value": -1
+  },
+  {
+    "id": 297,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 298,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "ManEater",
+    "value": -1
+  },
+  {
+    "id": 299,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Agent",
+    "value": 1
+  },
+  {
+    "id": 300,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 301,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 302,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 303,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 304,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 305,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 306,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Captain",
+    "value": -1
+  },
+  {
+    "id": 307,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 308,
+    "candidateUnitId": "Mole",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 309,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 310,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 311,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 312,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "TNT",
+    "value": 0
+  },
+  {
+    "id": 313,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 314,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Assassin",
+    "value": -1
+  },
+  {
+    "id": 315,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 316,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Kingclops",
+    "value": 0
+  },
+  {
+    "id": 317,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 318,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 319,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 320,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 321,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Wizard",
+    "value": -1
+  },
+  {
+    "id": 322,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 323,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 324,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 325,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 326,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 327,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Agent",
+    "value": 1
+  },
+  {
+    "id": 328,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Villain",
+    "value": 1
+  },
+  {
+    "id": 329,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 330,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Totem",
+    "value": -1
+  },
+  {
+    "id": 331,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Engineer",
+    "value": -1
+  },
+  {
+    "id": 332,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Spider",
+    "value": -1
+  },
+  {
+    "id": 333,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 334,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 335,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 336,
+    "candidateUnitId": "Sniper",
+    "deckUnitId": "Cooktopus",
+    "value": 1
+  },
+  {
+    "id": 337,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Knight",
+    "value": 1
+  },
+  {
+    "id": 338,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Cupid",
+    "value": -1
+  },
+  {
+    "id": 339,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Goose",
+    "value": 1
+  },
+  {
+    "id": 340,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "TNT",
+    "value": 1
+  },
+  {
+    "id": 341,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Snail",
+    "value": -1
+  },
+  {
+    "id": 342,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Assassin",
+    "value": -1
+  },
+  {
+    "id": 343,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Splime",
+    "value": 1
+  },
+  {
+    "id": 344,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Kingclops",
+    "value": 1
+  },
+  {
+    "id": 345,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 346,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 347,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Mole",
+    "value": 1
+  },
+  {
+    "id": 348,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Sniper",
+    "value": -1
+  },
+  {
+    "id": 349,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Wizard",
+    "value": 0
+  },
+  {
+    "id": 350,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Turtle",
+    "value": 1
+  },
+  {
+    "id": 351,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Spartan",
+    "value": 1
+  },
+  {
+    "id": 352,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Parasite",
+    "value": -1
+  },
+  {
+    "id": 353,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Cowboy",
+    "value": -1
+  },
+  {
+    "id": 354,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 355,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 356,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Villain",
+    "value": 1
+  },
+  {
+    "id": 357,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Goblin",
+    "value": 1
+  },
+  {
+    "id": 358,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Totem",
+    "value": 1
+  },
+  {
+    "id": 359,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Engineer",
+    "value": -1
+  },
+  {
+    "id": 360,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 361,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Dragon",
+    "value": -1
+  },
+  {
+    "id": 362,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Captain",
+    "value": 1
+  },
+  {
+    "id": 363,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 364,
+    "candidateUnitId": "Wizard",
+    "deckUnitId": "Cooktopus",
+    "value": 1
+  },
+  {
+    "id": 365,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Knight",
+    "value": -1
+  },
+  {
+    "id": 366,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 367,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 368,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "TNT",
+    "value": -1
+  },
+  {
+    "id": 369,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 370,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 371,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 372,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Kingclops",
+    "value": 0
+  },
+  {
+    "id": 373,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 374,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 375,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 376,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 377,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 378,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 379,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Spartan",
+    "value": -1
+  },
+  {
+    "id": 380,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 381,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 382,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 383,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 384,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Villain",
+    "value": -1
+  },
+  {
+    "id": 385,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 386,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Totem",
+    "value": 1
+  },
+  {
+    "id": 387,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Engineer",
+    "value": 1
+  },
+  {
+    "id": 388,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 389,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 390,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 391,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 392,
+    "candidateUnitId": "Turtle",
+    "deckUnitId": "Cooktopus",
+    "value": 1
+  },
+  {
+    "id": 393,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Knight",
+    "value": -1
+  },
+  {
+    "id": 394,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Cupid",
+    "value": 1
+  },
+  {
+    "id": 395,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 396,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "TNT",
+    "value": 1
+  },
+  {
+    "id": 397,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 398,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 399,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Splime",
+    "value": -1
+  },
+  {
+    "id": 400,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Kingclops",
+    "value": 1
+  },
+  {
+    "id": 401,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Waster",
+    "value": 1
+  },
+  {
+    "id": 402,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 403,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 404,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 405,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 406,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Turtle",
+    "value": -1
+  },
+  {
+    "id": 407,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 408,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Parasite",
+    "value": 1
+  },
+  {
+    "id": 409,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Cowboy",
+    "value": 1
+  },
+  {
+    "id": 410,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 411,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 412,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Villain",
+    "value": -1
+  },
+  {
+    "id": 413,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Goblin",
+    "value": -1
+  },
+  {
+    "id": 414,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 415,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 416,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 417,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 418,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 419,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 420,
+    "candidateUnitId": "Spartan",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 421,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Knight",
+    "value": 1
+  },
+  {
+    "id": 422,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 423,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 424,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "TNT",
+    "value": 0
+  },
+  {
+    "id": 425,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 426,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Assassin",
+    "value": -1
+  },
+  {
+    "id": 427,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Splime",
+    "value": 1
+  },
+  {
+    "id": 428,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Kingclops",
+    "value": -1
+  },
+  {
+    "id": 429,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Waster",
+    "value": 1
+  },
+  {
+    "id": 430,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 431,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Mole",
+    "value": -1
+  },
+  {
+    "id": 432,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 433,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Wizard",
+    "value": -1
+  },
+  {
+    "id": 434,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 435,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Spartan",
+    "value": 1
+  },
+  {
+    "id": 436,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 437,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 438,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "ManEater",
+    "value": -1
+  },
+  {
+    "id": 439,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Agent",
+    "value": 1
+  },
+  {
+    "id": 440,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Villain",
+    "value": 1
+  },
+  {
+    "id": 441,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 442,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Totem",
+    "value": -1
+  },
+  {
+    "id": 443,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 444,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 445,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 446,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Captain",
+    "value": 1
+  },
+  {
+    "id": 447,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 448,
+    "candidateUnitId": "Parasite",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 449,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Knight",
+    "value": 1
+  },
+  {
+    "id": 450,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 451,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 452,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "TNT",
+    "value": 1
+  },
+  {
+    "id": 453,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 454,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 455,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Splime",
+    "value": 1
+  },
+  {
+    "id": 456,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Kingclops",
+    "value": 0
+  },
+  {
+    "id": 457,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Waster",
+    "value": 1
+  },
+  {
+    "id": 458,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Beetank",
+    "value": -1
+  },
+  {
+    "id": 459,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 460,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 461,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Wizard",
+    "value": -1
+  },
+  {
+    "id": 462,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 463,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Spartan",
+    "value": 1
+  },
+  {
+    "id": 464,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 465,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 466,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 467,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 468,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Villain",
+    "value": -1
+  },
+  {
+    "id": 469,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 470,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Totem",
+    "value": -1
+  },
+  {
+    "id": 471,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Engineer",
+    "value": -1
+  },
+  {
+    "id": 472,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 473,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 474,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Captain",
+    "value": 1
+  },
+  {
+    "id": 475,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 476,
+    "candidateUnitId": "Cowboy",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 477,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Knight",
+    "value": 1
+  },
+  {
+    "id": 478,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 479,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Goose",
+    "value": 1
+  },
+  {
+    "id": 480,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "TNT",
+    "value": 1
+  },
+  {
+    "id": 481,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 482,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 483,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Splime",
+    "value": 1
+  },
+  {
+    "id": 484,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Kingclops",
+    "value": 1
+  },
+  {
+    "id": 485,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Waster",
+    "value": 1
+  },
+  {
+    "id": 486,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 487,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Mole",
+    "value": -1
+  },
+  {
+    "id": 488,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 489,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 490,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Turtle",
+    "value": 1
+  },
+  {
+    "id": 491,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Spartan",
+    "value": 1
+  },
+  {
+    "id": 492,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Parasite",
+    "value": -1
+  },
+  {
+    "id": 493,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 494,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 495,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 496,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Villain",
+    "value": -1
+  },
+  {
+    "id": 497,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 498,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 499,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 500,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 501,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Dragon",
+    "value": -1
+  },
+  {
+    "id": 502,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 503,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 504,
+    "candidateUnitId": "ManEater",
+    "deckUnitId": "Cooktopus",
+    "value": 1
+  },
+  {
+    "id": 505,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 506,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Cupid",
+    "value": 1
+  },
+  {
+    "id": 507,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 508,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "TNT",
+    "value": 0
+  },
+  {
+    "id": 509,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Snail",
+    "value": 1
+  },
+  {
+    "id": 510,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 511,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 512,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Kingclops",
+    "value": -1
+  },
+  {
+    "id": 513,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 514,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Beetank",
+    "value": 1
+  },
+  {
+    "id": 515,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Mole",
+    "value": -1
+  },
+  {
+    "id": 516,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Sniper",
+    "value": -1
+  },
+  {
+    "id": 517,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Wizard",
+    "value": 0
+  },
+  {
+    "id": 518,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 519,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 520,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Parasite",
+    "value": -1
+  },
+  {
+    "id": 521,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 522,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 523,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 524,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 525,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 526,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Totem",
+    "value": -1
+  },
+  {
+    "id": 527,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 528,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 529,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 530,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Captain",
+    "value": -1
+  },
+  {
+    "id": 531,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 532,
+    "candidateUnitId": "Agent",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 533,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Knight",
+    "value": 1
+  },
+  {
+    "id": 534,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 535,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 536,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "TNT",
+    "value": 0
+  },
+  {
+    "id": 537,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 538,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 539,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Splime",
+    "value": 1
+  },
+  {
+    "id": 540,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Kingclops",
+    "value": 0
+  },
+  {
+    "id": 541,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Waster",
+    "value": 1
+  },
+  {
+    "id": 542,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 543,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 544,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Sniper",
+    "value": -1
+  },
+  {
+    "id": 545,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Wizard",
+    "value": -1
+  },
+  {
+    "id": 546,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Turtle",
+    "value": 1
+  },
+  {
+    "id": 547,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Spartan",
+    "value": 1
+  },
+  {
+    "id": 548,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Parasite",
+    "value": -1
+  },
+  {
+    "id": 549,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Cowboy",
+    "value": 1
+  },
+  {
+    "id": 550,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 551,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 552,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 553,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 554,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Totem",
+    "value": -1
+  },
+  {
+    "id": 555,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Engineer",
+    "value": 1
+  },
+  {
+    "id": 556,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Spider",
+    "value": 1
+  },
+  {
+    "id": 557,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 558,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Captain",
+    "value": 1
+  },
+  {
+    "id": 559,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 560,
+    "candidateUnitId": "Villain",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 561,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Knight",
+    "value": 1
+  },
+  {
+    "id": 562,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 563,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 564,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "TNT",
+    "value": 1
+  },
+  {
+    "id": 565,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 566,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 567,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Splime",
+    "value": 1
+  },
+  {
+    "id": 568,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Kingclops",
+    "value": 0
+  },
+  {
+    "id": 569,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Waster",
+    "value": 1
+  },
+  {
+    "id": 570,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Beetank",
+    "value": -1
+  },
+  {
+    "id": 571,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 572,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 573,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Wizard",
+    "value": -1
+  },
+  {
+    "id": 574,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 575,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Spartan",
+    "value": 1
+  },
+  {
+    "id": 576,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 577,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 578,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 579,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 580,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 581,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 582,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Totem",
+    "value": 1
+  },
+  {
+    "id": 583,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 584,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 585,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 586,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Captain",
+    "value": 1
+  },
+  {
+    "id": 587,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Astra",
+    "value": -1
+  },
+  {
+    "id": 588,
+    "candidateUnitId": "Goblin",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 589,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 590,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Cupid",
+    "value": 1
+  },
+  {
+    "id": 591,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 592,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "TNT",
+    "value": 0
+  },
+  {
+    "id": 593,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Snail",
+    "value": 1
+  },
+  {
+    "id": 594,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 595,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 596,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Kingclops",
+    "value": 1
+  },
+  {
+    "id": 597,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 598,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Beetank",
+    "value": 1
+  },
+  {
+    "id": 599,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 600,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Sniper",
+    "value": 1
+  },
+  {
+    "id": 601,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Wizard",
+    "value": -1
+  },
+  {
+    "id": 602,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Turtle",
+    "value": -1
+  },
+  {
+    "id": 603,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 604,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Parasite",
+    "value": 1
+  },
+  {
+    "id": 605,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Cowboy",
+    "value": 1
+  },
+  {
+    "id": 606,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 607,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Agent",
+    "value": 1
+  },
+  {
+    "id": 608,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Villain",
+    "value": 1
+  },
+  {
+    "id": 609,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Goblin",
+    "value": -1
+  },
+  {
+    "id": 610,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 611,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Engineer",
+    "value": -1
+  },
+  {
+    "id": 612,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Spider",
+    "value": -1
+  },
+  {
+    "id": 613,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 614,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 615,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 616,
+    "candidateUnitId": "Totem",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 617,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 618,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Cupid",
+    "value": 1
+  },
+  {
+    "id": 619,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 620,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "TNT",
+    "value": 0
+  },
+  {
+    "id": 621,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Snail",
+    "value": 1
+  },
+  {
+    "id": 622,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Assassin",
+    "value": -1
+  },
+  {
+    "id": 623,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 624,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Kingclops",
+    "value": -1
+  },
+  {
+    "id": 625,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Waster",
+    "value": 1
+  },
+  {
+    "id": 626,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Beetank",
+    "value": 1
+  },
+  {
+    "id": 627,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 628,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Sniper",
+    "value": 1
+  },
+  {
+    "id": 629,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 630,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Turtle",
+    "value": -1
+  },
+  {
+    "id": 631,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 632,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 633,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Cowboy",
+    "value": 1
+  },
+  {
+    "id": 634,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 635,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 636,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Villain",
+    "value": -1
+  },
+  {
+    "id": 637,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 638,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Totem",
+    "value": 1
+  },
+  {
+    "id": 639,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 640,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Spider",
+    "value": -1
+  },
+  {
+    "id": 641,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 642,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Captain",
+    "value": 1
+  },
+  {
+    "id": 643,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 644,
+    "candidateUnitId": "Engineer",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 645,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 646,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Cupid",
+    "value": 1
+  },
+  {
+    "id": 647,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 648,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "TNT",
+    "value": 0
+  },
+  {
+    "id": 649,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Snail",
+    "value": 1
+  },
+  {
+    "id": 650,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Assassin",
+    "value": -1
+  },
+  {
+    "id": 651,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 652,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Kingclops",
+    "value": 1
+  },
+  {
+    "id": 653,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 654,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Beetank",
+    "value": 1
+  },
+  {
+    "id": 655,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 656,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Sniper",
+    "value": 1
+  },
+  {
+    "id": 657,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Wizard",
+    "value": 0
+  },
+  {
+    "id": 658,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 659,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 660,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 661,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 662,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 663,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 664,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Villain",
+    "value": -1
+  },
+  {
+    "id": 665,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 666,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Totem",
+    "value": 1
+  },
+  {
+    "id": 667,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Engineer",
+    "value": 1
+  },
+  {
+    "id": 668,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 669,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 670,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Captain",
+    "value": 1
+  },
+  {
+    "id": 671,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 672,
+    "candidateUnitId": "Spider",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 673,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 674,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 675,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 676,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "TNT",
+    "value": -1
+  },
+  {
+    "id": 677,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 678,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 679,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Splime",
+    "value": -1
+  },
+  {
+    "id": 680,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Kingclops",
+    "value": 1
+  },
+  {
+    "id": 681,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Waster",
+    "value": -1
+  },
+  {
+    "id": 682,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 683,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 684,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 685,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 686,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 687,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 688,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 689,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 690,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 691,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 692,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 693,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 694,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 695,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 696,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 697,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 698,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 699,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 700,
+    "candidateUnitId": "Dragon",
+    "deckUnitId": "Cooktopus",
+    "value": -1
+  },
+  {
+    "id": 701,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 702,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Cupid",
+    "value": 1
+  },
+  {
+    "id": 703,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Goose",
+    "value": -1
+  },
+  {
+    "id": 704,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "TNT",
+    "value": -1
+  },
+  {
+    "id": 705,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Snail",
+    "value": 0
+  },
+  {
+    "id": 706,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Assassin",
+    "value": -1
+  },
+  {
+    "id": 707,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 708,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Kingclops",
+    "value": -1
+  },
+  {
+    "id": 709,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 710,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 711,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Mole",
+    "value": -1
+  },
+  {
+    "id": 712,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Sniper",
+    "value": 0
+  },
+  {
+    "id": 713,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 714,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Turtle",
+    "value": 0
+  },
+  {
+    "id": 715,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 716,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Parasite",
+    "value": 1
+  },
+  {
+    "id": 717,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Cowboy",
+    "value": 1
+  },
+  {
+    "id": 718,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "ManEater",
+    "value": 0
+  },
+  {
+    "id": 719,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Agent",
+    "value": -1
+  },
+  {
+    "id": 720,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Villain",
+    "value": 1
+  },
+  {
+    "id": 721,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Goblin",
+    "value": 1
+  },
+  {
+    "id": 722,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 723,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Engineer",
+    "value": 1
+  },
+  {
+    "id": 724,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Spider",
+    "value": 1
+  },
+  {
+    "id": 725,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 726,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 727,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 728,
+    "candidateUnitId": "Captain",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  },
+  {
+    "id": 729,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Knight",
+    "value": 1
+  },
+  {
+    "id": 730,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 731,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Goose",
+    "value": 1
+  },
+  {
+    "id": 732,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "TNT",
+    "value": 0
+  },
+  {
+    "id": 733,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Snail",
+    "value": -1
+  },
+  {
+    "id": 734,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 735,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Splime",
+    "value": 1
+  },
+  {
+    "id": 736,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Kingclops",
+    "value": 1
+  },
+  {
+    "id": 737,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Waster",
+    "value": 0
+  },
+  {
+    "id": 738,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 739,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 740,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Sniper",
+    "value": 1
+  },
+  {
+    "id": 741,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Wizard",
+    "value": 0
+  },
+  {
+    "id": 742,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Turtle",
+    "value": 1
+  },
+  {
+    "id": 743,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Spartan",
+    "value": 1
+  },
+  {
+    "id": 744,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Parasite",
+    "value": 1
+  },
+  {
+    "id": 745,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Cowboy",
+    "value": 1
+  },
+  {
+    "id": 746,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 747,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 748,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 749,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Goblin",
+    "value": -1
+  },
+  {
+    "id": 750,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 751,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 752,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Spider",
+    "value": 1
+  },
+  {
+    "id": 753,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Dragon",
+    "value": 0
+  },
+  {
+    "id": 754,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Captain",
+    "value": 1
+  },
+  {
+    "id": 755,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Astra",
+    "value": 0
+  },
+  {
+    "id": 756,
+    "candidateUnitId": "Astra",
+    "deckUnitId": "Cooktopus",
+    "value": 1
+  },
+  {
+    "id": 757,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Knight",
+    "value": 0
+  },
+  {
+    "id": 758,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Cupid",
+    "value": 0
+  },
+  {
+    "id": 759,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Goose",
+    "value": 0
+  },
+  {
+    "id": 760,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "TNT",
+    "value": -1
+  },
+  {
+    "id": 761,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Snail",
+    "value": 1
+  },
+  {
+    "id": 762,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Assassin",
+    "value": 0
+  },
+  {
+    "id": 763,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Splime",
+    "value": 0
+  },
+  {
+    "id": 764,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Kingclops",
+    "value": 0
+  },
+  {
+    "id": 765,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Waster",
+    "value": -1
+  },
+  {
+    "id": 766,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Beetank",
+    "value": 0
+  },
+  {
+    "id": 767,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Mole",
+    "value": 0
+  },
+  {
+    "id": 768,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Sniper",
+    "value": 1
+  },
+  {
+    "id": 769,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Wizard",
+    "value": 1
+  },
+  {
+    "id": 770,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Turtle",
+    "value": 1
+  },
+  {
+    "id": 771,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Spartan",
+    "value": 0
+  },
+  {
+    "id": 772,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Parasite",
+    "value": 0
+  },
+  {
+    "id": 773,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Cowboy",
+    "value": 0
+  },
+  {
+    "id": 774,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "ManEater",
+    "value": 1
+  },
+  {
+    "id": 775,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Agent",
+    "value": 0
+  },
+  {
+    "id": 776,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Villain",
+    "value": 0
+  },
+  {
+    "id": 777,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Goblin",
+    "value": 0
+  },
+  {
+    "id": 778,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Totem",
+    "value": 0
+  },
+  {
+    "id": 779,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Engineer",
+    "value": 0
+  },
+  {
+    "id": 780,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Spider",
+    "value": 0
+  },
+  {
+    "id": 781,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Dragon",
+    "value": -1
+  },
+  {
+    "id": 782,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Captain",
+    "value": 0
+  },
+  {
+    "id": 783,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Astra",
+    "value": 1
+  },
+  {
+    "id": 784,
+    "candidateUnitId": "Cooktopus",
+    "deckUnitId": "Cooktopus",
+    "value": 0
+  }
+]

@@ -1,0 +1,112 @@
+﻿using System;
+using System.Threading;
+using System.Threading.Tasks;
+using Microsoft.Extensions.DependencyInjection;
+using MvvmCross.Localization;
+using MvvmCross.Plugin.Settings;
+using MvxCross.Contracts;
+using MvxFramework.Runtime.Binding;
+using MvxFramework.Runtime.Hosting;
+using MvxFramework.Runtime.Hosting.Bootstrap;
+using MvxFramework.Runtime.Localization;
+using MvxFramework.Runtime.Platform;
+using UnityEngine;
+using YooAsset;
+using Object = UnityEngine.Object;
+
+namespace MvxFramework.Runtime.Bootstrap
+{
+#nullable enable
+    public class StartHostBootstrapStep : IMvxBootstrapStep
+    {
+        public string Name => "boot.step.start_host";
+
+        private readonly Transform _uiRoot;
+        private readonly IMvxUnityAppEntry _appEntry;
+        
+        public StartHostBootstrapStep(string appEntryTypeFullName, Transform? uiRoot)
+        {
+            if (string.IsNullOrWhiteSpace(appEntryTypeFullName))
+                throw new ArgumentException(nameof(appEntryTypeFullName));
+            
+            if (uiRoot == null)
+                throw new InvalidOperationException("请在 MvxRuntimeHost 的 Inspector 上指定 UIRoot（通常是 Canvas 下的一个节点）。");
+
+            _uiRoot = uiRoot;
+            Object.DontDestroyOnLoad(_uiRoot);
+            _appEntry = CreateAppEntryInstance(appEntryTypeFullName);
+        }
+
+        private IMvxUnityAppEntry CreateAppEntryInstance(string appEntryTypeFullName)
+        {
+            Type? appEntryType = null;
+            foreach (var assembly in AppDomain.CurrentDomain.GetAssemblies())
+            {
+                appEntryType = assembly.GetType(appEntryTypeFullName);
+                if (appEntryType != null) 
+                    break;
+            }
+            
+            if (appEntryType == null)
+                throw new ArgumentException($"AppEntryTypeFullName '{appEntryTypeFullName}' not found.");
+
+            if (Activator.CreateInstance(appEntryType) is not IMvxUnityAppEntry appEntry)
+                throw new ArgumentException($"AppEntryTypeFullName '{appEntryTypeFullName}' is not a IMvxUnityAppEntry.");
+            
+            return appEntry;
+        }
+        
+        public async Task ExecuteAsync(MvxBlackboard blackboard, CancellationToken ct)
+        {
+            blackboard.TryGet<IMvxBootstrapView>(out var bootstrapView);
+            blackboard.TryGet<IMvxTextProvider>(out var textProvider);
+            blackboard.TryGet<IMvxUnitySettings>(out var unitySettings);
+            if(textProvider == null)
+                throw new ArgumentException($"localization is null.");
+            bootstrapView?.SetProgress(0.3f, textProvider.Translate("boot.progress.creating_host"));
+
+            if(unitySettings == null)
+                throw new ArgumentException($"unitySettings is null.");
+                
+            var textHostInit = textProvider.Translate("boot.progress.host_init");
+            bootstrapView?.SetProgress(0.4f, textHostInit);
+            
+            var builder = MvxUnityHostBuilder.CreateBuilder(_appEntry);
+            //框架设置
+            bootstrapView?.SetProgress(0.2f, textHostInit);
+            builder.UseSetting(unitySettings);
+            
+            //游戏入口
+            builder.RegisterViews(_appEntry);
+            bootstrapView?.SetProgress(0.3f, textHostInit);
+            
+            builder.UseEngine(new MvxUnityBinding(_uiRoot, _appEntry.Layers));
+            bootstrapView?.SetProgress(0.4f, textHostInit);
+            
+            //配置服务
+            builder.ConfigureServices(services =>
+            {
+                services.AddSingleton(_appEntry);          // 注册 AppEntry 本身
+                services.AddMvxSettings<PlatformSettingsStore>();
+                services.AddSingleton(blackboard.Get<IMvxCoroutineRunner>());
+                services.AddSingleton(blackboard.Get<IMvxUpdateSource>());
+                services.AddSingleton(blackboard.Get<ResourcePackage>());
+                services.AddSingleton(blackboard.Get<MvxClientConfig>());
+
+                if (textProvider is IMvxUnityTextProvider unityTextProvider)
+                {
+                    services.AddSingleton(textProvider);
+                    services.AddSingleton(unityTextProvider);
+                }
+                
+                if (blackboard.TryGet<MvxBackendConfig?>(out var backendConfig) && backendConfig != null)
+                    services.AddSingleton(backendConfig);
+                
+                _appEntry.ConfigureServices(services);
+            });
+            bootstrapView?.SetProgress(0.8f, textHostInit);
+            ct.ThrowIfCancellationRequested();
+            await builder.BuildServiceProvider();
+        }
+    }
+}

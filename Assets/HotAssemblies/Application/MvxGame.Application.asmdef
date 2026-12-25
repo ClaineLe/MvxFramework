@@ -1,0 +1,19 @@
+{
+    "name": "MvxGame.Application",
+    "rootNamespace": "",
+    "references": [
+        "GUID:c69b33a26db8b47be9a817b8dcf20344",
+        "GUID:fd7254f886ead1544ab76e9fe4f156ba",
+        "GUID:c3b70a21e45da47f5824a3d63538db02",
+        "GUID:47a824da6cd936745aa16d4c92996d2f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "audioKey": "Cast/Heal_1",
+    "audioGroup": "Cast",
+    "audioAddr": "heal_2",
+    "volume": 0.3
+  },
+  {
+    "audioKey": "Hit/Electronic_1",
+    "audioGroup": "Hit",
+    "audioAddr": "electronic_3",
+    "volume": 1
+  },
+  {
+    "audioKey": "Hit/Fist_1",
+    "audioGroup": "Hit",
+    "audioAddr": "fist_1",
+    "volume": 0.8
+  },
+  {
+    "audioKey": "Explode/Explode_1",
+    "audioGroup": "Explode",
+    "audioAddr": "explode_s_1",
+    "volume": 0.3
+  },
+  {
+    "audioKey": "Explode/Explode_2",
+    "audioGroup": "Explode",
+    "audioAddr": "explode_m_2",
+    "volume": 0.3
+  },
+  {
+    "audioKey": "Explode/Explode_Nuke",
+    "audioGroup": "Explode",
+    "audioAddr": "etfx_explosion_nuke",
+    "volume": 1
+  },
+  {
+    "audioKey": "Gun/Tommy_1",
+    "audioGroup": "Gun",
+    "audioAddr": "single_7",
+    "volume": 0.35
+  },
+  {
+    "audioKey": "Gun/Scatter_1",
+    "audioGroup": "Gun",
+    "audioAddr": "m4a1_1",
+    "volume": 0.1
+  },
+  {
+    "audioKey": "Gun/Electronic_1",
+    "audioGroup": "Gun",
+    "audioAddr": "single_electron_gun_2",
+    "volume": 0.3
+  },
+  {
+    "audioKey": "Gun/Missile_1",
+    "audioGroup": "Gun",
+    "audioAddr": "short_4",
+    "volume": 0.3
+  },
+  {
+    "audioKey": "Gun/Rifle_1",
+    "audioGroup": "Gun",
+    "audioAddr": "rifle_4",
+    "volume": 0.3
+  },
+  {
+    "audioKey": "Gun/Sniper_1",
+    "audioGroup": "Gun",
+    "audioAddr": "rifle_5",
+    "volume": 0.3
+  },
+  {
+    "audioKey": "Gun/Cannon_1",
+    "audioGroup": "Gun",
+    "audioAddr": "single_6",
+    "volume": 0.3
+  },
+  {
+    "audioKey": "Gun/Cannon_2",
+    "audioGroup": "Gun",
+    "audioAddr": "m4_3",
+    "volume": 0.3
+  },
+  {
+    "audioKey": "Gun/Mortar_1",
+    "audioGroup": "Gun",
+    "audioAddr": "explode_s_1",
+    "volume": 0.3
+  },
+  {
+    "audioKey": "Com/Dead__V1",
+    "audioGroup": "Com",
+    "audioAddr": "etfx_explosion_flash",
+    "volume": 0.3
+  },
+  {
+    "audioKey": "Com/Dead",
+    "audioGroup": "Com",
+    "audioAddr": "punch_2",
+    "volume": 0.25
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "archeType": 0,
+    "weight": 100
+  },
+  {
+    "id": 2,
+    "archeType": 4,
+    "weight": 60
+  }
+]

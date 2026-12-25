@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1001,
+    "name": "b_s_n_1001",
+    "bannerAddr": "img_banner_forest",
+    "sceneAddr": "Battle_Forest",
+    "sceneAssetPath": "Assets/GameRes/Scenes/Battle_Forest/Battle_Forest.unity"
+  },
+  {
+    "id": 1002,
+    "name": "b_s_n_1002",
+    "bannerAddr": "img_banner_port",
+    "sceneAddr": "Battle_Port",
+    "sceneAssetPath": "Assets/GameRes/Scenes/Battle_Port/Battle_Port.unity"
+  },
+  {
+    "id": 1003,
+    "name": "b_s_n_1003",
+    "bannerAddr": "img_banner_chemplant",
+    "sceneAddr": "Battle_ChemPlant",
+    "sceneAssetPath": "Assets/GameRes/Scenes/Battle_ChemPlant/Battle_ChemPlant.unity"
+  },
+  {
+    "id": 1004,
+    "name": "b_s_n_1004",
+    "bannerAddr": "img_banner_desert",
+    "sceneAddr": "Battle_Desert",
+    "sceneAssetPath": "Assets/GameRes/Scenes/Battle_Desert/Battle_Desert.unity"
+  }
+]

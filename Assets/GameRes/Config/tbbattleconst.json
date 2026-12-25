@@ -1,0 +1,85 @@
+[
+  {
+    "unitLineMidlineStart": 25,
+    "unitLineBacklineStart": 75,
+    "lateDraftRound": 5,
+    "lateSpawnCounts": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "cardsPerOffer": 3,
+    "maxDraftRounds": 3,
+    "maxRerolls": 1,
+    "draftTimerSeconds": 30,
+    "draftWarningSeconds": 20,
+    "draftWeightOffsetGain": 0,
+    "draftWeightOffsetLoss": 0,
+    "chanceForWaitingForOpponent": 0.3,
+    "aiSpawnEarlyModifiers": [
+      50,
+      100,
+      -50,
+      200,
+      -100,
+      0,
+      0,
+      0,
+      0
+    ],
+    "aiSpawnLateModifiers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "aiMultiplierModifiers": [
+      0,
+      0,
+      750,
+      500,
+      1000,
+      0,
+      0,
+      0,
+      0
+    ],
+    "aiUpgradeModifiers": [
+      0,
+      0,
+      -100,
+      0,
+      200,
+      300,
+      400,
+      500,
+      1000
+    ],
+    "aiMergeMultiplierModifiers": [
+      0,
+      0,
+      1000
+    ],
+    "aiMergeUpgradeModifiers": [
+      0,
+      0,
+      0,
+      0,
+      750
+    ],
+    "aiSmartness": 1.5,
+    "WatchdogDelaySeconds": 1,
+    "InitialWatchdogDelaySeconds": 5,
+    "HealthBarPollIntervalSeconds": 0.25,
+    "StallDetectionDelaySeconds": 20,
+    "InitialLives": 4
+  }
+]

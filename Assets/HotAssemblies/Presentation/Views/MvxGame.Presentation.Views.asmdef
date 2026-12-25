@@ -1,0 +1,23 @@
+{
+    "name": "MvxGame.Presentation.Views",
+    "rootNamespace": "",
+    "references": [
+        "GUID:c3b70a21e45da47f5824a3d63538db02",
+        "GUID:fd7254f886ead1544ab76e9fe4f156ba",
+        "GUID:7672e06092f5f4bbdb145dab63447f1a",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:47a824da6cd936745aa16d4c92996d2f",
+        "GUID:c69b33a26db8b47be9a817b8dcf20344",
+        "GUID:34dcebbbcf31149be98e3799e812644a",
+        "GUID:0022daf199f4544f8b50f0e437ff45e7"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

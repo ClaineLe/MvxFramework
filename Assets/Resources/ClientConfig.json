@@ -1,0 +1,22 @@
+{
+    "appVersion": "1.0.0",
+    "environment": "develop",
+    "channelName": "android-official",
+    "zoneId": "",
+    "backendHostService": "https://res.wqop2018.com/partner/shby/zsrsdf",
+    "backendPathTemplate": "BackendConfigurations/BackendConfig.json",
+    "resourceHostServer": "https://res.wqop2018.com/partner/shby/zsrsdf",
+    "resourcePathTemplate": "resources/{environment}/{platform}\n",
+    "initialLanguage": "zh_CN",
+    "fallbackLanguage": "zh_CN",
+    "availableLanguages": [
+        "en_US",
+        "zh_CN",
+        "zh_TW"
+    ],
+    "loginMode": "Guest",
+    "loginHostService": "https://jjzw.aslk2018.com",
+    "loginPathTemplate": "login/guest",
+    "gameHostService": "wss://jjzw.aslk2018.com",
+    "gamePathTemplate": "game"
+}
