@@ -16,5 +16,8 @@
         
         /// <summary>AOT 独立字体子集生成器（从 Localization.csv 收集字符，Static 子集，去首包 OTF 依赖）。</summary>
         public const string AotFontSubsetBuilder = "Mvx/Tools/AOT Font Subset Builder";
+        
+        /// <summary>启动配置编辑窗口（读写 Assets/Resources/BootConfig.json）。</summary>
+        public const string BootConfigWindow = "Mvx/Build/Boot Config";
     }
 }

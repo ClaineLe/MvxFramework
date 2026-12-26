@@ -1,0 +1,18 @@
+{
+    "appEntryTypeFullName": "MvxGame.HotAssemblies.Presentation.GameEntry",
+    "hotAssemblyNames": [
+        "MvxGame.Domain",
+        "MvxGame.Application",
+        "MvxGame.Infrastructure",
+        "MvxGame.Presentation.ViewModels",
+        "MvxGame.Presentation.Views",
+        "MvxGame.Presentation"
+    ],
+    "tableAssemblyName": "MvxGame.Application",
+    "rootPackageName": "RootPackage",
+    "resourcePlayMode": "EditorSimulateMode",
+    "bootstrapViewResource": "BootstrapView",
+    "buildInLocalizationResource": "",
+    "fpsDisplay": true,
+    "targetFrameRate": 60
+}
