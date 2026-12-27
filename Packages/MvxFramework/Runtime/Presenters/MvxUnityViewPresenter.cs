@@ -8,6 +8,7 @@ using MvxCross.Presenters;
 using MvxCross.Presenters.Attributes;
 using MvxCross.ViewModels;
 using MvxCross.Views;
+using MvxFramework.Runtime.ViewModels;
 using MvxFramework.Runtime.Views;
 
 namespace MvxFramework.Runtime.Presenters

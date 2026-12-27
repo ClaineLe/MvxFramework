@@ -3,8 +3,9 @@ using System.Threading;
 using System.Threading.Tasks;
 using MvvmCross.Commands;
 using MvvmCross.Navigation;
+using MvvmCross.Plugin.Interactions;
 
-namespace MvvmCross.Plugin.Interactions.ViewModels
+namespace MvxFramework.Runtime.ViewModels
 {
     public sealed class MvxProgressDialogViewModel : MvxDialogViewModelBase<MvxProgressResult>
     {

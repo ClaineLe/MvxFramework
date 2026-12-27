@@ -2,12 +2,14 @@
 using System.Threading.Tasks;
 using MvxCross.ViewModels;
 using MvxFramework.Runtime.Binding;
+using MvxFramework.Runtime.ViewModels;
 using MvxFramework.Runtime.Views;
 using MvxFramework.Runtime.Views.Components;
 using UnityEngine;
 
 namespace MvxCross.Views
 {
+    #nullable enable
     public class MvxModalMaskView : MvxEngineView<MvxModalMaskViewModel>, IMvxNestedEngineView
     {
         public IMvxEngineView ParentView { get; set; }

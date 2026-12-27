@@ -275,7 +275,7 @@ namespace MvxCross.Views
             var node = view.VisualNode ?? throw new MvxException($"视图 {view.GetType().Name} 的 VisualNode 为空，无法加入容器");
             node.AttachTo(VisualRoot);
             node.Stretch();
-            node.SetVisible(false);
+            node.SetInvisible();
             node.BringToFront();
         }
 

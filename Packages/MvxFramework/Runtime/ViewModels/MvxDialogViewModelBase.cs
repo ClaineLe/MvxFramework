@@ -2,10 +2,12 @@
 using System;
 using System.Threading.Tasks;
 using Microsoft.Extensions.Logging;
+using MvvmCross.Logging;
 using MvvmCross.Navigation;
+using MvvmCross.Plugin.Interactions;
 using MvvmCross.ViewModels;
 
-namespace MvvmCross.Plugin.Interactions.ViewModels
+namespace MvxFramework.Runtime.ViewModels
 {
     public abstract class MvxDialogViewModelBase<TResult> : MvxViewModel
     {
@@ -37,7 +39,7 @@ namespace MvvmCross.Plugin.Interactions.ViewModels
             try
             {
                 if (!await Navigation.Close(this))
-                    MvxPluginLog.Instance?.Log(LogLevel.Warning,
+                    MvxLogHost.GetLog(GetType().Name)?.Log(LogLevel.Warning,
                         "对话框 {Dialog} 关闭未命中（视图可能已不在容器中），结果仍会交付。", GetType().Name);
             }
             finally
@@ -54,7 +56,7 @@ namespace MvvmCross.Plugin.Interactions.ViewModels
             }
             catch (Exception ex)
             {
-                MvxPluginLog.Instance?.Log(LogLevel.Error, ex,
+                MvxLogHost.GetLog(GetType().Name)?.Log(LogLevel.Error, ex,
                     "对话框 {Dialog} 关闭异常（结果已交付，忽略）。", GetType().Name);
             }
         }

@@ -5,7 +5,7 @@ using MvvmCross.Exceptions;
 using MvvmCross.Hosting;
 using MvvmCross.ViewModels;
 
-namespace MvxCross.ViewModels
+namespace MvxFramework.Runtime.ViewModels
 {
 #nullable enable
     public static class MvxViewModelHelper

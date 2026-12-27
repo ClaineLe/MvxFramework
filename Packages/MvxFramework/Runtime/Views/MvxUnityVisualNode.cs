@@ -1,5 +1,4 @@
 #nullable enable
-using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using MvvmCross.Exceptions;
@@ -23,6 +22,21 @@ namespace MvxFramework.Runtime.Views
                 var parent = transform.parent;
                 return parent == null ? null : EnsureGet(parent.gameObject);
             }
+        }
+        private CanvasGroup? _canvasGroup;
+        private CanvasGroup canvasGroup 
+            => _canvasGroup != null ? _canvasGroup : _canvasGroup = GetComponent<CanvasGroup>() ?? gameObject.AddComponent<CanvasGroup>();
+
+        public void SetVisible()
+        {
+            gameObject.SetActive(true);
+            canvasGroup.alpha = 1f;
+        }
+
+        public void SetInvisible(bool hidden = false)
+        {
+            gameObject.SetActive(hidden);
+            canvasGroup.alpha = hidden ? 0f : 1f;
         }
 
         private static bool TryInterpret<TComponent>(object? raw, out TComponent? value)
@@ -116,8 +130,6 @@ namespace MvxFramework.Runtime.Views
         }
 
         public void BringToFront() => transform.SetAsLastSibling();
-
-        public void SetVisible(bool visible) => gameObject.SetActive(visible);
 
         public Task AppearAsync() => Task.CompletedTask;
 

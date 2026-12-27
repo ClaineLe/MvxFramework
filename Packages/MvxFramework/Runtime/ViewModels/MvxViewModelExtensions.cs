@@ -1,5 +1,6 @@
 using System.Threading.Tasks;
 using MvvmCross.ViewModels;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvxCross.ViewModels
 {

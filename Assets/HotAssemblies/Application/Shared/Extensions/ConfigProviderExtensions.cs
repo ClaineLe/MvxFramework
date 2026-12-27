@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using cfg;
 using MvxCross.ViewModels;
-
+using MvxFramework.Runtime.ViewModels;
 using MvxTableProvider = BuildInPlugins.DataTables.MvxTableProvider<cfg.Tables>;
 
 namespace MvxGame.HotAssemblies.Application

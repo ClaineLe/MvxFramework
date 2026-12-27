@@ -1,6 +1,7 @@
 #nullable enable
 using System;
 using MvxCross.ViewModels;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvxCross.Presenters.Attributes
 {

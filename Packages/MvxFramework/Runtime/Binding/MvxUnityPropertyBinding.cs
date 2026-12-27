@@ -19,5 +19,8 @@ namespace MvxFramework.Runtime.Binding
 
         // 真·属性 —— 走通用 PropertyInfo 绑定即可，这里只登记默认名
         public const string Slider_Value          = nameof(Slider.value);
+        
+        public const string MvxVisualNode_Visibility = "Visibility";   // 或 VisualNode_Visibility
+
     }
 }

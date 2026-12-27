@@ -1,10 +1,10 @@
 #nullable enable
 using MvvmCross.Plugin.Interactions;
-using MvvmCross.Plugin.Interactions.ViewModels;
 using MvvmCross.Plugin.Interactions.Views;
 using MvxCross.EngineAssets;
 using MvxCross.Presenters.Attributes;
 using MvxFramework.Runtime.Binding;
+using MvxFramework.Runtime.ViewModels;
 using MvxFramework.Runtime.Views.Components;
 
 namespace MvxFramework.Runtime.Views.Interactions

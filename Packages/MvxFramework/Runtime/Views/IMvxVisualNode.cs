@@ -16,8 +16,6 @@ namespace MvxCross.Views
     /// </summary>
     public interface IMvxVisualNode : IDisposable
     {
-        // ── 结构 ────────────────────────────────────────────────────────
-
         /// <summary>父节点。null = 未挂载（游离态）。</summary>
         IMvxVisualNode? Parent { get; }
 
@@ -39,8 +37,8 @@ namespace MvxCross.Views
         /// <summary>在同层中置顶（决定同层 z 序）。</summary>
         void BringToFront();
 
-        /// <summary>显隐。不改变结构，也不触发 <see cref="AppearAsync"/> / <see cref="DisappearAsync"/>。</summary>
-        void SetVisible(bool visible);
+        void SetVisible();
+        void SetInvisible(bool hidden = false);
 
         // ── 表现（可选，默认空实现）────────────────────────────────────
 

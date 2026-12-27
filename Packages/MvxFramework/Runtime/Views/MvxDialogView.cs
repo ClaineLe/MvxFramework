@@ -20,8 +20,13 @@ namespace MvvmCross.Plugin.Interactions.Views
 
         protected void SetRowVisible(string rowKey, bool visible)
         {
-            if (Require<IMvxVisualNode>(rowKey) is { } row)
-                row.SetVisible(visible);
+            if (Require<IMvxVisualNode>(rowKey) is not { } row) 
+                return;
+
+            if (visible) 
+                row.SetVisible();
+            else 
+                row.SetInvisible();
         }
 
         private void ValidatePresentation()

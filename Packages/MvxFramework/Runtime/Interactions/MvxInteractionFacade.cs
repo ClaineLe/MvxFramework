@@ -3,9 +3,11 @@ using System;
 using System.Threading.Tasks;
 using Microsoft.Extensions.Logging;
 using MvvmCross.Exceptions;
+using MvvmCross.Logging;
 using MvvmCross.Navigation;
 using MvvmCross.Plugin.Interactions.ViewModels;
 using MvvmCross.ViewModels;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvvmCross.Plugin.Interactions
 {
@@ -98,12 +100,12 @@ namespace MvvmCross.Plugin.Interactions
                 if (!handle.Attach(vm)) return;
 
                 if (!await _navigation.Navigate(vm))
-                    MvxPluginLog.Instance?.Log(LogLevel.Error, "Toast 导航失败：View 未注册。");
+                    MvxLogHost.GetLog<MvxInteractionFacade>()?.Log(LogLevel.Error, "Toast 导航失败：View 未注册。");
             }
             catch (Exception ex)
             {
                 handle.Attach(null);
-                MvxPluginLog.Instance?.Log(LogLevel.Error, ex, "显示 Toast 失败。");
+                MvxLogHost.GetLog<MvxInteractionFacade>()?.Log(LogLevel.Error, ex, "显示 Toast 失败。");
             }
         }
 

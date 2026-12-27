@@ -1,7 +1,7 @@
 #nullable enable
 using System;
 using System.Threading.Tasks;
-using MvvmCross.Plugin.Interactions.ViewModels;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvvmCross.Plugin.Interactions
 {

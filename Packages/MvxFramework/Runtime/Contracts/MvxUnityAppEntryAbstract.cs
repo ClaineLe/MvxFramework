@@ -8,6 +8,7 @@ using MvvmCross.Plugin.Localization;
 using MvvmCross.Plugin.Messenger;
 using MvvmCross.Plugin.ResourceLoader.Platforms.UnityEngine;
 using MvvmCross.Plugin.Settings;
+using MvvmCross.Plugin.Visibility.Platforms.UnityEngine;
 using MvvmCross.ViewModels;
 using MvxCross.Views;
 using MvxFramework.Runtime.Bootstrap;
@@ -57,6 +58,7 @@ namespace MvxCross.Contracts
             services.AddMvxResourceLoader();
             services.AddMvxJson();
             services.AddMvxLocalization(ConfigureLocalization);
+            services.AddMvxVisibility();
         }
     }
 }

@@ -3,11 +3,10 @@ using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using Microsoft.Extensions.Logging;
+using MvvmCross.Logging;
 using MvvmCross.Navigation;
-using MvvmCross.Presenters.Attributes;
-using MvvmCross.ViewModels;
-using MvxCross.Presenters.Attributes;
 using MvxCross.ViewModels;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvvmCross.Plugin.Interactions.ViewModels
 {
@@ -70,7 +69,8 @@ namespace MvvmCross.Plugin.Interactions.ViewModels
         
         private Task RejectUnknown()
         {
-            MvxPluginLog.Instance?.Log(LogLevel.Warning, "ActionSheet 收到不属于本列表的项，按取消处理。");
+            MvxLogHost.GetLog<MvxActionSheetDialogViewModel>()?
+                 .LogWarning("ActionSheet 收到不属于本列表的项，按取消处理。");
             return CloseWithResultAsync(new MvxActionSheetResult { IsCancel = true, Index = -1 });
         }
         

@@ -77,7 +77,7 @@ namespace MvxCross.Views
 
             if (VisualNode != null)
             {
-                VisualNode.SetVisible(true);
+                VisualNode.SetVisible();
                 await VisualNode.AppearAsync();
             }
             
@@ -99,7 +99,7 @@ namespace MvxCross.Views
             if (VisualNode != null)
             {
                 await VisualNode.DisappearAsync();
-                VisualNode.SetVisible(false);
+                VisualNode.SetInvisible();
             }
             
             await this.OnViewDidDisappear();
@@ -227,7 +227,8 @@ namespace MvxCross.Views
             vm.PropertyChanged += OnPropertyChanged;
             using (var raw = this.CreateBindingSet<IMvxEngineView<TViewModel>, TViewModel>())
             {
-                OnBindProcess(new MvxViewBindingSet<TViewModel>(this, raw));
+                var viewBindingSet = new MvxViewBindingSet<TViewModel>(this, raw);
+                OnBindProcess(viewBindingSet);
             }
         }
 

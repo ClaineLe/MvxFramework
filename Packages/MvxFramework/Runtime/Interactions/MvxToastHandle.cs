@@ -1,5 +1,5 @@
 #nullable enable
-using MvvmCross.Plugin.Interactions.ViewModels;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvvmCross.Plugin.Interactions
 {

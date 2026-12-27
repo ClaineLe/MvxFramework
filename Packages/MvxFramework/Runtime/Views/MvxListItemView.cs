@@ -1,5 +1,6 @@
 #nullable enable
 using MvxCross.ViewModels;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvxCross.Views
 {

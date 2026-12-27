@@ -1,6 +1,7 @@
 #nullable enable
 using MvvmCross.Binding;
 using MvvmCross.Binding.Bindings.Target.Construction;
+using MvxCross.Views;
 using MvxFramework.Runtime.Binding.Target;
 using MvxFramework.Runtime.Views.Components;
 using UnityEngine;
@@ -26,6 +27,10 @@ namespace MvxFramework.Runtime.Binding
             registry.RegisterCustomBindingFactory<MvxImage>(
                 MvxUnityPropertyBinding.MvxImage_SpriteName,
                 image => new MvxImageSpriteTargetBinding(image));
+            
+            registry.RegisterCustomBindingFactory<IMvxVisualNode>(
+                MvxUnityPropertyBinding.MvxVisualNode_Visibility,
+                node => new MvxVisualNodeVisibilityTargetBinding(node));
         }
     }
 }
