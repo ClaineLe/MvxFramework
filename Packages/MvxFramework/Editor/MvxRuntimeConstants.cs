@@ -19,5 +19,8 @@
         
         /// <summary>启动配置编辑窗口（读写 Assets/Resources/BootConfig.json）。</summary>
         public const string BootConfigWindow = "Mvx/Build/Boot Config";
+
+        /// <summary>View / ViewModel / Prefab 三件套生成向导。</summary>
+        public const string CreateViewWizard = "Mvx/Tools/Create View Wizard";
     }
 }
