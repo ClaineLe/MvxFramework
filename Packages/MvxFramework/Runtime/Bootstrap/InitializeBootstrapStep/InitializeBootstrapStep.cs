@@ -10,13 +10,14 @@ using MvvmCross.Logging;
 using MvxCross.Contracts;
 using MvxFramework.Runtime.EngineAssets;
 using MvxFramework.Runtime.Hosting.Bootstrap;
+using MvxFramework.Runtime.Localization;
 
 namespace MvxFramework.Runtime.Bootstrap
 {
 #nullable enable
     public class InitializeBootstrapStep : IMvxBootstrapStep
     {
-        public string Name => "boot.step.initialize_step";
+        public string Name => MvxL10n.StepInitialize;
 
         public async Task ExecuteAsync(MvxBlackboard blackboard, CancellationToken ct)
         {

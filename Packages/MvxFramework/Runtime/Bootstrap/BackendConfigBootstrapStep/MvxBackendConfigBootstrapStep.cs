@@ -12,7 +12,7 @@ namespace MvxFramework.Runtime.Bootstrap
 #nullable enable
     public class MvxBackendConfigBootstrapStep : IMvxBootstrapStep
     {
-        public string Name => "boot.step.backend_config";
+        public string Name => MvxL10n.StepBackendConfig;
 
         private readonly int _timeoutMilliseconds;
         public MvxBackendConfigBootstrapStep(int timeoutMilliseconds = 3000)
@@ -42,7 +42,7 @@ namespace MvxFramework.Runtime.Bootstrap
             {
                 config = await MvxBootstrapUtil.LoadJsonAsync<MvxBackendConfig>(url, _timeoutMilliseconds, progress =>
                 {
-                    bootstrapView.SetProgress(progress, localization.Translate("boot.progress.loading_backend_config"));
+                    bootstrapView.SetProgress(progress, localization.Translate(MvxL10n.ProgressLoadingBackendConfig));
                 }, ct);
             }
             catch (OperationCanceledException)

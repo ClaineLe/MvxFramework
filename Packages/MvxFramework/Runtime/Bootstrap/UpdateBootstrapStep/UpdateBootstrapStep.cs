@@ -17,7 +17,7 @@ namespace MvxFramework.Runtime.Bootstrap
     /// </summary>
     public sealed class UpdateBootstrapStep : IMvxBootstrapStep
     {
-        public string Name => "boot.step.update";
+        public string Name => MvxL10n.StepUpdate;
 
         private readonly int _maxConcurrency;
         private readonly int _retryCount;
@@ -65,7 +65,7 @@ namespace MvxFramework.Runtime.Bootstrap
 
 
             var manifestOp = package.LoadPackageManifestAsync(new LoadPackageManifestOptions(targetVersion, _timeoutSeconds));
-            manifestOp.OperationName = "加载资源包清单";
+            manifestOp.OperationName = _textProvider.Translate(MvxL10n.TextLoadManifest);
             await MvxBootstrapUtil.AwaitOpAsync(manifestOp, _bootstrapView, ct);
             if (manifestOp.Status != EOperationStatus.Succeeded)
                 throw new InvalidOperationException($"加载清单失败（version={targetVersion}）: {manifestOp.Error}");
@@ -78,7 +78,7 @@ namespace MvxFramework.Runtime.Bootstrap
             if (totalDownloadCount == 0)
             {
                 Debug.Log($"[Mvx] 无需下载：{appliedVersion}");
-                _bootstrapView.SetProgress(1f, "资源更新完成");
+                _bootstrapView.SetProgress(1f, _textProvider.Translate(MvxL10n.ProgressUpdateDone));
                 return;
             }
 
@@ -132,10 +132,10 @@ namespace MvxFramework.Runtime.Bootstrap
                 return true;
             }
 
-            var title = _textProvider.Translate("boot.update.title");
-            var message = _textProvider.Translate("boot.update.message", totalDownloadCount, totalDownloadSize, appliedVersion);
-            var confirmText = _textProvider.Translate("boot.common.confirm");
-            var cancelText = _textProvider.Translate("boot.common.cancel");
+            var title = _textProvider.Translate(MvxL10n.UpdateTitle);
+            var message = _textProvider.Translate(MvxL10n.UpdateMessage, totalDownloadCount, totalDownloadSize, appliedVersion);
+            var confirmText = _textProvider.Translate(MvxL10n.CommonConfirm);
+            var cancelText = _textProvider.Translate(MvxL10n.CommonCancel);
             _bootstrapView.ShowConfirm(title, message, confirmText, cancelText, result => tcs.TrySetResult(result));
             return await tcs.Task;
         }
@@ -145,7 +145,7 @@ namespace MvxFramework.Runtime.Bootstrap
         {
             var op = package.RequestPackageVersionAsync(
                 new RequestPackageVersionOptions(true, _timeoutSeconds));
-            op.OperationName = "请求资源版本";
+            op.OperationName = _textProvider.Translate(MvxL10n.TextReqVersion);
             await MvxBootstrapUtil.AwaitOpAsync(op, view, ct);
 
             if (op.Status != EOperationStatus.Succeeded)

@@ -19,7 +19,7 @@ namespace MvxFramework.Runtime.Bootstrap
 #nullable enable
     public class StartHostBootstrapStep : IMvxBootstrapStep
     {
-        public string Name => "boot.step.start_host";
+        public string Name => MvxL10n.StepStartHost;
 
         private readonly Transform _uiRoot;
         private readonly IMvxUnityAppEntry _appEntry;
@@ -63,12 +63,12 @@ namespace MvxFramework.Runtime.Bootstrap
             blackboard.TryGet<IMvxUnitySettings>(out var unitySettings);
             if(textProvider == null)
                 throw new ArgumentException($"localization is null.");
-            bootstrapView?.SetProgress(0.3f, textProvider.Translate("boot.progress.creating_host"));
+            bootstrapView?.SetProgress(0.3f, textProvider.Translate(MvxL10n.ProgressCreatingHost));
 
             if(unitySettings == null)
                 throw new ArgumentException($"unitySettings is null.");
                 
-            var textHostInit = textProvider.Translate("boot.progress.host_init");
+            var textHostInit = textProvider.Translate(MvxL10n.ProgressHostInit);
             bootstrapView?.SetProgress(0.4f, textHostInit);
             
             var builder = MvxUnityHostBuilder.CreateBuilder(_appEntry);

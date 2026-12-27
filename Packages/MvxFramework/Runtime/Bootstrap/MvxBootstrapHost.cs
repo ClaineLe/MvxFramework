@@ -8,7 +8,6 @@ using YooAsset;
 using System.Threading;
 using MvvmCross.Presenters;
 using MvxCross.Presenters.Hints;
-using MvxFramework.Runtime.Asynchronous;
 using MvxFramework.Runtime.EngineAssets;
 using MvxFramework.Runtime.Hosting;
 using MvxFramework.Runtime.Hosting.Bootstrap;
@@ -17,6 +16,7 @@ using MvxGame.Scripts;
 using MvvmCross.Localization;
 using MvvmCross.Plugin.Settings;
 using MvxFramework.Runtime.Platform;
+using UnityEngine.EventSystems;
 
 namespace MvxFramework.Runtime.Bootstrap
 {
@@ -29,35 +29,13 @@ namespace MvxFramework.Runtime.Bootstrap
         [SerializeField] [Tooltip("UI 根节点，通常是 Canvas 下的一个节点")]
         private Transform? uiRoot;
 
-        [SerializeField] [Tooltip("资源包名字")] 
-        private string? rootPackageName;
-
-        [SerializeField] [Tooltip("资源包模式")] 
-        private EPlayMode resourcePlayMode;
-
-        [SerializeField] [Tooltip("应用入口类型全名")] 
-        private string appEntryTypeFullName = "";
-
-        [SerializeField] [Tooltip("热更程序集名称（按加载顺序），例如 MvxGame.Shared / MvxGame.Application ...")]
-        private string[]? assemblyNames;
-
-        [SerializeField] [Tooltip("是否显示FPS")] 
-        private bool fpsDisplay = true;
-
-        [SerializeField] [Tooltip("渲染帧率")] 
-        private int targetFrameRate = 30;
-        
-        [SerializeField] [Tooltip("启动本地化")] 
-        private TextAsset? buildInLocalization;
-
-        [SerializeField] [Tooltip("配置表所在程序集")] 
-        private string? tableAssemblyName;
-        
         private bool _disposed;
         private readonly MvxUnityTextProvider _localization = new();
         private CancellationTokenSource? _cts;
         private EPlayMode _resourcePlayMode;
         private IMvxBootstrapView? _bootstrapView;
+        private MvxBootConfig _config = new();
+        private Exception? _configError;
 
         private void Awake()
         {
@@ -70,45 +48,75 @@ namespace MvxFramework.Runtime.Bootstrap
             Instance = this;
             DontDestroyOnLoad(gameObject);
 
-            Application.targetFrameRate = targetFrameRate;
-            if (fpsDisplay)
-                this.gameObject.AddComponent<MvxFpsDisplay>();
+            try
+            {
+                _config = MvxBootConfig.LoadFromResources();
+                uiRoot = EnsureUiRoot();
+            }
+            catch (Exception ex)
+            {
+                _configError = ex;
+                Debug.LogError($"[Mvx] 加载启动配置失败：{ex.Message}");
+                return;
+            }
 
+            Application.targetFrameRate = _config.targetFrameRate;
+            if (_config.fpsDisplay)
+            {
+                this.gameObject.AddComponent<MvxFpsDisplay>();
+            }
+
+            _resourcePlayMode = ResolveResourcePlayMode(_config.resourcePlayMode);
+        }
+
+        private void Start()
+        {
+            if (_configError != null)
+            {
+                return;
+            }
+
+            _ = StartAsync();
+        }
+
+        private static EPlayMode ResolveResourcePlayMode(string? resourcePlayMode)
+        {
 #if !UNITY_EDITOR
 #if UNITY_WEBGL
-    _resourcePlayMode = EPlayMode.WebPlayMode;
+            return EPlayMode.WebPlayMode;
 #else
-    _resourcePlayMode = EPlayMode.HostPlayMode;
+            return EPlayMode.HostPlayMode;
 #endif
 #else
-            _resourcePlayMode = resourcePlayMode;
+            if (!string.IsNullOrWhiteSpace(resourcePlayMode) &&
+                Enum.TryParse(resourcePlayMode, true, out EPlayMode mode) &&
+                mode != EPlayMode.None)
+            {
+                return mode;
+            }
+
+            Debug.LogWarning($"[Mvx] 资源包模式无效：'{resourcePlayMode}'，回退 EditorSimulateMode。");
+            return EPlayMode.EditorSimulateMode;
 #endif
         }
 
-
-        private void Start() => _ = StartAsync();
-
-        private MvxBootstrapRunner BuildRunner(
-            IMvxBootstrapView bootstrapView,
-            MvxClientConfig clientConfig)
+        private MvxBootstrapRunner BuildRunner(IMvxBootstrapView bootstrapView, MvxClientConfig clientConfig)
         {
-            IMvxUnitySettings unitySettings = MvxUnitySettings.CreateDefault();
-            unitySettings.TableAssemblyName = tableAssemblyName ?? string.Empty;
             var bootstrapRunner = new MvxBootstrapRunner(bootstrapView);
             bootstrapRunner.Blackboard.Set<IMvxCoroutineRunner>(this);
             bootstrapRunner.Blackboard.Set<IMvxUpdateSource>(this);
             bootstrapRunner.Blackboard.Set<IMvxTextProvider>(_localization);
             bootstrapRunner.Blackboard.Set(clientConfig);
             bootstrapRunner.Blackboard.Set(_resourcePlayMode);
-            bootstrapRunner.Blackboard.Set(unitySettings);
+            bootstrapRunner.Blackboard.Set<IMvxUnitySettings>(_config.CreateSettings());
 
             bootstrapRunner.Add(new MvxBackendConfigBootstrapStep());
             bootstrapRunner.Add(new AppVersionBootstrapStep());
-            bootstrapRunner.Add(new YooAssetsBootstrapStep(rootPackageName, 30));
+            bootstrapRunner.Add(new YooAssetsBootstrapStep(_config.rootPackageName, 30));
             bootstrapRunner.Add(new UpdateBootstrapStep());
-            bootstrapRunner.Add(new AssemblyBootstrapStep(assemblyNames));
+            bootstrapRunner.Add(new AssemblyBootstrapStep(_config.hotAssemblyNames));
             bootstrapRunner.Add(new AOTMetadataBootstrapStep());
-            bootstrapRunner.Add(new StartHostBootstrapStep(appEntryTypeFullName, uiRoot));
+            bootstrapRunner.Add(new StartHostBootstrapStep(_config.appEntryTypeFullName, uiRoot));
             bootstrapRunner.Add(new InitializeBootstrapStep());
             return bootstrapRunner;
         }
@@ -117,22 +125,48 @@ namespace MvxFramework.Runtime.Bootstrap
         {
             throw new System.NotImplementedException("待接: 重启冷启动，退出App进程，重新拉起App");
         }
+        
+        private Transform EnsureUiRoot()
+        {
+            if (uiRoot != null)
+            {
+                return uiRoot;
+            }
 
+            var root = new GameObject("UIRoot", typeof(RectTransform));
+            DontDestroyOnLoad(root);
+            root.AddComponent<EventSystem>();
+            root.AddComponent<StandaloneInputModule>();
+            uiRoot = root.transform;
+            return uiRoot;
+        }
+        
         private async Task<IMvxBootstrapView> LoadBootstrapView()
         {
-            var resource = await MvxBootstrapUtil.LoadResourceAsync<GameObject>("BootstrapView");
+            var resourcePath = string.IsNullOrWhiteSpace(_config.bootstrapViewResource)
+                ? "BootstrapView"
+                : _config.bootstrapViewResource;
+            var resource = await MvxBootstrapUtil.LoadResourceAsync<GameObject>(resourcePath);
             var instance = GameObject.Instantiate(resource);
             if (instance == null)
+            {
                 throw new InvalidOperationException("Failed to instantiate BootstrapView");
-            
+            }
+
             if (instance.transform.parent == null)
+            {
                 DontDestroyOnLoad(instance);
-            
+            }
+
             var rectTransform = instance.transform as RectTransform;
             if (rectTransform == null)
+            {
                 throw new InvalidOperationException("Failed to get RectTransform for BootstrapView");
+            }
+
             return rectTransform.GetComponent<IMvxBootstrapView>();
         }
+
 
         public async Task StartAsync()
         {
@@ -153,7 +187,11 @@ namespace MvxFramework.Runtime.Bootstrap
 
                     _bootstrapView ??= await LoadBootstrapView();
 
+                    var buildInLocalization = string.IsNullOrWhiteSpace(_config.buildInLocalizationResource)
+                        ? null
+                        : Resources.Load<TextAsset>(_config.buildInLocalizationResource);
                     _localization.Load(buildInLocalization);
+
                     if (MvxDeviceLanguage.Detect() is { } early &&
                         _localization.IsSupported(early))
                     {
@@ -231,16 +269,17 @@ namespace MvxFramework.Runtime.Bootstrap
 
             string detail;
             if (ex is MvxBootstrapException be)
-                detail =  $"{_localization.Translate("boot.failed.detail",be.StepName)}\n{be.InnerException?.Message ?? be.Message}";
+                detail = $"{_localization.Translate(MvxL10n.FailedDetail, be.StepName)}\n{be.InnerException?.Message ?? be.Message}";
             else
                 detail = ex.Message;
 
-            
-            view.SetContent(_localization.Translate("boot.failed.title"));
-            view.ShowConfirm(_localization.Translate("boot.failed.title"), 
-                detail, 
-                _localization.Translate("boot.common.retry"), 
-                _localization.Translate("boot.common.exit"), result => tcs.TrySetResult(result));
+            view.SetContent(_localization.Translate(MvxL10n.FailedTitle));
+            view.ShowConfirm(
+                _localization.Translate(MvxL10n.FailedTitle),
+                detail,
+                _localization.Translate(MvxL10n.CommonRetry),
+                _localization.Translate(MvxL10n.CommonExit),
+                result => tcs.TrySetResult(result));
             return tcs.Task;
         }
 

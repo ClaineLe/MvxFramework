@@ -26,7 +26,7 @@ namespace MvxFramework.Runtime.Bootstrap
     /// </summary>
     public sealed class AssemblyBootstrapStep : IMvxBootstrapStep
     {
-        public string Name => "boot.step.assembly";
+        public string Name => MvxL10n.StepAssembly;
 
         private readonly string[] _assemblyNames;
 
@@ -82,7 +82,7 @@ namespace MvxFramework.Runtime.Bootstrap
                     continue;
                 }
 
-                view?.SetContent(localization.Translate("boot.content.loading_assembly", assemblyName));
+                view?.SetContent(localization.Translate(MvxL10n.ContentLoadingAssembly, assemblyName));
                 view?.SetProgress(i / (float)_assemblyNames.Length, progressText);
 
                 var bytes = await LoadAssemblyBytesAsync(package, assemblyName, ct);

@@ -2,7 +2,9 @@
 using System;
 using System.Threading;
 using System.Threading.Tasks;
+using MvvmCross.Localization;
 using MvxFramework.Runtime.Hosting.Bootstrap;
+using MvxFramework.Runtime.Localization;
 using UnityEngine;
 using YooAsset;
 
@@ -10,7 +12,7 @@ namespace MvxFramework.Runtime.Bootstrap
 {
     public sealed class YooAssetsBootstrapStep : IMvxBootstrapStep
     {
-        public string Name => "boot.step.yoo_assets";
+        public string Name => MvxL10n.StepYooAssets;
 
         private readonly string _packageName;
         private readonly int _timeoutSeconds;
@@ -75,7 +77,8 @@ namespace MvxFramework.Runtime.Bootstrap
             }
             
             var initOp = package.InitializePackageAsync(CreateInitializeOptions(playModel, remoteService));
-            initOp.OperationName = "初始化资源包";
+            var textProvider = blackboard.Get<IMvxTextProvider>();
+            initOp.OperationName = textProvider.Translate(MvxL10n.TextInitPackage);
             await MvxBootstrapUtil.AwaitOpAsync(initOp, bootstrapView, ct);
             if (initOp.Status != EOperationStatus.Succeeded)
                 throw new InvalidOperationException($"YooAsset 初始化失败: {initOp.Error}");

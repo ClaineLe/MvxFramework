@@ -22,7 +22,7 @@ namespace MvxFramework.Runtime.Bootstrap
     /// </summary>
     public sealed class AOTMetadataBootstrapStep : IMvxBootstrapStep
     {
-        public string Name => "boot.step.aot_metadata";
+        public string Name => MvxL10n.StepAotMetadata;
 
         /// <summary>
         /// 补充元数据是进程级、不可卸载的。MvxBootstrapHost 热重启会重复执行引导步骤，
@@ -68,7 +68,7 @@ namespace MvxFramework.Runtime.Bootstrap
                     continue;
                 }
 
-                view?.SetContent(localization.Translate("boot.content.loading_metadata", assemblyName));
+                view?.SetContent(localization.Translate(MvxL10n.ContentLoadingMetadata, assemblyName));
                 view?.SetProgress(i / (float)manifest.assemblies.Length, progressText);
 
                 var bytes = await LoadTextAssetBytesAsync(package, assemblyName, ct);

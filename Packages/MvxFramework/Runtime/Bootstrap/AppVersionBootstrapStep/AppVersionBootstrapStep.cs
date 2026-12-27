@@ -15,7 +15,7 @@ namespace MvxFramework.Runtime.Bootstrap
     /// </summary>
     public sealed class AppVersionBootstrapStep : IMvxBootstrapStep
     {
-        public string Name => "boot.step.app_version";
+        public string Name => MvxL10n.StepAppVersion;
         private IMvxTextProvider _localization; 
 
         public Task ExecuteAsync(MvxBlackboard blackboard, CancellationToken ct)
@@ -51,10 +51,10 @@ namespace MvxFramework.Runtime.Bootstrap
 
             Debug.LogWarning($"[Mvx] 版本过低 app={current} require={min} updateUrl={(canUpdate ? url : "空")}，进入强更流程");
 
-            var title = _localization.Translate("boot.update.title");
-            var message1 = _localization.Translate("boot.version.msg_update", current, min);
-            var message2 = _localization.Translate("boot.version.msg_store", current);
-            var exitText = _localization.Translate("boot.common.confirm");
+            var title = _localization.Translate(MvxL10n.UpdateTitle);
+            var message1 = _localization.Translate(MvxL10n.VersionMsgUpdate, current, min);
+            var message2 = _localization.Translate(MvxL10n.VersionMsgStore, current);
+            var exitText = _localization.Translate(MvxL10n.CommonConfirm);
             
             var tcs = new TaskCompletionSource<bool>(TaskCreationOptions.None);
             view.ShowConfirm(
@@ -79,9 +79,9 @@ namespace MvxFramework.Runtime.Bootstrap
         private string PlatformUpdateText
         {
 #if UNITY_WEBGL
-            get => _localization.Translate("boot.version.btn_refresh");
+            get => _localization.Translate(MvxL10n.VersionBtnRefresh);
 #else
-            get => _localization.Translate("boot.version.btn_update");
+            get => _localization.Translate(MvxL10n.VersionBtnUpdate);
 #endif
         }
 
