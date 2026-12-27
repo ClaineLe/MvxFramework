@@ -6,6 +6,7 @@ using MvxFramework.Runtime.ViewModels;
 using MvxFramework.Runtime.Views;
 using MvxFramework.Runtime.Views.Components;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace MvxCross.Views
 {
@@ -30,8 +31,8 @@ namespace MvxCross.Views
             setter.Bind<MvxButton>("btnEmpty")
                 .To(vm => vm.CloseCommand);
             
-            setter.Bind<CanvasGroup>("canvasGroup")
-                .For(v => v.alpha)
+            setter.Bind<Graphic>("graphicMask")
+                .For(MvxUnityPropertyBinding.Graphic_Alpha)
                 .To(vm => vm.Alpha);
             
             if (VisualNode is MvxUnityVisualNode unityVisualNode)

@@ -106,7 +106,16 @@ namespace MvxFramework.Runtime.Bootstrap
             });
             bootstrapView?.SetProgress(0.8f, textHostInit);
             ct.ThrowIfCancellationRequested();
-            await builder.BuildServiceProvider();
+
+            var hostHandle = await builder.BuildHostAsync();
+
+            if (!blackboard.TryGet<BootstrapSession>(out var session) || session == null)
+            {
+                await hostHandle.DisposeAsync();
+                throw new InvalidOperationException("引导会话 BootstrapSession 未注入，无法接管 Host 生命周期。");
+            }
+
+            session.AttachHost(hostHandle);
         }
     }
 }

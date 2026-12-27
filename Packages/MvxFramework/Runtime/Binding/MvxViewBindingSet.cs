@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using MvvmCross.Binding.BindingContext;
 using MvvmCross.Exceptions;
+using MvvmCross.UI;
 using MvvmCross.ViewModels;
 using MvxCross.ViewModels;
 using MvxCross.Views;
@@ -94,7 +95,7 @@ namespace MvxFramework.Runtime.Binding
                 throw new MvxException(
                     $"{_view.GetType().Name} 的模板节点与容器节点是同一个（'{templateKey}'），会把克隆体挂进模板自身。请拆成两个节点。");
 
-            template.SetInvisible();
+            template.Visibility = MvxVisibility.Collapsed;
 
             if (items.Count == 0) return;
 
@@ -104,7 +105,7 @@ namespace MvxFramework.Runtime.Binding
 
                 var itemNode = template.Clone();
                 itemNode.AttachTo(container);
-                itemNode.SetInvisible();
+                itemNode.Visibility = MvxVisibility.Collapsed;
 
                 var child = new TView();
                 child.AttachVisualNode(itemNode);

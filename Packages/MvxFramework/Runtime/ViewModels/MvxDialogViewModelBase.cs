@@ -4,12 +4,10 @@ using System.Threading.Tasks;
 using Microsoft.Extensions.Logging;
 using MvvmCross.Logging;
 using MvvmCross.Navigation;
-using MvvmCross.Plugin.Interactions;
-using MvvmCross.ViewModels;
 
 namespace MvxFramework.Runtime.ViewModels
 {
-    public abstract class MvxDialogViewModelBase<TResult> : MvxViewModel
+    public abstract class MvxDialogViewModelBase<TResult> : MvxEngineViewModel
     {
         private readonly TaskCompletionSource<TResult> _tcs = new();
         private bool _completing;

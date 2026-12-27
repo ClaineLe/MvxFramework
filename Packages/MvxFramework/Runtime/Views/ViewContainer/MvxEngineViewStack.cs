@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 using Microsoft.Extensions.Logging;
 using MvvmCross.Exceptions;
 using MvvmCross.Logging;
+using MvvmCross.UI;
 using MvvmCross.ViewModels;
 
 namespace MvxCross.Views
@@ -32,6 +33,8 @@ namespace MvxCross.Views
 
         private ILogger? _logger;
         private readonly List<ViewEntry> _viewEntries = new();
+        private bool _reconciling;
+        private bool _reconcileRequested;
 
         public IReadOnlyList<IMvxEngineView> Views => _viewEntries.Select(e => e.EngineView).ToList();
 
@@ -224,37 +227,91 @@ namespace MvxCross.Views
             return result;
         }
 
-        /// <summary>按不变量收敛：只在状态翻转时触发 appear/disappear（幂等）。</summary>
+        /// <summary>
+        /// 按不变量收敛：只在状态翻转时触发 appear/disappear（幂等）。
+        /// 可重入：生命周期回调里再次操作栈时只登记请求，由正在进行的收敛循环统一处理。
+        /// 单个视图的生命周期异常只记录日志，不影响栈状态和其他视图。
+        /// </summary>
         private async Task ReconcileAsync()
         {
-            var visible = DeriveVisibility();
+            _reconcileRequested = true;
+            if (_reconciling)
+                return;
 
-            for (var i = 0; i < _viewEntries.Count; i++)
+            _reconciling = true;
+            try
             {
-                var entry = _viewEntries[i];
-                if (entry.IsShown == visible[i])
-                    continue;
-
-                entry.IsShown = visible[i];
-                if (visible[i])
-                    await entry.EngineView.ViewAppear();
-                else
-                    await entry.EngineView.ViewDisappear();
+                while (_reconcileRequested)
+                {
+                    _reconcileRequested = false;
+                    await ReconcileOnceAsync();
+                }
+            }
+            finally
+            {
+                _reconciling = false;
             }
 
             RaiseCurrentChangedIfNeeded();
         }
 
-        /// <summary>visible(top)=true；visible(i)=Overlay(i+1) &amp;&amp; visible(i+1)</summary>
-        private bool[] DeriveVisibility()
+        private async Task ReconcileOnceAsync()
         {
-            var result = new bool[_viewEntries.Count];
+            // 取快照：生命周期回调里再次操作栈不会破坏本次遍历。
+            var entries = _viewEntries.ToArray();
+            if (entries.Length == 0)
+                return;
+
+            var visible = DeriveVisibility(entries);
+
+            // z 序是提交时同步收敛的不变量：可见节点按逻辑栈序依次置顶。
+            // 每次收敛都修正，PromoteToTop/复用/移除后层级不会与栈顺序脱节。
+            for (var i = 0; i < entries.Length; i++)
+            {
+                if (!visible[i]) continue;
+
+                try
+                {
+                    entries[i].EngineView.VisualNode?.BringToFront();
+                }
+                catch (Exception ex)
+                {
+                    _logger?.LogError(ex, "调整视图层级失败：{View}", entries[i].EngineView.GetType().Name);
+                }
+            }
+
+            for (var i = 0; i < entries.Length; i++)
+            {
+                var entry = entries[i];
+                if (entry.IsShown == visible[i])
+                    continue;
+
+                entry.IsShown = visible[i];
+                try
+                {
+                    if (visible[i])
+                        await entry.EngineView.ViewAppear();
+                    else
+                        await entry.EngineView.ViewDisappear();
+                }
+                catch (Exception ex)
+                {
+                    _logger?.LogError(ex, "视图生命周期执行失败：{View}（{Action}）",
+                        entry.EngineView.GetType().Name, visible[i] ? "Appear" : "Disappear");
+                }
+            }
+        }
+
+        /// <summary>visible(top)=true；visible(i)=Overlay(i+1) &amp;&amp; visible(i+1)</summary>
+        private static bool[] DeriveVisibility(IReadOnlyList<ViewEntry> entries)
+        {
+            var result = new bool[entries.Count];
             var show = true;
 
-            for (var i = _viewEntries.Count - 1; i >= 0; i--)
+            for (var i = entries.Count - 1; i >= 0; i--)
             {
                 result[i] = show;
-                show = show && _viewEntries[i].Overlay;
+                show = show && entries[i].Overlay;
             }
 
             return result;
@@ -266,7 +323,14 @@ namespace MvxCross.Views
                 return;
 
             entry.IsShown = false;
-            await entry.EngineView.ViewDisappear();
+            try
+            {
+                await entry.EngineView.ViewDisappear();
+            }
+            catch (Exception ex)
+            {
+                _logger?.LogError(ex, "视图隐藏生命周期执行失败：{View}", entry.EngineView.GetType().Name);
+            }
         }
 
         private void Attach(ViewEntry entry)
@@ -275,7 +339,7 @@ namespace MvxCross.Views
             var node = view.VisualNode ?? throw new MvxException($"视图 {view.GetType().Name} 的 VisualNode 为空，无法加入容器");
             node.AttachTo(VisualRoot);
             node.Stretch();
-            node.SetInvisible();
+            node.Visibility = MvxVisibility.Collapsed;
             node.BringToFront();
         }
 
@@ -285,7 +349,7 @@ namespace MvxCross.Views
 
         private IMvxEngineView? _notifiedCurrent;
 
-        /// <summary>前台真的变了才通知（幂等）。</summary>
+        /// <summary>前台真的变了才通知（幂等）。单个订阅者异常不影响其他订阅者和导航结果。</summary>
         private void RaiseCurrentChangedIfNeeded()
         {
             var current = CurrentView;
@@ -293,7 +357,21 @@ namespace MvxCross.Views
                 return;
 
             _notifiedCurrent = current;
-            CurrentViewChanged?.Invoke(this, current);
+            var handlers = CurrentViewChanged;
+            if (handlers == null)
+                return;
+
+            foreach (var handler in handlers.GetInvocationList())
+            {
+                try
+                {
+                    ((EventHandler<IMvxEngineView?>)handler).Invoke(this, current);
+                }
+                catch (Exception ex)
+                {
+                    _logger?.LogError(ex, "前台变化通知处理失败：{Current}", current?.GetType().Name);
+                }
+            }
         }
 
         public void Dispose()

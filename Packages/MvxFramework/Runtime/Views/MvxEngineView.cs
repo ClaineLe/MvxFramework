@@ -6,8 +6,10 @@ using System.Linq;
 using System.Threading.Tasks;
 using MvvmCross.Binding.BindingContext;
 using MvvmCross.Exceptions;
+using MvvmCross.UI;
 using MvvmCross.ViewModels;
 using MvxFramework.Runtime.Binding;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvxCross.Views
 {
@@ -41,6 +43,7 @@ namespace MvxCross.Views
         }
 
         public event EventHandler? DisposeCalled;
+        private bool _isShown;
         
         private bool _disposed;
         protected bool IsDisposed => _disposed;
@@ -77,7 +80,8 @@ namespace MvxCross.Views
 
             if (VisualNode != null)
             {
-                VisualNode.SetVisible();
+                _isShown = true;
+                ApplyRootVisibility();
                 await VisualNode.AppearAsync();
             }
             
@@ -88,6 +92,20 @@ namespace MvxCross.Views
             ViewModel?.ViewAppeared();
         }
 
+        protected void ApplyRootVisibility()
+        {
+            if (VisualNode is not { } node) return;
+
+            if (!_isShown)
+            {
+                node.Visibility = MvxVisibility.Collapsed;   // 栈不可见：一律不占位
+                return;
+            }
+
+            node.Visibility = ViewModel is MvxEngineViewModel vm
+                ? vm.Visibility
+                : MvxVisibility.Visible;
+        }
         public async Task ViewDisappear()
         {
             await this.OnViewWillDisappear();
@@ -97,10 +115,10 @@ namespace MvxCross.Views
                 await nested.ViewDisappear();
             
             if (VisualNode != null)
-            {
                 await VisualNode.DisappearAsync();
-                VisualNode.SetInvisible();
-            }
+            
+            _isShown = false;
+            ApplyRootVisibility();
             
             await this.OnViewDidDisappear();
             ViewModel?.ViewDisappeared();
@@ -207,7 +225,7 @@ namespace MvxCross.Views
     }
     
     public class MvxEngineView<TViewModel> : MvxEngineView, IMvxEngineView<TViewModel>
-        where TViewModel : MvxViewModel
+        where TViewModel : MvxEngineViewModel
     {
         public new TViewModel? ViewModel
         {
@@ -219,20 +237,22 @@ namespace MvxCross.Views
         {
             return this.CreateBindingSet<IMvxEngineView<TViewModel>, TViewModel>();
         }
-        
         protected override void OnViewDidLoad()
         {
             base.OnViewDidLoad();
-            var vm = ViewModel ?? throw new MvxException($"View {GetType().Name} 的 ViewModel 未赋值");
-            vm.PropertyChanged += OnPropertyChanged;
+            var viewModel = ViewModel ?? throw new MvxException($"View {GetType().Name} 的 ViewModel 未赋值");
+            viewModel.PropertyChanged += OnPropertyChanged;
             using (var raw = this.CreateBindingSet<IMvxEngineView<TViewModel>, TViewModel>())
             {
                 var viewBindingSet = new MvxViewBindingSet<TViewModel>(this, raw);
-                OnBindProcess(viewBindingSet);
+                OnBindProcess(viewBindingSet);     // 子节点绑定仍然走这里
             }
+        } 
+        
+        protected virtual void OnBindProcess(MvxViewBindingSet<TViewModel> setter)
+        {
+                        
         }
-
-        protected virtual void OnBindProcess(MvxViewBindingSet<TViewModel> setter) { }
 
         protected override void OnViewDidDispose()
         {
@@ -240,10 +260,11 @@ namespace MvxCross.Views
                 vm.PropertyChanged -= OnPropertyChanged;
             base.OnViewDidDispose();
         }
-        
-        protected virtual void OnPropertyChanged(object? sender, PropertyChangedEventArgs e) { }
 
-
-        
+        protected virtual void OnPropertyChanged(object? sender, PropertyChangedEventArgs e)
+        {
+            if (e.PropertyName == nameof(MvxEngineViewModel.Visibility))
+                ApplyRootVisibility();
+        }
     }
 }

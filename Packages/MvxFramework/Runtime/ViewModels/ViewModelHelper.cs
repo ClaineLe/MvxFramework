@@ -10,12 +10,16 @@ namespace MvxFramework.Runtime.ViewModels
 #nullable enable
     public static class MvxViewModelHelper
     {
-        private static readonly Lazy<IMvxViewModelLoader?> LazyViewModelLoader = new (() => MvxHost.Current?.Services.GetRequiredService<IMvxViewModelLoader>());
-        private static readonly Lazy<IMvxViewModelByNameLookup?> LazyViewModelByNameLookup = new (() => MvxHost.Current?.Services.GetRequiredService<IMvxViewModelByNameLookup>());
-        
+        // 不缓存服务实例：Host 热重启后旧容器的单例不可继续使用，必须每次从当前 Host 解析。
+        private static IMvxViewModelLoader? GetViewModelLoader()
+            => MvxHost.Current?.Services.GetService<IMvxViewModelLoader>();
+
+        private static IMvxViewModelByNameLookup? GetViewModelByNameLookup()
+            => MvxHost.Current?.Services.GetService<IMvxViewModelByNameLookup>();
+
         public static Type? GetViewModelType(string viewModelName)
         {
-            var viewModelByNameLookup = LazyViewModelByNameLookup.Value;
+            var viewModelByNameLookup = GetViewModelByNameLookup();
             Type? viewModelType = null;
             return viewModelByNameLookup?.TryLookupByName(viewModelName, out viewModelType) == false ? null : viewModelType;
         }
@@ -23,7 +27,7 @@ namespace MvxFramework.Runtime.ViewModels
         public static async Task<TViewModel> CreateViewModel<TViewModel>()
             where TViewModel : MvxViewModel
         {
-            var viewModelLoader = LazyViewModelLoader.Value;
+            var viewModelLoader = GetViewModelLoader();
 
             var request = MvxViewModelRequest<TViewModel>.GetDefaultRequest();
             var viewModel = viewModelLoader?.LoadViewModel(request, null) as TViewModel
@@ -39,7 +43,7 @@ namespace MvxFramework.Runtime.ViewModels
             where TViewModel : MvxViewModel 
             where TParameter : notnull
         {
-            var viewModelLoader = LazyViewModelLoader.Value;
+            var viewModelLoader = GetViewModelLoader();
 
             var request = MvxViewModelRequest<TViewModel>.GetDefaultRequest();
             var viewModel = viewModelLoader?.LoadViewModel(request, parameter, null) as TViewModel

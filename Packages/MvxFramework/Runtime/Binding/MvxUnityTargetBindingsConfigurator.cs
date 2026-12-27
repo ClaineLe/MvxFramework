@@ -5,6 +5,7 @@ using MvxCross.Views;
 using MvxFramework.Runtime.Binding.Target;
 using MvxFramework.Runtime.Views.Components;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace MvxFramework.Runtime.Binding
 {
@@ -31,6 +32,10 @@ namespace MvxFramework.Runtime.Binding
             registry.RegisterCustomBindingFactory<IMvxVisualNode>(
                 MvxUnityPropertyBinding.MvxVisualNode_Visibility,
                 node => new MvxVisualNodeVisibilityTargetBinding(node));
+            
+            registry.RegisterCustomBindingFactory<Graphic>(
+                MvxUnityPropertyBinding.Graphic_Alpha,
+                graphic => new MvxGraphicAlphaTargetBinding(graphic));
         }
     }
 }

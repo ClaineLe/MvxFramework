@@ -29,11 +29,14 @@ namespace MvxFramework.Runtime.Bootstrap
         [SerializeField] [Tooltip("UI 根节点，通常是 Canvas 下的一个节点")]
         private Transform? uiRoot;
 
-        private bool _disposed;
         private readonly MvxUnityTextProvider _localization = new();
+        private readonly SemaphoreSlim _runGate = new(1, 1);
+        private readonly object _ctsGate = new();
         private CancellationTokenSource? _cts;
+        private int _restartVersion;
+        private volatile bool _destroyed;
+        private BootstrapSession? _activeSession;
         private EPlayMode _resourcePlayMode;
-        private IMvxBootstrapView? _bootstrapView;
         private MvxBootConfig _config = new();
         private Exception? _configError;
 
@@ -76,7 +79,19 @@ namespace MvxFramework.Runtime.Bootstrap
                 return;
             }
 
-            _ = StartAsync();
+            _ = StartSafelyAsync();
+        }
+
+        private async Task StartSafelyAsync()
+        {
+            try
+            {
+                await RestartAsync();
+            }
+            catch (Exception ex)
+            {
+                Debug.LogError($"[Mvx] StartAsync failed: {ex}");
+            }
         }
 
         private static EPlayMode ResolveResourcePlayMode(string? resourcePlayMode)
@@ -100,7 +115,10 @@ namespace MvxFramework.Runtime.Bootstrap
 #endif
         }
 
-        private MvxBootstrapRunner BuildRunner(IMvxBootstrapView bootstrapView, MvxClientConfig clientConfig)
+        private MvxBootstrapRunner BuildRunner(
+            IMvxBootstrapView bootstrapView,
+            MvxClientConfig clientConfig,
+            BootstrapSession session)
         {
             var bootstrapRunner = new MvxBootstrapRunner(bootstrapView);
             bootstrapRunner.Blackboard.Set<IMvxCoroutineRunner>(this);
@@ -109,6 +127,7 @@ namespace MvxFramework.Runtime.Bootstrap
             bootstrapRunner.Blackboard.Set(clientConfig);
             bootstrapRunner.Blackboard.Set(_resourcePlayMode);
             bootstrapRunner.Blackboard.Set<IMvxUnitySettings>(_config.CreateSettings());
+            bootstrapRunner.Blackboard.Set(session);
 
             bootstrapRunner.Add(new MvxBackendConfigBootstrapStep());
             bootstrapRunner.Add(new AppVersionBootstrapStep());
@@ -125,67 +144,79 @@ namespace MvxFramework.Runtime.Bootstrap
         {
             throw new System.NotImplementedException("待接: 重启冷启动，退出App进程，重新拉起App");
         }
-        
-        private Transform EnsureUiRoot()
+
+        public Task StartAsync() => RestartCoreAsync();
+
+        public Task RestartAsync() => RestartCoreAsync();
+
+        /// <summary>
+        /// 唯一的热重启入口：并发调用只让最新一次请求生效；
+        /// 先在锁外取消上一轮，再等待上一轮释放 _runGate 后启动新的一轮。
+        /// </summary>
+        private async Task RestartCoreAsync()
         {
-            if (uiRoot != null)
+            var version = Interlocked.Increment(ref _restartVersion);
+            CancelCurrentRun();
+
+            await _runGate.WaitAsync();
+            try
             {
-                return uiRoot;
-            }
+                if (_destroyed || version != Volatile.Read(ref _restartVersion))
+                    return;
 
-            var root = new GameObject("UIRoot", typeof(RectTransform));
-            DontDestroyOnLoad(root);
-            root.AddComponent<EventSystem>();
-            root.AddComponent<StandaloneInputModule>();
-            uiRoot = root.transform;
-            return uiRoot;
-        }
-        
-        private async Task<IMvxBootstrapView> LoadBootstrapView()
-        {
-            var resourcePath = string.IsNullOrWhiteSpace(_config.bootstrapViewResource)
-                ? "BootstrapView"
-                : _config.bootstrapViewResource;
-            var resource = await MvxBootstrapUtil.LoadResourceAsync<GameObject>(resourcePath);
-            var instance = GameObject.Instantiate(resource);
-            if (instance == null)
-            {
-                throw new InvalidOperationException("Failed to instantiate BootstrapView");
-            }
-
-            if (instance.transform.parent == null)
-            {
-                DontDestroyOnLoad(instance);
-            }
-
-            var rectTransform = instance.transform as RectTransform;
-            if (rectTransform == null)
-            {
-                throw new InvalidOperationException("Failed to get RectTransform for BootstrapView");
-            }
-
-            return rectTransform.GetComponent<IMvxBootstrapView>();
-        }
-
-
-        public async Task StartAsync()
-        {
-            while (true)
-            {
-                _cts?.Dispose();
-                _cts = new CancellationTokenSource();
-                var ct = _cts.Token;
+                var cts = new CancellationTokenSource();
+                lock (_ctsGate)
+                {
+                    _cts = cts;
+                }
 
                 try
                 {
-                    await DisposeHostAsync();
+                    await RunBootstrapLoopAsync(cts.Token);
+                }
+                catch (OperationCanceledException) when (cts.IsCancellationRequested)
+                {
+                    // 重启/退出触发的取消属于正常收尾路径
+                }
+                finally
+                {
+                    lock (_ctsGate)
+                    {
+                        if (ReferenceEquals(_cts, cts))
+                            _cts = null;
+                        cts.Dispose();
+                    }
+                }
+            }
+            finally
+            {
+                _runGate.Release();
+            }
+        }
 
-                    if (YooAssets.IsInitialized)
-                        YooAssets.Destroy();
+        private void CancelCurrentRun()
+        {
+            lock (_ctsGate)
+            {
+                try { _cts?.Cancel(); }
+                catch (ObjectDisposedException) { }
+            }
+        }
 
-                    _disposed = false;
+        private async Task RunBootstrapLoopAsync(CancellationToken ct)
+        {
+            while (true)
+            {
+                ct.ThrowIfCancellationRequested();
 
-                    _bootstrapView ??= await LoadBootstrapView();
+                BootstrapSession? session = null;
+                IMvxBootstrapView? bootstrapView = null;
+
+                try
+                {
+                    // 先释放上一轮遗留的 Host 会话（含 Host、资源、YooAssets）。
+                    await DisposeActiveSessionAsync();
+                    ct.ThrowIfCancellationRequested();
 
                     var buildInLocalization = string.IsNullOrWhiteSpace(_config.buildInLocalizationResource)
                         ? null
@@ -211,18 +242,22 @@ namespace MvxFramework.Runtime.Bootstrap
                         initial,
                         MvxLanguageResolver.ResolveFallback(clientConfig, available, initial));
 
-                    await BuildRunner(_bootstrapView, clientConfig).RunAsync(ct);
+                    bootstrapView = await LoadBootstrapViewAsync(ct);
+                    session = new BootstrapSession();
+                    session.AttachBootstrapView(bootstrapView);
 
-                    // 引导完成：移除引导界面并退出重试循环
-                    _bootstrapView.Dispose();
-                    _bootstrapView = null;
+                    await BuildRunner(bootstrapView, clientConfig, session).RunAsync(ct);
+
+                    // 引导成功：销毁引导界面，但 Host 会话保留给应用运行期，直到下次重启/退出。
+                    session.DisposeBootstrapView();
+                    bootstrapView = null;
+                    _activeSession = session;
+                    session = null;
                     return;
                 }
-                catch (OperationCanceledException)
+                catch (OperationCanceledException) when (ct.IsCancellationRequested)
                 {
-                    _bootstrapView?.Dispose();
-                    _bootstrapView = null;
-                    await DisposeHostAsync();
+                    await SafeDisposeAttemptAsync(session, bootstrapView);
                     throw;
                 }
                 catch (Exception ex)
@@ -230,26 +265,27 @@ namespace MvxFramework.Runtime.Bootstrap
                     Debug.LogError($"[Mvx] StartAsync failed: {ex}");
 
                     // 引导界面还在，先确保能把失败对话框弹出来
-                    if (_bootstrapView is null)
+                    if (bootstrapView is null)
                     {
-                        await DisposeHostAsync();
+                        await SafeDisposeAttemptAsync(session, null);
                         QuitApplication();
                         return;
                     }
 
-                    var retry = await AskRetryAsync(_bootstrapView, ex);
-
+                    bool retry;
                     try
                     {
-                        await DisposeHostAsync();
+                        retry = await AskRetryAsync(bootstrapView, ex, ct);
                     }
-                    catch (Exception cleanupEx)
+                    catch (OperationCanceledException)
                     {
-                        Debug.LogWarning($"[Mvx] DisposeHostAsync failed: {cleanupEx}");
+                        await SafeDisposeAttemptAsync(session, bootstrapView);
+                        throw;
                     }
 
-                    _bootstrapView.Dispose();
-                    _bootstrapView = null;
+                    await SafeDisposeAttemptAsync(session, bootstrapView);
+                    session = null;
+                    bootstrapView = null;
 
                     if (!retry)
                     {
@@ -262,10 +298,113 @@ namespace MvxFramework.Runtime.Bootstrap
             }
         }
 
-        /// <summary>把异常转成一次用户交互，返回是否重试。</summary>
-        private Task<bool> AskRetryAsync(IMvxBootstrapView view, Exception ex)
+        private async Task DisposeActiveSessionAsync()
+        {
+            var session = _activeSession;
+            _activeSession = null;
+            if (session == null)
+                return;
+
+            try
+            {
+                await session.DisposeAsync();
+            }
+            catch (Exception ex)
+            {
+                Debug.LogWarning($"[Mvx] Dispose active session failed: {ex}");
+            }
+        }
+
+        private static async Task SafeDisposeAttemptAsync(
+            BootstrapSession? session,
+            IMvxBootstrapView? bootstrapView)
+        {
+            if (session != null)
+            {
+                try
+                {
+                    await session.DisposeAsync();
+                }
+                catch (Exception ex)
+                {
+                    Debug.LogWarning($"[Mvx] Dispose bootstrap session failed: {ex}");
+                }
+
+                return;
+            }
+
+            if (bootstrapView == null)
+                return;
+
+            try
+            {
+                bootstrapView.Dispose();
+            }
+            catch (Exception ex)
+            {
+                Debug.LogWarning($"[Mvx] Dispose bootstrap view failed: {ex}");
+            }
+        }
+
+        private Transform EnsureUiRoot()
+        {
+            if (uiRoot != null)
+            {
+                return uiRoot;
+            }
+
+            var root = new GameObject("UIRoot", typeof(RectTransform));
+            DontDestroyOnLoad(root);
+            if (UnityEngine.Object.FindFirstObjectByType<EventSystem>() == null)
+            {
+                root.AddComponent<EventSystem>();
+                root.AddComponent<StandaloneInputModule>();
+            }
+            uiRoot = root.transform;
+            return uiRoot;
+        }
+        
+        private async Task<IMvxBootstrapView> LoadBootstrapViewAsync(CancellationToken ct)
+        {
+            var resourcePath = string.IsNullOrWhiteSpace(_config.bootstrapViewResource)
+                ? "BootstrapView"
+                : _config.bootstrapViewResource;
+
+            ct.ThrowIfCancellationRequested();
+            var resource = await MvxBootstrapUtil.LoadResourceAsync<GameObject>(resourcePath, ct);
+            var instance = GameObject.Instantiate(resource);
+            if (instance == null)
+            {
+                throw new InvalidOperationException("Failed to instantiate BootstrapView");
+            }
+
+            try
+            {
+                if (instance.transform.parent == null)
+                {
+                    DontDestroyOnLoad(instance);
+                }
+
+                if (instance.transform is not RectTransform rectTransform)
+                {
+                    throw new InvalidOperationException("Failed to get RectTransform for BootstrapView");
+                }
+
+                return rectTransform.GetComponent<IMvxBootstrapView>()
+                       ?? throw new InvalidOperationException("BootstrapView 缺少 IMvxBootstrapView 组件");
+            }
+            catch
+            {
+                UnityEngine.Object.Destroy(instance);
+                throw;
+            }
+        }
+
+        /// <summary>把异常转成一次用户交互，返回是否重试。取消时返回的 Task 会以取消结束。</summary>
+        private async Task<bool> AskRetryAsync(IMvxBootstrapView view, Exception ex, CancellationToken ct)
         {
             var tcs = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+            using var registration = ct.Register(() => tcs.TrySetCanceled(ct));
 
             string detail;
             if (ex is MvxBootstrapException be)
@@ -280,7 +419,8 @@ namespace MvxFramework.Runtime.Bootstrap
                 _localization.Translate(MvxL10n.CommonRetry),
                 _localization.Translate(MvxL10n.CommonExit),
                 result => tcs.TrySetResult(result));
-            return tcs.Task;
+
+            return await tcs.Task;
         }
 
         private static void QuitApplication()
@@ -292,104 +432,79 @@ namespace MvxFramework.Runtime.Bootstrap
 #endif
         }
 
-        private async Task DisposeHostAsync()
-        {
-            var services = MvxHost.Current?.Services;
-            var resourceLoader = services?.GetService<IMvxUnityResourceLoader>();
-
-            if (services is not null)
-            {
-                // 显式释放：保证它先于 layerHost/loader 的销毁，且不依赖容器内部逆序。
-                // 注意：若本实例尚未被创建，这里会创建一个（空订阅）再释放，属可接受开销。
-                try
-                {
-                    services.GetService<MvxSpriteAtlasRequestHandler>()?.Dispose();
-                }
-                catch (Exception ex)
-                {
-                    Debug.LogWarning($"[Mvx] AtlasHandler dispose failed: {ex.Message}");
-                }
-            }
-
-            var presenter = services?.GetService<IMvxViewPresenter>();
-            if (presenter is not null)
-            {
-                try
-                {
-                    await presenter.ChangePresentation(new MvxEngineClearPresentationHint());
-                }
-                catch (Exception ex)
-                {
-                    Debug.LogWarning($"[Mvx] ClearPresentation failed: {ex.Message}");
-                }
-            }
-
-            DisposeHost();
-
-            await Task.Yield();
-
-            if (resourceLoader is not null)
-            {
-                try
-                {
-                    await resourceLoader.UnloadAllAsync();
-                }
-                catch (Exception ex)
-                {
-                    Debug.LogWarning($"[Mvx] UnloadAllAsync failed: {ex.Message}");
-                }
-            }
-        }
-
-
-        private void DisposeHost()
-        {
-            if (_disposed)
-                return;
-            _disposed = true;
-
-            (MvxHost.Current as IDisposable)?.Dispose();
-        }
-
         private void OnDestroy()
         {
-            _cts?.Cancel();
-            _cts?.Dispose();
-            _cts = null;
+            _destroyed = true;
+            if (ReferenceEquals(Instance, this))
+                Instance = null;
 
-            DisposeHost();
-
-            if (YooAssets.IsInitialized)
-                YooAssets.Destroy();
+            CancelCurrentRun();
+            _ = ShutdownAsync();
         }
 
         private void OnApplicationQuit()
         {
             Debug.Log("[Mvx] OnApplicationQuit...");
-            DisposeHost();
+            _destroyed = true;
+            CancelCurrentRun();
+            _ = ShutdownAsync();
+        }
+
+        private async Task ShutdownAsync()
+        {
+            try
+            {
+                await _runGate.WaitAsync();
+                try
+                {
+                    CancelCurrentRun();
+                    await DisposeActiveSessionAsync();
+                }
+                finally
+                {
+                    _runGate.Release();
+                }
+            }
+            catch (Exception ex)
+            {
+                Debug.LogError($"[Mvx] Shutdown failed: {ex}");
+            }
         }
 
 #if UNITY_EDITOR
         [ContextMenu("Test Hot Restart")]
         public async void TestHotRestart()
         {
-            Debug.Log("[RestartTest] ==== 开始热重启 ====");
-            await StartAsync();
-            Debug.Log("[RestartTest] ==== 热重启完成 ====");
+            try
+            {
+                Debug.Log("[RestartTest] ==== 开始热重启 ====");
+                await RestartAsync();
+                Debug.Log("[RestartTest] ==== 热重启完成 ====");
+            }
+            catch (Exception ex)
+            {
+                Debug.LogError($"[RestartTest] 热重启失败: {ex}");
+            }
         }
 
         [ContextMenu("Test Hot Restart x10 (Leak Stress)")]
         public async void TestHotRestartStress()
         {
-            Debug.Log("[LeakTest] ==== 开始连续热重启 10 次 ====");
-            for (int i = 0; i < 10; i++)
+            try
             {
-                await StartAsync();
-                Debug.Log($"[LeakTest] 第 {i + 1} 次热重启完成");
-                await Task.Yield();
-            }
+                Debug.Log("[LeakTest] ==== 开始连续热重启 10 次 ====");
+                for (int i = 0; i < 10; i++)
+                {
+                    await RestartAsync();
+                    Debug.Log($"[LeakTest] 第 {i + 1} 次热重启完成");
+                }
 
-            Debug.Log("[LeakTest] ==== 连续热重启结束 ====");
+                Debug.Log("[LeakTest] ==== 连续热重启结束 ====");
+            }
+            catch (Exception ex)
+            {
+                Debug.LogError($"[LeakTest] 热重启压测失败: {ex}");
+            }
         }
 #endif
         // ── IMvxCoroutineRunner ──

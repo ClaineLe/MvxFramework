@@ -1,9 +1,9 @@
-using MvvmCross.ViewModels;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvxGame.HotAssemblies.Presentation.ViewModels
 {
-    public class LoginViewModel : MvxViewModel
+    public class LoginViewModel : MvxEngineViewModel
     {
-        
+
     }
 }

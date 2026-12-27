@@ -172,8 +172,7 @@ namespace MvxFramework.Editor.ViewGeneration
             MvxViewModelBaseOption viewModelBase,
             List<string> errors)
         {
-            if (!string.IsNullOrEmpty(viewBase.RequiredViewModelBase)
-                && !string.Equals(viewModelBase.TypeName, viewBase.RequiredViewModelBase, StringComparison.Ordinal))
+            if (!viewModelBase.IsOrDerivesFrom(viewBase.RequiredViewModelBase))
             {
                 errors.Add(
                     $"View 基类 {viewBase.TypeName}<T> 要求 ViewModel 基类为 {viewBase.RequiredViewModelBase} 或其派生类，" +

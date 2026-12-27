@@ -3,8 +3,8 @@ using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using MvvmCross.Navigation;
-using MvvmCross.ViewModels;
 using MvxCross.Presenters.Hints;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvxCross.ViewModels
 {
@@ -13,7 +13,7 @@ namespace MvxCross.ViewModels
     /// <para>选中态只由「用户点击」和「首次出现的默认页」决定，不对前台页做反向推断。</para>
     /// </summary>
     public abstract class MvxTabHostViewModel<TItemViewModel, TParameter>
-        : MvxViewModel, IMvxListHost
+        : MvxEngineViewModel, IMvxListHost
         where TItemViewModel : MvxTabItemViewModel<TParameter>
         where TParameter : notnull
     {

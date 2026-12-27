@@ -6,7 +6,6 @@ using System.Threading.Tasks;
 using Microsoft.Extensions.Logging;
 using MvvmCross.Logging;
 using MvvmCross.Navigation;
-using MvvmCross.ViewModels;
 using MvxFramework.Runtime.Asynchronous;
 
 namespace MvxFramework.Runtime.ViewModels
@@ -14,7 +13,7 @@ namespace MvxFramework.Runtime.ViewModels
     /// <summary>
     /// 队列弹窗：逐条导航呈现 + 全部播完后自关。条目类型异构，所以持接口列表。
     /// </summary>
-    public class QueueViewModel : MvxViewModel
+    public class QueueViewModel : MvxEngineViewModel
     {
         private readonly IMvxNavigationService _navigation;
         private readonly ILogger? _log = MvxLogHost.GetLog<QueueViewModel>();

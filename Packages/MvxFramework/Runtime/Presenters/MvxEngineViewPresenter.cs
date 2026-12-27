@@ -265,18 +265,28 @@ namespace MvxCross.Presenters
 
             var view = await _viewCreator.CreateViewAsync(request);
 
-            // 视图已创建（Initialize 已跑完），入栈前补上逻辑父：
-            // 静态嵌套/列表由绑定层建立，这里补齐“子呈现”这条路径。
-            if (hostView?.ViewModel is { } hostViewModel
-                && view.ViewModel is IMvxNestedEngineViewModel nestedViewModel)
-                nestedViewModel.ParentViewModel = hostViewModel;
+            try
+            {
+                // 视图已创建（Initialize 已跑完），入栈前补上逻辑父：
+                // 静态嵌套/列表由绑定层建立，这里补齐“子呈现”这条路径。
+                if (hostView?.ViewModel is { } hostViewModel
+                    && view.ViewModel is IMvxNestedEngineViewModel nestedViewModel)
+                    nestedViewModel.ParentViewModel = hostViewModel;
 
-            if (onCreated != null)
-                await onCreated(view);
+                if (onCreated != null)
+                    await onCreated(view);
 
-            var changed = await Ops(stack).PushAsync(view, ToPushIntent(attribute, viewType));
-            await DestroyRemovedAsync(changed.Removed);
-            return true;
+                var changed = await Ops(stack).PushAsync(view, ToPushIntent(attribute, viewType));
+                await DestroyRemovedAsync(changed.Removed);
+                return true;
+            }
+            catch (Exception ex)
+            {
+                // 视图已创建但未能成功提交到栈：释放这个尚未入栈的视图，避免节点/VM 泄漏。
+                _logger?.LogError(ex, "呈现视图失败，释放已创建的视图：{View}", view.GetType().Name);
+                await SafeDestroyViewAsync(view);
+                throw;
+            }
         }
         
         private IMvxEngineLayer ResolveLayer(MvxEngineRootPresentationAttribute attribute, Type viewType)
@@ -341,6 +351,13 @@ namespace MvxCross.Presenters
                 return;
 
             foreach (var view in removed)
+                await SafeDestroyViewAsync(view);
+        }
+
+        /// <summary>销毁单个视图；任何清理异常只记录，不影响调用方的导航流程。</summary>
+        private async Task SafeDestroyViewAsync(IMvxEngineView view)
+        {
+            try
             {
                 // 递归清空它自己的槽（子视图同样走完整退场/销毁生命周期）
                 foreach (var container in view.Stacks)
@@ -348,6 +365,10 @@ namespace MvxCross.Presenters
 
                 view.ViewDidDispose();
                 await _viewCreator.DestroyViewAsync(view);
+            }
+            catch (Exception ex)
+            {
+                _logger?.LogError(ex, "销毁视图失败：{View}", view.GetType().Name);
             }
         }
 

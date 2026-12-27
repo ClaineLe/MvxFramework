@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
+using MvvmCross.UI;
 
 namespace MvxCross.Views
 {
@@ -37,8 +38,7 @@ namespace MvxCross.Views
         /// <summary>在同层中置顶（决定同层 z 序）。</summary>
         void BringToFront();
 
-        void SetVisible();
-        void SetInvisible(bool hidden = false);
+        MvxVisibility Visibility { get; set; }
 
         // ── 表现（可选，默认空实现）────────────────────────────────────
 

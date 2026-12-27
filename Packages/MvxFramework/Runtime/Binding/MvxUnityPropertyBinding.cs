@@ -22,5 +22,7 @@ namespace MvxFramework.Runtime.Binding
         
         public const string MvxVisualNode_Visibility = "Visibility";   // 或 VisualNode_Visibility
 
+        public const string Graphic_Alpha = "alpha";
+
     }
 }

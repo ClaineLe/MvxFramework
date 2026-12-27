@@ -1,3 +1,5 @@
+using System;
+
 namespace MvxFramework.Editor.ViewGeneration
 {
     /// <summary>View 基类候选项。TViewModel 由生成器自动填入生成的 ViewModel 类名。</summary>
@@ -45,6 +47,9 @@ namespace MvxFramework.Editor.ViewGeneration
         public string TypeName { get; }
         public string Namespace { get; }
 
+        /// <summary>祖先基类名（不含自身），仅用于生成器校验兼容性，不参与代码生成。</summary>
+        public string[] BaseTypeNames { get; set; } = Array.Empty<string>();
+
         /// <summary>生成类体内需要补齐的抽象成员代码（每项一行，可留空）。</summary>
         public string[] ExtraMembers { get; }
 
@@ -54,6 +59,19 @@ namespace MvxFramework.Editor.ViewGeneration
             TypeName = typeName;
             Namespace = ns;
             ExtraMembers = extraMembers ?? new string[0];
+        }
+
+        public bool IsOrDerivesFrom(string baseTypeName)
+        {
+            if (string.IsNullOrEmpty(baseTypeName)) return true;
+            if (string.Equals(TypeName, baseTypeName, StringComparison.Ordinal)) return true;
+
+            for (var i = 0; i < BaseTypeNames.Length; i++)
+            {
+                if (string.Equals(BaseTypeNames[i], baseTypeName, StringComparison.Ordinal))
+                    return true;
+            }
+            return false;
         }
     }
 
@@ -87,12 +105,15 @@ namespace MvxFramework.Editor.ViewGeneration
         /// <summary>可选 View 基类（下拉第一项为默认）。</summary>
         public static readonly MvxViewBaseOption[] ViewBaseOptions =
         {
-            new MvxViewBaseOption("MvxEngineView<TViewModel>", "MvxEngineView", "MvxCross.Views"),
+            new MvxViewBaseOption(
+                "MvxEngineView<TViewModel>", "MvxEngineView", "MvxCross.Views",
+                requiredViewModelBase: "MvxEngineViewModel"),
             new MvxViewBaseOption(
                 "MvxListItemView<TViewModel>", "MvxListItemView", "MvxCross.Views",
                 requiredViewModelBase: "MvxListItemViewModel"),
             new MvxViewBaseOption(
                 "MvxDialogView<TViewModel>", "MvxDialogView", "MvvmCross.Plugin.Interactions.Views",
+                requiredViewModelBase: "MvxEngineViewModel",
                 requiresModal: true,
                 disallowsCloseable: true,
                 disallowsReplacePrevious: true),
@@ -101,10 +122,13 @@ namespace MvxFramework.Editor.ViewGeneration
         /// <summary>可选 ViewModel 基类（下拉第一项为默认）。</summary>
         public static readonly MvxViewModelBaseOption[] ViewModelBaseOptions =
         {
-            new MvxViewModelBaseOption("MvxViewModel", "MvxViewModel", "MvvmCross.ViewModels"),
+            new MvxViewModelBaseOption("MvxEngineViewModel", "MvxEngineViewModel", "MvxFramework.Runtime.ViewModels"),
             new MvxViewModelBaseOption(
                 "MvxListItemViewModel", "MvxListItemViewModel", "MvxCross.ViewModels",
-                "public override string? Identity => string.Empty;"),
+                "public override string? Identity => string.Empty;")
+            {
+                BaseTypeNames = new[] { "MvxEngineViewModel" },
+            },
         };
 
         /// <summary>生成的预制体根节点所在 Layer。</summary>

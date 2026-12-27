@@ -2,10 +2,11 @@
 using System.Threading.Tasks;
 using MvvmCross.Commands;
 using MvvmCross.ViewModels;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvxCross.ViewModels
 {
-    public abstract class MvxListItemViewModel : MvxViewModel, IMvxNestedEngineViewModel
+    public abstract class MvxListItemViewModel : MvxEngineViewModel, IMvxNestedEngineViewModel
     {
         public IMvxViewModel? ParentViewModel { get; set; }
         public abstract string? Identity { get; }

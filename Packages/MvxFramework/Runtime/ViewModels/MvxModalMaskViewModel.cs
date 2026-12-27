@@ -8,10 +8,11 @@ using MvvmCross.Hosting;
 using MvvmCross.Logging;
 using MvvmCross.Navigation;
 using MvvmCross.ViewModels;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvxCross.ViewModels
 {
-    public class MvxModalMaskViewModel : MvxViewModel, IMvxNestedEngineViewModel, IMvxModalMaskViewModel
+    public class MvxModalMaskViewModel : MvxEngineViewModel, IMvxNestedEngineViewModel, IMvxModalMaskViewModel
     {
         public IMvxViewModel? ParentViewModel { get; set; }
 

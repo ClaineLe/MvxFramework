@@ -165,7 +165,7 @@ namespace MvxFramework.Editor.ViewGeneration
             }
             else
             {
-                EditorGUILayout.HelpBox("配置中的 ViewModelBaseOptions 为空，将使用 MvxViewModel。", MessageType.Warning);
+                EditorGUILayout.HelpBox("配置中的 ViewModelBaseOptions 为空，将使用 MvxEngineViewModel。", MessageType.Warning);
             }
 
             var currentViewBase = ResolveViewBase(_viewBaseIndex);
@@ -315,22 +315,26 @@ namespace MvxFramework.Editor.ViewGeneration
             if (!string.IsNullOrEmpty(option.RequiredViewModelBase))
             {
                 var options = MvxViewGenerationConfig.ViewModelBaseOptions;
+                var selected = -1;
+
                 for (var i = 0; i < options.Length; i++)
                 {
                     if (string.Equals(options[i].TypeName, option.RequiredViewModelBase, StringComparison.Ordinal))
                     {
-                        _viewModelBaseIndex = i;
+                        selected = i;
                         break;
                     }
+                    if (selected < 0 && options[i].IsOrDerivesFrom(option.RequiredViewModelBase))
+                        selected = i;
                 }
+
+                if (selected >= 0)
+                    _viewModelBaseIndex = selected;
             }
 
-            if (option.RequiresModal)
-                _modal = true;
-            if (option.DisallowsCloseable)
-                _closeable = false;
-            if (option.DisallowsReplacePrevious)
-                _replacePrevious = false;
+            if (option.RequiresModal) _modal = true;
+            if (option.DisallowsCloseable) _closeable = false;
+            if (option.DisallowsReplacePrevious) _replacePrevious = false;
         }
 
         private MvxViewGenerationRequest BuildRequest()
@@ -377,7 +381,8 @@ namespace MvxFramework.Editor.ViewGeneration
         {
             var options = MvxViewGenerationConfig.ViewModelBaseOptions;
             if (options == null || options.Length == 0)
-                return new MvxViewModelBaseOption("MvxViewModel", "MvxViewModel", "MvvmCross.ViewModels");
+                return new MvxViewModelBaseOption(
+                    "MvxEngineViewModel", "MvxEngineViewModel", "MvxFramework.Runtime.ViewModels");
 
             return options[Mathf.Clamp(index, 0, options.Length - 1)];
         }

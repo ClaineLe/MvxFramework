@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using MvvmCross.Exceptions;
+using MvvmCross.UI;
 using MvxCross.Views;
 using UnityEngine;
 
@@ -11,6 +12,17 @@ namespace MvxFramework.Runtime.Views
     public class MvxUnityVisualNode : MonoBehaviour, IMvxVisualNode
     {
         [SerializeField] private VariableArray? variables;
+
+        public MvxVisibility Visibility
+        {
+            get
+            {
+                if (!gameObject.activeSelf) 
+                    return MvxVisibility.Collapsed;
+                return canvasGroup.alpha <= 0f ? MvxVisibility.Hidden : MvxVisibility.Visible;
+            }
+            set => ApplyVisibility(value);
+        }
         
         public static MvxUnityVisualNode EnsureGet(GameObject go)
             => go.TryGetComponent<MvxUnityVisualNode>(out var node) ? node : go.AddComponent<MvxUnityVisualNode>();
@@ -24,19 +36,47 @@ namespace MvxFramework.Runtime.Views
             }
         }
         private CanvasGroup? _canvasGroup;
-        private CanvasGroup canvasGroup 
-            => _canvasGroup != null ? _canvasGroup : _canvasGroup = GetComponent<CanvasGroup>() ?? gameObject.AddComponent<CanvasGroup>();
-
-        public void SetVisible()
+        private CanvasGroup canvasGroup
         {
-            gameObject.SetActive(true);
-            canvasGroup.alpha = 1f;
+            get
+            {
+                if (_canvasGroup == null)
+                {
+                    if (!TryGetComponent<CanvasGroup>(out var cg))
+                        cg = gameObject.AddComponent<CanvasGroup>();
+                    _canvasGroup = cg;
+                }
+                return _canvasGroup;
+            }
         }
 
-        public void SetInvisible(bool hidden = false)
+        private void ApplyVisibility(MvxVisibility visibility)
         {
-            gameObject.SetActive(hidden);
-            canvasGroup.alpha = hidden ? 0f : 1f;
+            switch (visibility)
+            {
+                case MvxVisibility.Visible:
+                {
+                    gameObject.SetActive(true);
+                    var cg = canvasGroup;
+                    cg.alpha = 1f;
+                    cg.blocksRaycasts = true;
+                    cg.interactable = true;
+                    break;
+                }
+                case MvxVisibility.Hidden:
+                {
+                    // 占位隐藏：保持激活，CanvasGroup 透明
+                    gameObject.SetActive(true);
+                    var cg = canvasGroup;
+                    cg.alpha = 0f;
+                    cg.blocksRaycasts = false;
+                    cg.interactable = false;
+                    break;
+                }
+                case MvxVisibility.Collapsed:
+                    gameObject.SetActive(false);
+                    break;
+            }
         }
 
         private static bool TryInterpret<TComponent>(object? raw, out TComponent? value)

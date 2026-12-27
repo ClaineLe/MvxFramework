@@ -1,14 +1,15 @@
 #nullable enable
 using System;
 using MvvmCross.Exceptions;
-using MvvmCross.ViewModels;
+using MvvmCross.UI;
 using MvxCross.Presenters.Attributes;
 using MvxCross.Views;
+using MvxFramework.Runtime.ViewModels;
 
 namespace MvvmCross.Plugin.Interactions.Views
 {
     public abstract class MvxDialogView<TViewModel> : MvxEngineView<TViewModel>
-        where TViewModel : MvxViewModel
+        where TViewModel : MvxEngineViewModel
     {
         protected virtual bool RequiresModal => true;
 
@@ -20,13 +21,10 @@ namespace MvvmCross.Plugin.Interactions.Views
 
         protected void SetRowVisible(string rowKey, bool visible)
         {
-            if (Require<IMvxVisualNode>(rowKey) is not { } row) 
+            if (Require<IMvxVisualNode>(rowKey) is not { } row)
                 return;
 
-            if (visible) 
-                row.SetVisible();
-            else 
-                row.SetInvisible();
+            row.Visibility = visible ? MvxVisibility.Visible : MvxVisibility.Collapsed;
         }
 
         private void ValidatePresentation()

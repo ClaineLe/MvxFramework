@@ -35,8 +35,11 @@ namespace MvxFramework.Runtime.Hosting
             Services.TryAddSingleton<IMvxMainThreadDispatcher>(sp => sp.GetRequiredService<MvxEngineViewDispatcher>());
         }
         
-        /// <summary>构建 host。容器的所有权随 host 一并转移，由 host 负责释放。</summary>
-        public async Task BuildServiceProvider()
+        /// <summary>
+        /// 构建并启动 host，返回持有 host 与容器所有权的句柄。
+        /// 调用方负责在引导会话结束时释放句柄（释放即 Reset MvxHost.Current + Dispose provider）。
+        /// </summary>
+        public async Task<MvxUnityHostHandle> BuildHostAsync()
         {
             if (_enableBindingValidation)
                 MvxUnityBindingValidator.Validate(Services);
@@ -46,6 +49,7 @@ namespace MvxFramework.Runtime.Hosting
             try
             {
                 await host.Start();
+                return new MvxUnityHostHandle(host, built);
             }
             catch
             {
@@ -55,6 +59,12 @@ namespace MvxFramework.Runtime.Hosting
                     await built.DisposeAsync();
                 throw;
             }
+        }
+
+        /// <summary>兼容旧调用：构建并启动 host。new 调用请使用 <see cref="BuildHostAsync"/> 以接管释放。</summary>
+        public async Task BuildServiceProvider()
+        {
+            _ = await BuildHostAsync();
         }
 
         /// <summary>
