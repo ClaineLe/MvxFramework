@@ -56,14 +56,14 @@ namespace MvxGame.Scripts
         public void SetContent(string content)
         {
             this.TxtContent.text = content;
-            Debug.Log($"[Mvx] 设置内容：{content}");
+            Debug.Log($"[Mvx] 标题：{content}，进度：{SliderProgress.value:00.00%}，任务：{TxtProgress.text}");
         }
 
         public void SetProgress(float progress, string content)
         {
             SliderProgress.value = progress;
             TxtProgress.text = content;
-            Debug.Log($"[Mvx] 设置进度：{progress:00.00%} {content}");
+            Debug.Log($"[Mvx] 标题：{content}，进度：{SliderProgress.value:00.00%}，任务：{TxtProgress.text}");
         }
 
         public void ShowConfirm(string title, string message, string confirmText, string? cancelText, Action<bool> onConfirm)

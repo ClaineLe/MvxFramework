@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
+using System.Linq;
 using System.Reflection;
 using System.Threading.Tasks;
 using Microsoft.Extensions.Logging;
@@ -79,7 +80,6 @@ namespace BuildInPlugins.DataTables
             var cache = new Dictionary<string, string>(StringComparer.Ordinal);
             long slowestMs = 0;
             string? slowestKey = null;
-            var count = 0;
             var sw = Stopwatch.StartNew();
 
             var tableAssemblyName = _settings.TableAssemblyName;
@@ -87,32 +87,36 @@ namespace BuildInPlugins.DataTables
                 throw new InvalidOperationException("[配置] 表程序集名称为空");
             
             var types = Assembly.Load(tableAssemblyName).GetTypes();
-            for (int i = 0; i < types.Length; i++)
-            {
-                var type = types[i];
-                if (!type.Name.StartsWith("Tb", StringComparison.Ordinal))
-                    continue;
-                
-                if(string.IsNullOrWhiteSpace(type.FullName))
-                    continue;
-                
-                var addressKey = type.FullName
+
+            // 先匹配出所有 Tb* 表类型，并预先算出资源地址
+            var addressKeys = types
+                .Where(type => type != null
+                               && type.Name.StartsWith("Tb", StringComparison.Ordinal)
+                               && !string.IsNullOrWhiteSpace(type.FullName))
+                .Select(type => type.FullName!
                     .Replace("cfg.", string.Empty)
                     .Replace(".", "_")
-                    .ToLowerInvariant();
+                    .ToLowerInvariant())
+                .ToList();
 
+            var count = addressKeys.Count;
+
+            for (int i = 0; i < count; i++)
+            {
+                var addressKey = addressKeys[i];
                 var itemSw = Stopwatch.StartNew();
                 try
                 {
                     cache[addressKey] = await LoadTextAndReleaseAsync(addressKey);
-                    var progress  = i / (float)types.Length;
+                    var progress = i / (float)count;
                     //ReportProgress?.Invoke(progress, $"加载本地化文件：{addressKey}");
-                    ReportProgress?.Invoke(progress, $"[{i}/{types.Length}]");
+                    ReportProgress?.Invoke(progress, $"数值配置：[{i}/{count}]");
                 }
                 catch (Exception ex)
                 {
                     throw new InvalidOperationException($"[配置] 表加载失败：{addressKey}", ex);
                 }
+
                 var itemMs = itemSw.ElapsedMilliseconds;
 
                 if (itemMs > slowestMs)
@@ -123,9 +127,8 @@ namespace BuildInPlugins.DataTables
 
                 if (itemMs >= SlowLoadThresholdMs)
                     _log?.LogWarning("[配置] 单表加载偏慢：{Key} {Ms}ms", addressKey, itemMs);
-
-                count++;
             }
+
 
             Config = _tablesFactory(tableName => LoadTableJson(cache, tableName));
             cache.Clear();
@@ -186,7 +189,7 @@ namespace BuildInPlugins.DataTables
                     text = await LoadTextAndReleaseAsync(address);
                     var progress  = i / (float)fileNames.Length;
                     //ReportProgress?.Invoke(progress, $"加载本地化文件：{address}");
-                    ReportProgress?.Invoke(progress, $"[{i}/{fileNames.Length}]");
+                    ReportProgress?.Invoke(progress, $"本地化：[{i}/{fileNames.Length}]");
                 }
                 catch (Exception ex)
                 {

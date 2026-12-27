@@ -68,20 +68,18 @@ namespace MvxFramework.Runtime.Bootstrap
             if(unitySettings == null)
                 throw new ArgumentException($"unitySettings is null.");
                 
-            var textHostInit = textProvider.Translate(MvxL10n.ProgressHostInit);
-            bootstrapView?.SetProgress(0.4f, textHostInit);
+            bootstrapView?.SetContent(textProvider.Translate(MvxL10n.ProgressHostInit));
             
             var builder = MvxUnityHostBuilder.CreateBuilder(_appEntry);
-            //框架设置
-            bootstrapView?.SetProgress(0.2f, textHostInit);
-            builder.UseSetting(unitySettings);
             
-            //游戏入口
+            builder.UseSetting(unitySettings);
+            bootstrapView?.SetProgress(0.2f, "加载配置");
+            
             builder.RegisterViews(_appEntry);
-            bootstrapView?.SetProgress(0.3f, textHostInit);
+            bootstrapView?.SetProgress(0.3f, "加载视图");
             
             builder.UseEngine(new MvxUnityBinding(_uiRoot, _appEntry.Layers));
-            bootstrapView?.SetProgress(0.4f, textHostInit);
+            bootstrapView?.SetProgress(0.4f, "加载核心服务");
             
             //配置服务
             builder.ConfigureServices(services =>
@@ -104,7 +102,8 @@ namespace MvxFramework.Runtime.Bootstrap
                 
                 _appEntry.ConfigureServices(services);
             });
-            bootstrapView?.SetProgress(0.8f, textHostInit);
+            bootstrapView?.SetProgress(0.8f, "加载业务服务");
+            
             ct.ThrowIfCancellationRequested();
 
             var hostHandle = await builder.BuildHostAsync();
