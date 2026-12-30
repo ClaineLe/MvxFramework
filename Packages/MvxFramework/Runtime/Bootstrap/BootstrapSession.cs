@@ -109,8 +109,10 @@ namespace MvxFramework.Runtime.Bootstrap
 
             await RunStepAsync("UnloadResources", async () =>
             {
-                if (resourceLoader != null)
-                    await resourceLoader.UnloadAllAsync();
+                if (resourceLoader == null || !YooAssets.IsInitialized)
+                    return;
+
+                await resourceLoader.UnloadAllAsync();
             });
 
             await RunStepAsync("DestroyBootstrapView", () =>
@@ -132,6 +134,10 @@ namespace MvxFramework.Runtime.Bootstrap
             try
             {
                 await step();
+            }
+            catch (OperationCanceledException)
+            {
+                
             }
             catch (Exception ex)
             {

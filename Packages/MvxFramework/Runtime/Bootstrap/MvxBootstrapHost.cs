@@ -1,14 +1,9 @@
 using System;
 using System.Collections;
 using System.Threading.Tasks;
-using Microsoft.Extensions.DependencyInjection;
-using MvvmCross.Hosting;
 using UnityEngine;
 using YooAsset;
 using System.Threading;
-using MvvmCross.Presenters;
-using MvxCross.Presenters.Hints;
-using MvxFramework.Runtime.EngineAssets;
 using MvxFramework.Runtime.Hosting;
 using MvxFramework.Runtime.Hosting.Bootstrap;
 using MvxFramework.Runtime.Localization;
@@ -408,7 +403,10 @@ namespace MvxFramework.Runtime.Bootstrap
 
             string detail;
             if (ex is MvxBootstrapException be)
-                detail = $"{_localization.Translate(MvxL10n.FailedDetail, be.StepName)}\n{be.InnerException?.Message ?? be.Message}";
+            {
+                var stepName = _localization.Translate(be.StepName);
+                detail = $"{_localization.Translate(MvxL10n.FailedDetail, stepName)}\n{be.InnerException?.Message ?? be.Message}";
+            }
             else
                 detail = ex.Message;
 

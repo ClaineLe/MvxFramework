@@ -107,5 +107,24 @@
 
         /// <summary>初始化资源包</summary>
         public const string TextInitPackage = "boot.text.init_package";
+        
+        /// <summary>加载配置</summary>
+        public const string ProgressLoadingConfig = "boot.progress.loading_config";
+
+        /// <summary>加载视图</summary>
+        public const string ProgressLoadingViews = "boot.progress.loading_views";
+
+        /// <summary>加载核心服务</summary>
+        public const string ProgressLoadingCoreServices = "boot.progress.loading_core_services";
+
+        /// <summary>加载业务服务</summary>
+        public const string ProgressLoadingBusinessServices = "boot.progress.loading_business_services";
+
+        /// <summary>数值配置：[{0}/{1}]</summary>
+        public const string ProgressLoadingTables = "boot.progress.loading_tables";
+
+        /// <summary>本地化：[{0}/{1}]</summary>
+        public const string ProgressLoadingLocalization = "boot.progress.loading_localization";
+
     }
 }

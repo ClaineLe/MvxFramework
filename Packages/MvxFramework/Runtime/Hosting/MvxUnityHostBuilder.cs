@@ -18,7 +18,6 @@ namespace MvxFramework.Runtime.Hosting
 
     public class MvxUnityHostBuilder : MvxHostBuilder
     {
-        private bool _enableBindingValidation = true;
         public static MvxUnityHostBuilder CreateBuilder(IMvxUnityAppEntry appEntry) => new MvxUnityHostBuilder(appEntry);
 
         private MvxUnityHostBuilder(IMvxUnityAppEntry appEntry)
@@ -41,30 +40,26 @@ namespace MvxFramework.Runtime.Hosting
         /// </summary>
         public async Task<MvxUnityHostHandle> BuildHostAsync()
         {
-            if (_enableBindingValidation)
-                MvxUnityBindingValidator.Validate(Services);
-
             var built = Services.BuildServiceProvider();
-            var host = CreateHost(built);
+            MvxHost? host = null;
             try
             {
+                var settings = built.GetRequiredService<IMvxUnitySettings>();
+                if (settings.EnableBindingValidation)
+                    MvxUnityBindingValidator.Validate(Services);
+
+                host = CreateHost(built);
                 await host.Start();
                 return new MvxUnityHostHandle(host, built);
             }
             catch
             {
                 if (host is IDisposable disposableHost)
-                    disposableHost.Dispose();   // 会 Reset MvxHost.Current + Dispose provider
+                    disposableHost.Dispose();
                 else
                     await built.DisposeAsync();
                 throw;
             }
-        }
-
-        /// <summary>兼容旧调用：构建并启动 host。new 调用请使用 <see cref="BuildHostAsync"/> 以接管释放。</summary>
-        public async Task BuildServiceProvider()
-        {
-            _ = await BuildHostAsync();
         }
 
         /// <summary>
@@ -160,13 +155,12 @@ namespace MvxFramework.Runtime.Hosting
         /// 之后执行则替换默认实现；内部使用 <c>RemoveAll</c> + <c>AddSingleton</c>，与调用顺序无关。
         /// </para>
         /// </summary>
-        public MvxUnityHostBuilder UseSetting<
-            [System.Diagnostics.CodeAnalysis.DynamicallyAccessedMembers(
-                System.Diagnostics.CodeAnalysis.DynamicallyAccessedMemberTypes.PublicConstructors)] T>()
+        public MvxUnityHostBuilder UseSetting<T>()
             where T : class, IMvxUnitySettings
         {
             Services.RemoveAll<IMvxSettings>();
             Services.RemoveAll<IMvxUnitySettings>();
+            Services.RemoveAll<T>();
             Services.AddSingleton<T>();
             Services.AddSingleton<IMvxSettings>(sp => sp.GetRequiredService<T>());
             Services.AddSingleton<IMvxUnitySettings>(sp => sp.GetRequiredService<T>());
@@ -192,10 +186,8 @@ namespace MvxFramework.Runtime.Hosting
         
         public MvxUnityHostBuilder UseSetting(IMvxUnitySettings settings)
         {
-            if (settings is null) 
+            if (settings is null)
                 throw new ArgumentNullException(nameof(settings));
-
-            _enableBindingValidation = settings.EnableBindingValidation;
 
             Services.RemoveAll<IMvxSettings>();
             Services.RemoveAll<IMvxUnitySettings>();

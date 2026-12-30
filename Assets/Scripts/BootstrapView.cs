@@ -20,6 +20,7 @@ namespace MvxGame.Scripts
         public MvxButton BtnCancel;
 
         private Action<bool>? _onAction;
+        private bool _disposed;
 
         private void Awake()
         {
@@ -38,36 +39,37 @@ namespace MvxGame.Scripts
             this.BtnCancel.onClick.RemoveListener(OnClickCancel);
         }
 
-        private void OnClickConfirm()
-        {
-            _onAction?.Invoke(true);
-            _onAction = null;
-            DialogPanel.SetActive(false);
-        }
+        private void OnClickConfirm() => CompleteDialog(true);
+        private void OnClickCancel() => CompleteDialog(false);
 
-        private void OnClickCancel()
+        private void CompleteDialog(bool result)
         {
-            _onAction?.Invoke(false);
+            var callback = _onAction;
             _onAction = null;
-            DialogPanel.SetActive(false);
+            if (DialogPanel != null)
+                DialogPanel.SetActive(false);
+            callback?.Invoke(result);
         }
-
 
         public void SetContent(string content)
         {
             this.TxtContent.text = content;
-            Debug.Log($"[Mvx] 标题：{content}，进度：{SliderProgress.value:00.00%}，任务：{TxtProgress.text}");
         }
 
         public void SetProgress(float progress, string content)
         {
             SliderProgress.value = progress;
             TxtProgress.text = content;
-            Debug.Log($"[Mvx] 标题：{content}，进度：{SliderProgress.value:00.00%}，任务：{TxtProgress.text}");
         }
 
         public void ShowConfirm(string title, string message, string confirmText, string? cancelText, Action<bool> onConfirm)
         {
+            if (_disposed)
+            {
+                onConfirm(false);
+                return;
+            }
+            
             DialogPanel.SetActive(true);
             this.TxtConfirmTitle.text = title;
             this.TxtConfirmMessage.text = message;
@@ -83,7 +85,24 @@ namespace MvxGame.Scripts
 
         public void Dispose()
         {
-            Destroy(gameObject);
+            if (_disposed)
+                return;
+            _disposed = true;
+
+            var pending = _onAction;
+            _onAction = null;
+            pending?.Invoke(false);
+
+            if (gameObject != null)
+                Destroy(gameObject);
+        }
+        
+        private void OnDestroy()
+        {
+            _disposed = true;
+            var pending = _onAction;
+            _onAction = null;
+            pending?.Invoke(false);
         }
     }
 }

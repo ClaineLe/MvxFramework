@@ -85,7 +85,7 @@ namespace MvxFramework.Runtime.Bootstrap
             var totalDownloadSize = downloader.TotalDownloadBytes / 1024f / 1024f;
             Debug.Log($"[Mvx] 开始下载：{totalDownloadCount} 个 / {totalDownloadSize:F2} MB（version={appliedVersion}）");
 
-            if (!await UserConfirmAsync(totalDownloadCount, totalDownloadSize, appliedVersion))
+            if (!await UserConfirmAsync(totalDownloadCount, totalDownloadSize, appliedVersion, ct))
             {
                 Debug.LogWarning("[Mvx] 取消将退出游戏");
 
@@ -123,12 +123,15 @@ namespace MvxFramework.Runtime.Bootstrap
             _bootstrapView.SetProgress(1f, $"[100%]");
         }
 
-        private async Task<bool> UserConfirmAsync(int totalDownloadCount, float totalDownloadSize, string appliedVersion)
+        private async Task<bool> UserConfirmAsync(
+            int totalDownloadCount, float totalDownloadSize, string appliedVersion, CancellationToken ct)
         {
-            var tcs = new TaskCompletionSource<bool>();
+            var tcs = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+            using var registration = ct.Register(() => tcs.TrySetCanceled(ct));
+
             if (_bootstrapView == null)
             {
-                Debug.Log($"[Mvx] 没有热更界面");
+                Debug.Log("[Mvx] 没有热更界面");
                 return true;
             }
 

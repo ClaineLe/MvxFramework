@@ -73,13 +73,14 @@ namespace MvxFramework.Runtime.Bootstrap
             var builder = MvxUnityHostBuilder.CreateBuilder(_appEntry);
             
             builder.UseSetting(unitySettings);
-            bootstrapView?.SetProgress(0.2f, "加载配置");
+            
+            bootstrapView?.SetProgress(0.2f, textProvider.Translate(MvxL10n.ProgressLoadingConfig));
             
             builder.RegisterViews(_appEntry);
-            bootstrapView?.SetProgress(0.3f, "加载视图");
+            bootstrapView?.SetProgress(0.3f, textProvider.Translate(MvxL10n.ProgressLoadingViews));
             
             builder.UseEngine(new MvxUnityBinding(_uiRoot, _appEntry.Layers));
-            bootstrapView?.SetProgress(0.4f, "加载核心服务");
+            bootstrapView?.SetProgress(0.4f, textProvider.Translate(MvxL10n.ProgressLoadingCoreServices));
             
             //配置服务
             builder.ConfigureServices(services =>
@@ -102,7 +103,7 @@ namespace MvxFramework.Runtime.Bootstrap
                 
                 _appEntry.ConfigureServices(services);
             });
-            bootstrapView?.SetProgress(0.8f, "加载业务服务");
+            bootstrapView?.SetProgress(0.8f, textProvider.Translate(MvxL10n.ProgressLoadingBusinessServices));
             
             ct.ThrowIfCancellationRequested();
 

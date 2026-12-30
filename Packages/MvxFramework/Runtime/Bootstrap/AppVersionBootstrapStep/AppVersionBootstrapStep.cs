@@ -54,7 +54,7 @@ namespace MvxFramework.Runtime.Bootstrap
             var title = _localization.Translate(MvxL10n.UpdateTitle);
             var message1 = _localization.Translate(MvxL10n.VersionMsgUpdate, current, min);
             var message2 = _localization.Translate(MvxL10n.VersionMsgStore, current);
-            var exitText = _localization.Translate(MvxL10n.CommonConfirm);
+            var exitText = _localization.Translate(MvxL10n.CommonExit);
             
             var tcs = new TaskCompletionSource<bool>(TaskCreationOptions.None);
             view.ShowConfirm(

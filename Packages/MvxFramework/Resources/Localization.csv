@@ -1,4 +1,4 @@
-﻿key,zh_CN,zh_TW,en_US
+key,zh_CN,zh_TW,en_US
 boot.step.backend_config,加载后台引导配置文件,載入後台引導設定檔,Loading backend bootstrap config
 boot.step.app_version,版本校验,版本檢查,Version check
 boot.step.yoo_assets,资源包初始化,資源包初始化,Initializing asset packages
@@ -46,3 +46,11 @@ boot.common.retry,重试,重試,Retry
 boot.text.req_version,请求资源版本,請求資源版本,Request Resource Version
 boot.text.load_manifest,加载资源清单,載入資源清單,Load Resource Manifest
 boot.text.init_package,初始化资源包,初始化資源包,Initializing asset package
+,,,
+,,,
+boot.progress.loading_config,加载配置,載入設定,Loading config
+boot.progress.loading_views,加载视图,載入檢視,Loading views
+boot.progress.loading_core_services,加载核心服务,載入核心服務,Loading core services
+boot.progress.loading_business_services,加载业务服务,載入業務服務,Loading game services
+boot.progress.loading_tables,数值配置：[{0}/{1}],數值設定：[{0}/{1}],Numeric config: [{0}/{1}]
+boot.progress.loading_localization,本地化：[{0}/{1}],本地化：[{0}/{1}],Localization: [{0}/{1}]
