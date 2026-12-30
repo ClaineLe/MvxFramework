@@ -37,7 +37,7 @@ namespace YooAsset
         /// <inheritdoc />
         protected override void InternalUpdate()
         {
-            if (_steps is ESteps.None or ESteps.Done)
+            if (_steps == ESteps.None || _steps == ESteps.Done)
                 return;
 
             if (_steps == ESteps.SetPlayMode)
@@ -74,7 +74,7 @@ namespace YooAsset
 
             if (_steps == ESteps.CreateCore)
             {
-                var packageName = _package.PackageName;
+                string packageName = _package.PackageName;
                 var resourceManager = new ResourceManager(packageName);
                 var fileSystemHost = new FileSystemHost(packageName);
                 resourceManager.Initialize(_options, fileSystemHost);
@@ -90,32 +90,27 @@ namespace YooAsset
                 {
                     if (_playMode == EPlayMode.EditorSimulateMode)
                     {
-                        if(_options is not EditorSimulateModeOptions initializeParameters)
-                            throw new InvalidOperationException($"{nameof(initializeParameters)} is null.");
+                        var initializeParameters = _options as EditorSimulateModeOptions;
                         _initializeFileSystemOp = _fileSystemHost.InitializeAsync(initializeParameters.EditorFileSystemParameters);
                     }
                     else if (_playMode == EPlayMode.OfflinePlayMode)
                     {
-                        if(_options is not OfflinePlayModeOptions initializeParameters)
-                            throw new InvalidOperationException($"{nameof(initializeParameters)} is null.");
+                        var initializeParameters = _options as OfflinePlayModeOptions;
                         _initializeFileSystemOp = _fileSystemHost.InitializeAsync(initializeParameters.BuiltinFileSystemParameters);
                     }
                     else if (_playMode == EPlayMode.HostPlayMode)
                     {
-                        if(_options is not HostPlayModeOptions initializeParameters)
-                            throw new InvalidOperationException($"{nameof(initializeParameters)} is null.");
+                        var initializeParameters = _options as HostPlayModeOptions;
                         _initializeFileSystemOp = _fileSystemHost.InitializeAsync(initializeParameters.BuiltinFileSystemParameters, initializeParameters.CacheFileSystemParameters);
                     }
                     else if (_playMode == EPlayMode.WebPlayMode)
                     {
-                        if(_options is not WebPlayModeOptions initializeParameters)
-                            throw new InvalidOperationException($"{nameof(initializeParameters)} is null.");
+                        var initializeParameters = _options as WebPlayModeOptions;
                         _initializeFileSystemOp = _fileSystemHost.InitializeAsync(initializeParameters.WebServerFileSystemParameters, initializeParameters.WebNetworkFileSystemParameters);
                     }
                     else if (_playMode == EPlayMode.CustomPlayMode)
                     {
-                        if(_options is not CustomPlayModeOptions initializeParameters)
-                            throw new InvalidOperationException($"{nameof(initializeParameters)} is null.");
+                        var initializeParameters = _options as CustomPlayModeOptions;
                         _initializeFileSystemOp = _fileSystemHost.InitializeAsync(initializeParameters.FileSystemParameterList);
                     }
                     else
@@ -128,7 +123,8 @@ namespace YooAsset
                 }
 
                 _initializeFileSystemOp.UpdateOperation();
-                if (!_initializeFileSystemOp.IsDone)
+                Progress = _initializeFileSystemOp.Progress;
+                if (_initializeFileSystemOp.IsDone == false)
                     return;
 
                 if (_initializeFileSystemOp.Status == EOperationStatus.Succeeded)

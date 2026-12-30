@@ -65,8 +65,8 @@ namespace MvxFramework.Runtime.Bootstrap
 
 
             var manifestOp = package.LoadPackageManifestAsync(new LoadPackageManifestOptions(targetVersion, _timeoutSeconds));
-            manifestOp.OperationName = _textProvider.Translate(MvxL10n.TextLoadManifest);
-            await MvxBootstrapUtil.AwaitOpAsync(manifestOp, _bootstrapView, ct);
+            var operationName = _textProvider.Translate(MvxL10n.TextLoadManifest);
+            await MvxBootstrapUtil.AwaitOpAsync(operationName, manifestOp, _bootstrapView, ct, _timeoutSeconds);
             if (manifestOp.Status != EOperationStatus.Succeeded)
                 throw new InvalidOperationException($"加载清单失败（version={targetVersion}）: {manifestOp.Error}");
 
@@ -145,8 +145,8 @@ namespace MvxFramework.Runtime.Bootstrap
         {
             var op = package.RequestPackageVersionAsync(
                 new RequestPackageVersionOptions(true, _timeoutSeconds));
-            op.OperationName = _textProvider.Translate(MvxL10n.TextReqVersion);
-            await MvxBootstrapUtil.AwaitOpAsync(op, view, ct);
+            var operationName = _textProvider.Translate(MvxL10n.TextReqVersion);
+            await MvxBootstrapUtil.AwaitOpAsync(operationName, op, view, ct, _timeoutSeconds);
 
             if (op.Status != EOperationStatus.Succeeded)
                 throw new InvalidOperationException($"请求版本失败: {op.Error}");

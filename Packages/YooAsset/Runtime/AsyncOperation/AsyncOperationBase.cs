@@ -10,8 +10,6 @@ namespace YooAsset
     /// </summary>
     public abstract partial class AsyncOperationBase : IEnumerator, IComparable<AsyncOperationBase>
     {
-        public string OperationName { get; set; }
-        
         private List<AsyncOperationBase> _children;
         private Action<AsyncOperationBase> _completedCallback;
         private List<Action<AsyncOperationBase>> _completedCallbackList;

@@ -78,8 +78,8 @@ namespace MvxFramework.Runtime.Bootstrap
             
             var initOp = package.InitializePackageAsync(CreateInitializeOptions(playModel, remoteService));
             var textProvider = blackboard.Get<IMvxTextProvider>();
-            initOp.OperationName = textProvider.Translate(MvxL10n.TextInitPackage);
-            await MvxBootstrapUtil.AwaitOpAsync(initOp, bootstrapView, ct);
+            var operationName = textProvider.Translate(MvxL10n.TextInitPackage);
+            await MvxBootstrapUtil.AwaitOpAsync(operationName, initOp, bootstrapView, ct, _timeoutSeconds);
             if (initOp.Status != EOperationStatus.Succeeded)
                 throw new InvalidOperationException($"YooAsset 初始化失败: {initOp.Error}");
             

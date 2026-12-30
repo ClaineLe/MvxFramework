@@ -91,16 +91,26 @@ namespace MvxFramework.Runtime.Bootstrap
         }
         
         /// <summary>驱动 YooAsset 操作：主线程让帧 + 上报进度 + 响应取消。</summary>
-        public static async Task AwaitOpAsync(AsyncOperationBase op, IMvxBootstrapView bootstrapView, CancellationToken ct)
+        public static async Task AwaitOpAsync(string operationName,
+            AsyncOperationBase op,
+            IMvxBootstrapView bootstrapView,
+            CancellationToken ct,
+            float timeoutSeconds = 30f)
         {
+            var deadline = Time.realtimeSinceStartup + Math.Max(1f, timeoutSeconds);
             while (!op.IsDone)
             {
                 ct.ThrowIfCancellationRequested();
-                bootstrapView.SetProgress(op.Progress, op.OperationName);
+
+                if (Time.realtimeSinceStartup > deadline)
+                    throw new TimeoutException(
+                        $"资源操作超时（>{timeoutSeconds:F0}s）：{operationName}，Progress={op.Progress:F2}");
+
+                bootstrapView.SetProgress(op.Progress, operationName);
                 await Task.Yield();
             }
+
             ct.ThrowIfCancellationRequested();
         }
-
     }
 }
